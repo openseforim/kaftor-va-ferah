@@ -8,7 +8,7 @@ SUBTITLE = "Geography and realia of the Land of Israel (1322), with an English t
 EDITION = "ed. A. M. Luncz, Jerusalem 1897–99"
 SCAN_NAME = "the HebrewBooks scan"
 NOTES_HEAD = "Luncz's notes (Jerusalem 1897–99)"
-REST = ("Chapter 6 (part 3: Guide 3:45, rending garments, pilgrimage, Beit Pagi, Zion, Hebron, Sinai), "
+REST = ("Chapter 6 (part 4: Tisha b'Av, vows of mourning, chronology of redemption, Beit Ḥoneyo, Zion, Hebron, Sinai — pp. 107–118), "
         "Chapters 7–9 (Jordan, Beit She'an, walled towns, Mediterranean islands), "
         "Chapter 11 (borders and cities of the Land of Israel), and "
         "Chapter 16 (coins, weights, and measures)")
@@ -41,6 +41,10 @@ PARTS = {
         ["v1_p128+1", "v1_p129", "v1_p130", "v1_p131", "v1_p133", "v1_p134", "v1_p135", "v1_p136",
          "v1_p137", "v1_p138", "v1_p139", "v1_p140", "v1_p141", "v1_p142", "v1_p143", "v1_p144",
          "v1_p145", "v1_p146", "v1_p147-1"]),
+    3: ("Chapter 6 (part 3): The concealed Temple site and mourning for Jerusalem",
+        "Why the Torah concealed the Temple site (Guide 3:45), the name Jerusalem, the hiding of the "
+        "Tent of Meeting, and the laws of rending garments over Jerusalem and the cities of Judah",
+        ["v1_p147+1", "v1_p148", "v1_p149-3"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -87,7 +91,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapter 6 (parts 1–2): Jerusalem, the Temple Mount, and its geography",
+    "status_label": "In progress · Chapter 6 (parts 1–3): Jerusalem, the Temple Mount, and mourning for Jerusalem",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
