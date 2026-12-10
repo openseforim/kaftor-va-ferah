@@ -1,0 +1,98 @@
+"""Settings of the Kaftor va-Feraḥ reader, used by build_site.py and make_scans.py."""
+from pathlib import Path
+
+SHORT = "Estori ha-Parḥi, Kaftor va-Feraḥ"
+TITLE_HE = "כפתור ופרח"
+TITLE_HTML = "Estori ha-Parḥi, <i>Kaftor va-Feraḥ</i>"
+SUBTITLE = "Geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph"
+EDITION = "ed. A. M. Luncz, Jerusalem 1897–99"
+SCAN_NAME = "the HebrewBooks scan"
+NOTES_HEAD = "Luncz's notes (Jerusalem 1897–99)"
+REST = ("Chapter 6 (part 2: Temple Mount measurements, Beit Ḥoneyo, Zion, Hebron, Sinai), "
+        "Chapters 7–9 (Jordan, Beit She'an, walled towns, Mediterranean islands), "
+        "Chapter 11 (borders and cities of the Land of Israel), and "
+        "Chapter 16 (coins, weights, and measures)")
+
+SCANS_DIR = Path(
+    r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\openseforim-scans\scans\estori-haparhi-kaftor-va-ferah"
+)
+PDFS = {
+    "v1": SCANS_DIR / "hebrewbooks_32811_luncz_part1_1897.pdf",
+    "v2": SCANS_DIR / "hebrewbooks_32812_luncz_part2_1899.pdf",
+}
+
+
+def scan_url(stem):
+    """Direct link to the corresponding HebrewBooks PDF page (32811 = Part 1, 32812 = Part 2)."""
+    vol, pg = stem.split("_p")
+    req = 32811 if vol == "v1" else 32812
+    return f"https://hebrewbooks.org/pdfpager.aspx?req={req}&st=&pgnum={int(pg)}"
+
+
+PARTS = {
+    1: ("Chapter 6 (part 1): Jerusalem and the Temple site",
+        "Shiloh, Nov, Giv'on, and the eternal sanctity of Jerusalem; Mount Scopus and the ashes heap; "
+        "the special laws of Jerusalem; sacrifices and priestly lineage after the Destruction",
+        ["v1_p113+1", "v1_p114", "v1_p115", "v1_p116", "v1_p117", "v1_p118", "v1_p119", "v1_p120",
+         "v1_p121", "v1_p122", "v1_p123", "v1_p124", "v1_p125", "v1_p126", "v1_p127", "v1_p128-1"]),
+}
+
+ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
+Beit She'an and spent seven years travelling the Land of Israel, completed <i>Kaftor va-Feraḥ</i> in 1322. It is the
+earliest comprehensive Hebrew work on the historical geography, borders, sites, coins, weights, measures, and
+agricultural halakhah of the Land of Israel. No complete English translation is known."""
+
+INDEX_BODY = """<h2>The Hebrew text</h2>
+<ul>
+<li><b>Base text:</b> the annotated edition of Abraham Moses Luncz, Jerusalem 1897–1899 (public domain). Scans:
+<a href="https://hebrewbooks.org/32811">HebrewBooks 32811</a> (Part 1, 1897) and
+<a href="https://hebrewbooks.org/32812">HebrewBooks 32812</a> (Part 2, 1899).</li>
+<li><b>Notes:</b> Luncz's public-domain footnotes (sources, textual variants, and geographical remarks) are translated
+below the text of each part with their numbering reset per part.</li>
+<li><b>OCR:</b> Kraken with the PP-OCRv6 model, checked line by line against 2× strips of the scan. Spelling,
+abbreviations, and vocalized names are kept as printed.</li>
+<li><b>Not used as a source:</b> R. Joseph Blumenfeld's <i>Gan Yosef</i> edition (New York 1958–1964) is in copyright
+and is neither used as a base text nor translated here.</li>
+</ul>
+
+<h2>Scope and method</h2>
+<ul>
+<li><b>Selected chapters.</b> This edition focuses on the geography and realia chapters: Chapters 6–9 (Jerusalem, the
+Jordan, Beit She'an, Gaza, Ashkelon, Tiberias, walled towns, Mediterranean islands), Chapter 11 (borders and towns of
+the Land of Israel), and Chapter 16 (coins, weights, and measures). A place index drawing on Estori's sites and Luncz's
+index is planned once the core chapters are complete.</li>
+<li><b>Rows.</b> Long printed blocks are divided into readable Hebrew/English paragraph pairs at natural topic shifts.</li>
+<li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
+Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
+<li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
+<li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
+</ul>
+
+<h2>Translations that exist</h2>
+<ul><li>None known in English.</li></ul>"""
+
+WORK = {
+    "schema": 1,
+    "slug": "kaftor-va-ferah",
+    "order": 39,
+    "kind": "translation",
+    "title": "Estori ha-Parḥi, *Kaftor va-Feraḥ*",
+    "short_title": "*Kaftor va-Feraḥ*",
+    "title_he": TITLE_HE,
+    "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · Chapter 6 (part 1): Jerusalem and the Temple site",
+    "start": "part-01.html",
+    "start_label": "Chapter 6 (part 1)",
+    "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
+    "base_edition": {
+        "label": "ed. A. M. Luncz, Jerusalem 1897–99; HebrewBooks 32811/32812",
+        "scan_url": "https://hebrewbooks.org/32811",
+        "scan_rights": {"name": "public domain"},
+    },
+    "method": "Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the Luncz scan, with Luncz's footnotes translated below each part.",
+    "cite": "Estori ha-Parḥi, *Kaftor va-Feraḥ*, Hebrew text (ed. Luncz 1897–99) with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/kaftor-va-ferah/",
+    "repo": "https://github.com/openseforim/kaftor-va-ferah",
+    "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
+}

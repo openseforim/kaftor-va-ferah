@@ -1,0 +1,5 @@
+# page images, crops, and intermediate work files
+data/pages/
+data/work/
+logs/
+__pycache__/

@@ -1,0 +1,94 @@
+{
+  "1": {
+    "he": "ה- הבית",
+    "note": "Print typo in Luncz (1897) for הר הבית (the Temple Mount); the letter resh dropped out after heh, leaving a hyphen."
+  },
+  "2": {
+    "he": "גזוטראות ... מפניאהל",
+    "note": "On v1_p120 line 1, Luncz prints גזוטראות (lacking the second zayin, for standard gezuztra'ot, 'balconies') and מפניאהל (run-together print typo for mipnei ohel, 'because of the tent of')."
+  },
+  "3": {
+    "he": "נדרים ל\"א ב'",
+    "note": "Print error in Luncz for Nedarim 39b (not 31b), where the seven pre-existent things appear."
+  },
+  "4": {
+    "he": "(יהודה) [יוסי]",
+    "note": "Luncz encloses \"Yehudah\" in parentheses and supplies \"Yose\" in square brackets, reflecting the reading in Sifrei Deuteronomy, Piska 1."
+  },
+  "5": {
+    "he": "אע\"פ שאין פתחים",
+    "note": "In Tosefta Eduyot 3:3 the printed text reads \"nesakhim\" (libations), whereas \"petaḥim\" (openings) is a variant or textual corruption addressed in Luncz's footnote 1 (which also notes \"nekhasim\")."
+  },
+  "6": {
+    "he": "את מקדש ה' טמא",
+    "note": "Printed Makkot 14b cites \"mishkan YHWH\" (the Tabernacle of the Lord) from Numbers 19:13, whereas Estori cites the parallel verse \"mikdash YHWH\" (the sanctuary of the Lord) from Numbers 19:20."
+  },
+  "7": {
+    "he": "שרבנו חננאל דפריש",
+    "note": "Preserved as printed (\"Ḥananel\"); as Luncz observes in footnote 1, this is a corruption of Rabbi Yeḥiel of Paris, who sought to journey to Jerusalem and offer sacrifices."
+  },
+  "8": {
+    "he": "(עיר) חדשה",
+    "note": "Bavli Yevamot 7b cites 2 Chronicles 20:5 as \"ha-ḥatzer ha-ḥadashah\" (the new courtyard), whereas Estori's text has \"(ir) ḥadashah\" (the new [city]), with \"ir\" enclosed in parentheses by Luncz."
+  },
+  "9": {
+    "he": "והשמותי את מקדשכם",
+    "note": "Rambam and Estori cite the singular \"mikdashkhem\" (your sanctuary), whereas the Masoretic text of Leviticus 26:31 reads plural \"mikdesheikhem\" (your sanctuaries)."
+  },
+  "10": {
+    "he": "כתב ז\"ל",
+    "note": "Luncz prints \"katav z\"l\" (he wrote, of blessed memory), omitting \"ha-Ram\" (the Rambam) before \"z\"l\"; the passage quoted is Hilkhot Beit ha-Beḥirah 7:7."
+  },
+  "11": {
+    "he": "יום יום הכפורים",
+    "note": "Luncz prints a line-break dittography, \"yom / yom ha-kippurim\" (day / Day of Atonement); preserved in the Hebrew text and translated once."
+  },
+  "12": {
+    "he": "פ' אל' דברים",
+    "note": "Print typo for פ' אלו דברים (chapter Ellu Devarim)."
+  },
+  "13": {
+    "he": "הרי היא אומר עבודת מת נה",
+    "note": "Print reads היא (for הוא, 'it/Scripture') and splits מתנה across a type space as מת נה."
+  },
+  "14": {
+    "he": "שלא יודע",
+    "note": "Printed שלא יודע ('does not know'); the Talmudic text (Ta'anit 17a) reads משמרת בית אב שלו ויודע ('the watch of his father's house, and knows')."
+  },
+  "15": {
+    "he": "[סס]",
+    "note": "Print reads [סס], apparently a misprint for [שם] ('there'), introducing the lemma from Ta'anit 17a (which actually reads שאם תכבד העבודה, 'lest the service become heavy')."
+  },
+  "16": {
+    "he": "עיסר אסיר'",
+    "note": "Print reads עיסר אסיר', a typo for מיסר אסירי ('they are indeed forbidden'); cf. Ta'anit 17b, מכלל דרבנן אסרי ('this implies that the Rabbis forbid it')."
+  },
+  "17": {
+    "he": "רבי יוס'",
+    "note": "Printed יוס' for יוסי (R. Yose); see Bekhorot 30b."
+  },
+  "18": {
+    "he": "הי\"ח",
+    "note": "Print typo in Luncz (1897) for halakhah 8 (Hilkhot Pesulei ha-Mukdashin 19:8), where Maimonides writes: if he passed Ha-Tzofin."
+  },
+  "19": {
+    "he": "וכלים",
+    "note": "Luncz prints וכלים (ve-khelim, lit. 'and vessels'), an apparent print typo here — likely intended for ve-ulam ('however') or ve-khin'eh ('and apparently')."
+  },
+  "20": {
+    "he": "פ\"ג מ\"ח",
+    "note": "Printed as פ\"ג מ\"ח (3:8); in standard editions of Mishnah Parah, the statement that the priest stands opposite the entrance of the Sanctuary / Holy of Holies is Mishnah 3:9."
+  },
+  "21": {
+    "he": "וחים",
+    "note": "Luncz prints וחים (ve-ḥim), an apparent print typo for ve-ḥum ('and brown/dark') or ve-ḥam ('and warm')."
+  },
+  "22": {
+    "he": "ד\"ם",
+    "note": "Luncz prints ד\"ם (with final mem), likely a print typo for ד\"ס (Dikdukei Soferim on Ta'anit 5a) or another textual apparatus."
+  },
+  "23": {
+    "he": "ש\"א וו\"ה)",
+    "note": "Printed as (ש\"א וו\"ה) with only a closing parenthesis at line end; initials of a contributor/annotator to Luncz's edition."
+  }
+}
