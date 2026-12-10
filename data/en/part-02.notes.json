@@ -1,0 +1,110 @@
+{
+  "1": {
+    "he": "וכל הקנין",
+    "note": "Literally 'and all the possession/property' (ve-khol ha-kinyan), apparently meaning all the temple structures and appurtenances within the enclosure."
+  },
+  "2": {
+    "he": "שער הקרבן",
+    "note": "Estori lists Sha'ar ha-Korban among both the southern and northern gates; in Mishnah Middot 1:4–5, the middle southern gate is Sha'ar ha-Bekhorot (Gate of the Firstborn)."
+  },
+  "3": {
+    "he": "אחורי בית / בית הפרוכת",
+    "note": "Luncz prints a page-break dittography across v1_p129–p130 (beit / beit ha-parokhet); preserved in the Hebrew text and translated once."
+  },
+  "4": {
+    "he": "(מ\"א ו' ח')",
+    "note": "Estori/Luncz cites 1 Kings 6:8, whereas the quoted clause ('for He made recessed ledges around the house') is in 1 Kings 6:6."
+  },
+  "5": {
+    "he": "הו'",
+    "note": "Print typo in Luncz for ה' (five cubits), as required by Mishnah Middot 4:7 and the total width of 70 cubits (5+3+5+6+6+20+6+6+5+3+5 = 70)."
+  },
+  "6": {
+    "he": "(יורד) [הולך]",
+    "note": "Luncz encloses 'descending' (yored) in parentheses as a mistaken reading and supplies 'going' (holekh) in square brackets, yielding 'went on ascending' (cf. Mishnah Middot 2:3; Rambam, Hilkhot Beit ha-Beḥirah 6:1)."
+  },
+  "7": {
+    "he": "(פסחים כ\"ב א')",
+    "note": "Luncz prints 22a (כ\"ב א'), a print typo for 82a (פ\"ב א'), in chapter Keitzad Tzolin of Tractate Pesahim, where the baraita from Tamid 5:6 and the dispute between Rav Yosef and Rava appear."
+  },
+  "8": {
+    "he": "(שם ס\"ה ב')",
+    "note": "Luncz prints 65b (ס\"ה ב'), a print typo for 85b (פ\"ה ב'), in Pesahim."
+  },
+  "9": {
+    "he": "(שם ט\"ז א')",
+    "note": "Luncz prints 16a (ט\"ז א'), a print typo for 86a (פ\"ו א'), in Pesahim."
+  },
+  "10": {
+    "he": "ויאכל",
+    "note": "Print typo in Luncz for ויאבל (va-ya'avel, He made to mourn) in Lamentations 2:8, as cited in Pesahim 86a."
+  },
+  "11": {
+    "he": "קורין לו ?",
+    "note": "Luncz prints korin lo (read to him); Mishnah Yoma 7:1 (69b) reads korin bo (read in it, referring to the Torah scroll)."
+  },
+  "12": {
+    "he": "שער חרש",
+    "note": "Print typo in Luncz for שער חדש (Shaar Hadash, New Gate), matching the explanation 'where the scribes innovated' (hidshu) and Yerushalmi Eruvin 5:1 (22c)."
+  },
+  "13": {
+    "he": "לתתי",
+    "note": "Luncz prints לתתי (perhaps a print typo for לתתוי, Aramaic 'to lower it'), the reading in Zevahim 54b."
+  },
+  "14": {
+    "he": "ציורים",
+    "note": "Print typo for שורים (oxen), as Luncz explains in footnote 4 on v1_p141."
+  },
+  "15": {
+    "he": "צפונית,",
+    "note": "In Ibn Ezra on Dan 11:36, Rome is northwest of the Land of Israel and Constantinople is north; here Constantinople was grouped before northwest, leaving northward after Land of Israel."
+  },
+  "16": {
+    "he": "(קבר חולדה בירושלם כפי מה שקדמו)",
+    "note": "Luncz prints footnote 1 at the bottom of p. 101 (referring to p. 76) without printing the call number 1) in the body text; the call 1) has been supplied here after (קבר חולדה בירושלם כפי מה שקדמו) to link the footnote."
+  },
+  "17": {
+    "he": "האקלים השלישי מתחיל מסוף האיקלים הראשון",
+    "note": "Printed text reads ha-aklim ha-shelishi (the third climate), though logically and in Sefer Tzurat ha-Aretz it is the second climate that begins where the first climate ends (16.5 degrees) and extends to 24 degrees north."
+  },
+  "18": {
+    "he": "מרחבה פ\"ט",
+    "note": "Printed as merhavah 89 (its latitude 89), an apparent textual corruption for Antioch's latitude (around 35 to 36 degrees north) or for a chapter cross-reference."
+  },
+  "19": {
+    "he": "ואל ס\"ז ד' ונ\"ח",
+    "note": "Printed as 4 hours and 58 minutes (נ\"ח); since 67 degrees divided by 15 degrees per hour equals 4 hours and 28 minutes (כ\"ח), נ\"ח is an apparent scribal or print corruption for כ\"ח."
+  },
+  "20": {
+    "he": "ל\"ג מעלות למערב",
+    "note": "Printed as 33 degrees (ל\"ג); since the meridian dividing the 180-degree inhabited length is at 90 degrees, Jerusalem at 67 degrees from the west (or 113 degrees from the east) is 23 degrees (כ\"ג) west of the midpoint, making ל\"ג an apparent scribal or print corruption for כ\"ג."
+  },
+  "21": {
+    "he": "י\"ז מעלות ח' ראשונים",
+    "note": "Printed as 17 degrees and 8 minutes (ח'); dividing the 214-degree longest-day arc by 12 seasonal hours yields 17 degrees and 50 minutes (נ'), making ח' an apparent scribal or print corruption for נ'."
+  },
+  "22": {
+    "he": "היות קרובים שבמינים",
+    "note": "Printed as heyot kerovim (to be close), a slight textual variant or corruption for ha-yoter kerovim (the closest), as in standard Hebrew translations of Avicenna's Canon."
+  },
+  "23": {
+    "he": "בשנת רס\"ו",
+    "note": "Luncz prints 5266 (1505/06 CE), an apparent print typo for 5296 or 5297 (1536–1537 CE), when Sultan Suleiman the Magnificent began rebuilding Jerusalem's walls."
+  },
+  "24": {
+    "he": "מנם",
+    "note": "Print typo in Luncz (1897) for מנין (minayin, whence or how)."
+  },
+  "25": {
+    "he": "בהר. מוריקי",
+    "note": "Print typo in Luncz (1897) for בהרי מוריקי (among the fire-spouting mountains), with a period printed after בהר instead of yod."
+  },
+  "26": {
+    "he": "2) במדרש איכה ... פסחים פ\"ד ה\"ט.",
+    "note": "Luncz printed 2) at the bottom of p. 102 after the continuation of p. 101's footnote, whereas the body call after קיניהן is 1) (the footnote number is corrected to 1) in the Hebrew file to match the call). In addition, Luncz cites Yerushalmi Pesahim 4:9, though the passage about the two cedars on the Mount of Olives appears in Yerushalmi Ta'anit 4:5 (69a) as well as Eikhah Rabbah 2:4."
+  },
+  "27": {
+    "he": "הריט\"ל לונץ",
+    "note": "Printed as הריט\"ל לונץ; the acronym ha-Rital before Luncz's surname is unclear (possibly a print error for the editor's own initials ha-Ra'am Luncz, Abraham Moses Luncz, or another member of the Luncz family)."
+  }
+}

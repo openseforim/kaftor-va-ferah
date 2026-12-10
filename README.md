@@ -8,8 +8,9 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 
 | Part | Section | Pages (Luncz Vol. 1–2) | Status |
 |---|---|---|---|
-| 1 | Chapter 6 (part 1): Jerusalem and the Temple site | `v1_p113+1`–`v1_p128-1` (pp. 72–87) | In progress (pilot) |
-| — | Chapter 6 (part 2), Chapters 7–9, 11, 16 | Remainder of core geography & realia | Planned |
+| 1 | Chapter 6 (part 1): Jerusalem and the Temple site | `v1_p113+1`–`v1_p128-1` (pp. 72–87) | Published |
+| 2 | Chapter 6 (part 2): The Temple Mount, its gates, and the geography of Jerusalem | `v1_p128+1`–`v1_p147-1` (pp. 87–105; skips unnumbered Schick plate `v1_p132`) | In progress |
+| — | Chapter 6 (part 3), Chapters 7–9, 11, 16 | Remainder of core geography & realia | Planned |
 
 ## Sources and Method
 

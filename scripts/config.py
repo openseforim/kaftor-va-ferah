@@ -8,7 +8,7 @@ SUBTITLE = "Geography and realia of the Land of Israel (1322), with an English t
 EDITION = "ed. A. M. Luncz, Jerusalem 1897–99"
 SCAN_NAME = "the HebrewBooks scan"
 NOTES_HEAD = "Luncz's notes (Jerusalem 1897–99)"
-REST = ("Chapter 6 (part 2: Temple Mount measurements, Beit Ḥoneyo, Zion, Hebron, Sinai), "
+REST = ("Chapter 6 (part 3: Guide 3:45, rending garments, pilgrimage, Beit Pagi, Zion, Hebron, Sinai), "
         "Chapters 7–9 (Jordan, Beit She'an, walled towns, Mediterranean islands), "
         "Chapter 11 (borders and cities of the Land of Israel), and "
         "Chapter 16 (coins, weights, and measures)")
@@ -35,6 +35,12 @@ PARTS = {
         "the special laws of Jerusalem; sacrifices and priestly lineage after the Destruction",
         ["v1_p113+1", "v1_p114", "v1_p115", "v1_p116", "v1_p117", "v1_p118", "v1_p119", "v1_p120",
          "v1_p121", "v1_p122", "v1_p123", "v1_p124", "v1_p125", "v1_p126", "v1_p127", "v1_p128-1"]),
+    2: ("Chapter 6 (part 2): The Temple Mount, its gates, and the geography of Jerusalem",
+        "Dimensions of the Temple Mount, gates, and courtyards; eyewitness observations in 1322; "
+        "the Ein Etam aqueduct, elevation, and latitude and longitude of Jerusalem",
+        ["v1_p128+1", "v1_p129", "v1_p130", "v1_p131", "v1_p133", "v1_p134", "v1_p135", "v1_p136",
+         "v1_p137", "v1_p138", "v1_p139", "v1_p140", "v1_p141", "v1_p142", "v1_p143", "v1_p144",
+         "v1_p145", "v1_p146", "v1_p147-1"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -81,7 +87,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapter 6 (part 1): Jerusalem and the Temple site",
+    "status_label": "In progress · Chapter 6 (parts 1–2): Jerusalem, the Temple Mount, and its geography",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",

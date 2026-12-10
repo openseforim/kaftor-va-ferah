@@ -69,7 +69,7 @@ def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, seq_str, text)) of a run of checked pages."""
     units, notes, para = [], [], []
     # Luncz prints footnote calls as 1), 2) inside the line (never preceded by '(' like folio notes)
-    call = re.compile(r"(?:^|(?<=[א-ת׳״'\"“”„),.:;?!]))\s?(\d{1,2})\)")
+    call = re.compile(r"(?:^|(?<=[א-ת׳״'\"“”„),.:;?!\]]))\s?(\d{1,2})\)")
     seq = 0
     pending = {}  # orig_num -> seq, for a call near the bottom whose footnote lands on the next page
     cur = None
