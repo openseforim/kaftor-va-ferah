@@ -65,7 +65,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
+<li><b>Translator.</b> The translation is by Gemini (Google), directed and reviewed by Ezra Brand.</li>
 </ul>
 
 <h2>Translations that exist</h2>
