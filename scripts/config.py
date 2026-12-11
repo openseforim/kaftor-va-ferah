@@ -65,7 +65,10 @@ PARTS = {
         ["v1_p166+4", "v1_p167", "v1_p168", "v1_p169-6"]),
     10: ("Chapter 7 (part 4): Ramla, Gaza, and Ashkelon",
          "Ramla and its neighbors, the status of coastal towns, and local law",
-         ["v1_p169+6", "v1_p170", "v1_p171", "v1_p172"]),
+         ["v1_p169+6", "v1_p170", "v1_p171", "v1_p172-2"]),
+    11: ("Chapter 7 (part 5): Tiberias",
+         "Synagogues and local customs, the Sea of Tiberias, and the names of the city",
+         ["v1_p172+2", "v1_p173", "v1_p174", "v1_p175"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -96,7 +99,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–10 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–11 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -112,7 +115,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapter 6 complete; Chapter 7 through part 4",
+    "status_label": "In progress · Chapter 6 complete; Chapter 7 through part 5",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
