@@ -56,7 +56,10 @@ PARTS = {
         ["v1_p156+3", "v1_p157", "v1_p158", "v1_p159", "v1_p160"]),
     7: ("Chapter 7 (part 1): The Jordan",
         "English translation by Codex (OpenAI), Luncz pp. 119–121",
-        ["v1_p161", "v1_p162", "v1_p163"]),
+        ["v1_p161", "v1_p162", "v1_p163-7"]),
+    8: ("Chapter 7 (part 2): Beit She’an",
+        "Beit She’an’s status, its synagogue and produce, and Saul’s burial",
+        ["v1_p163+7", "v1_p164", "v1_p165", "v1_p166"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -87,7 +90,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–7 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–8 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -103,7 +106,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapter 6 complete; Chapter 7 through part 1",
+    "status_label": "In progress · Chapter 6 complete; Chapter 7 through part 2",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",

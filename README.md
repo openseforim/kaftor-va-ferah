@@ -15,13 +15,14 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 5 | Chapter 6 (part 4, installment 2): Chronology and prayer for the Temple | `v1_p154+4`–`v1_p156-3` (pp. 112–114, ending after the prayer) | Published |
 | 6 | Chapter 6 (part 4, installment 3): Beit Ḥonyo, Zion, Hebron, and Sinai | `v1_p156+3`–`v1_p160` (pp. 114–118, including the edition’s closing note) | Published |
 | 7 | Chapter 7 (part 1): The Jordan | `v1_p161`–`v1_p163` (pp. 119–121, ending before על בית שאן) | Published |
+| 8 | Chapter 7 (part 2): Beit She’an | `v1_p163+7`–`v1_p166` (pp. 121–124, ending before פרק המוכר את הספינה) | Published |
 | — | Remainder of Chapter 7, Chapters 8–9, 11, 16 | Remainder of core geography & realia | Planned |
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–7 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–8 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence
