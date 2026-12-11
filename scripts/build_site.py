@@ -210,7 +210,7 @@ def part_page(num):
 <h1>{e(title)}</h1>
 <p class="sub">{e(subtitle)}</p>
 <details class="about"><summary>About this text</summary>
-<p class="meta">Pp. {pages} ({C.EDITION}). One row is one heading or one paragraph of the print; Luncz's footnotes follow
+<p class="meta">Pp. {pages} ({C.EDITION}). Rows follow headings and topic breaks in the text; Luncz's footnotes follow
 the text, numbered in order per part. Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
 {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows the page beside the text. References in
 <span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
