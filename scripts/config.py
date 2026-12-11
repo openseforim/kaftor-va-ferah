@@ -8,7 +8,7 @@ SUBTITLE = "Geography and realia of the Land of Israel (1322), with an English t
 EDITION = "ed. A. M. Luncz, Jerusalem 1897–99"
 SCAN_NAME = "the HebrewBooks scan"
 NOTES_HEAD = "Luncz's notes (Jerusalem 1897–99)"
-REST = ("The rest of Chapter 6 (chronology of redemption, Beit Ḥoneyo, Zion, Hebron, Sinai — pp. 112–118), "
+REST = ("The rest of Chapter 6 (Beit Ḥoneyo, Zion, Hebron, Sinai — pp. 114–118), "
         "Chapters 7–9 (Jordan, Beit She'an, walled towns, Mediterranean islands), "
         "Chapter 11 (borders and cities of the Land of Israel), and "
         "Chapter 16 (coins, weights, and measures)")
@@ -47,7 +47,10 @@ PARTS = {
         ["v1_p147+1", "v1_p148", "v1_p149-3"]),
     4: ("Chapter 6 (part 4, installment 1): Tisha b’Av and mourning for Jerusalem",
         "Fasting, vows, wedding customs, music, and pilgrimage to Jerusalem (English translation by Codex, OpenAI)",
-        ["v1_p149+3", "v1_p150", "v1_p151", "v1_p152", "v1_p153", "v1_p154"]),
+        ["v1_p149+3", "v1_p150", "v1_p151", "v1_p152", "v1_p153", "v1_p154-4"]),
+    5: ("Chapter 6 (part 4, installment 2): Chronology and prayer for the Temple",
+        "English translation by Codex (OpenAI), Luncz pp. 112–114",
+        ["v1_p154+4", "v1_p155", "v1_p156"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -78,7 +81,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Part 4 is translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–5 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -94,7 +97,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapter 6 (through part 4, installment 1): Jerusalem, the Temple Mount, and mourning for Jerusalem",
+    "status_label": "In progress · Chapter 6 (through part 4, installment 2): Jerusalem, the Temple Mount, and mourning for Jerusalem",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
