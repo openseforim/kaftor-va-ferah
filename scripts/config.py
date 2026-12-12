@@ -77,7 +77,10 @@ PARTS = {
          ["v1_p178+5", "v1_p179", "v1_p180-2"]),
     14: ("Chapter 7 (part 8): The journeys of the Shekhinah and the Sanhedrin",
          "The Sanhedrin’s return to Tiberias and the location of Miriam’s well",
-         ["v1_p180+2", "v1_p181"]),
+         ["v1_p180+2", "v1_p181-5"]),
+    15: ("Chapter 8 (part 1): Towns walled in the days of Joshua",
+         "The sanctity of walled towns, the borders of Bashan, and when to read the Megillah",
+         ["v1_p181+5", "v1_p182", "v1_p183"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -108,7 +111,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–14 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–15 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -124,7 +127,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapters 6–7 complete",
+    "status_label": "In progress · Chapters 6–7 complete; Chapter 8 through part 1",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
