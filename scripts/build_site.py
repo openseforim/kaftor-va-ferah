@@ -58,6 +58,9 @@ def toc_html():
         for chapter, topic in C.PLANNED_TOPICS.items()
         if not any(title.startswith(f"Chapter {chapter} ") for title, _, _ in PARTS.values())
     ]
+    for chapter, topic in C.PLANNED_TOPICS.items():
+        status = status.replace(f"Chapter {chapter} is in progress",
+                                f"Chapter {chapter} ({topic}) is in progress through Part {max(PARTS)}")
     note = status.rstrip(".") + "."
     if pending:
         note += " The translation will also cover " + " and ".join(pending) + "."

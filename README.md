@@ -27,13 +27,14 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 17 | Chapter 9 (part 1): The western boundary of the Land of Israel | `v1_p185+4`–`v1_p187-9` (pp. 143–145, from הפרק התשיעי through אי נמי קיימא לן כרבנן) | Published |
 | 18 | Chapter 9 (part 2): Latitude and the limits of the Land of Israel | `v1_p187+9`–`v1_p189-3` (pp. 145–147, from אחר שהתבאר זה through הנה הוא מכוון כנגד א"י) | Published |
 | 19 | Chapter 9 (part 3): Islands and cities west of the Land of Israel | `v1_p189+3`–`v1_p191` (pp. 147–149, from נצטרך להזכיר through ואחר כך הוכיחן) | Published |
-| — | Chapters 11 and 16 | Remainder of core geography & realia | Planned |
+| 20 | Chapter 11 (part 1): The boundaries of the Land of Israel | `v1_p288`–`v1_p289` (pp. 246–247, from הפרק האחד עשר through לא יפול ספק בשום דבר מזה) | Published |
+| — | Remainder of Chapter 11 and Chapter 16 | Remainder of core geography & realia | Planned |
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–19 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–20 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence
