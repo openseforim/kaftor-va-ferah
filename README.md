@@ -20,13 +20,14 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 10 | Chapter 7 (part 4): Ramla, Gaza, and Ashkelon | `v1_p169+6`–`v1_p172` (pp. 127–130, ending before Tiberias) | Published |
 | 11 | Chapter 7 (part 5): Tiberias | `v1_p172+2`–`v1_p175` (pp. 130–133, ending before the hot springs) | Published |
 | 12 | Chapter 7 (part 6): The hot springs of Tiberias | `v1_p175+4`–`v1_p178` (pp. 133–136, ending before the passage on Job) | Published |
+| 13 | Chapter 7 (part 7): Tiberias, Rabbi Akiva, and remembrance | `v1_p178+5`–`v1_p180` (pp. 136–138, ending before the journeys of the Shekhinah) | Published |
 | — | Remainder of Chapter 7, Chapters 8–9, 11, 16 | Remainder of core geography & realia | Planned |
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–12 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–13 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence

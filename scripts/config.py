@@ -9,7 +9,7 @@ EDITION = "ed. A. M. Luncz, Jerusalem 1897–99"
 SCAN_NAME = "the HebrewBooks scan"
 NOTES_HEAD = "Luncz's notes (Jerusalem 1897–99)"
 REST = (""
-        "The rest of Chapter 7, Chapters 8–9 (walled towns and Mediterranean islands), "
+        "Chapters 7–9 (Jordan, Beit She'an, walled towns, Mediterranean islands), "
         "Chapter 11 (borders and cities of the Land of Israel), and "
         "Chapter 16 (coins, weights, and measures)")
 
@@ -49,19 +49,19 @@ PARTS = {
         "Fasting, vows, wedding customs, music, and pilgrimage to Jerusalem (English translation by Codex, OpenAI)",
         ["v1_p149+3", "v1_p150", "v1_p151", "v1_p152", "v1_p153", "v1_p154-4"]),
     5: ("Chapter 6 (part 4, installment 2): Chronology and prayer for the Temple",
-        "English translation by Codex (OpenAI), Luncz pp. 112–114",
+        "Draft English translation by Codex (OpenAI), Luncz pp. 112–114",
         ["v1_p154+4", "v1_p155", "v1_p156-3"]),
     6: ("Chapter 6 (part 4, installment 3): Beit Ḥonyo, Zion, Hebron, and Sinai",
-        "English translation by Codex (OpenAI), Luncz pp. 114–118",
+        "Draft English translation by Codex (OpenAI), Luncz pp. 114–118",
         ["v1_p156+3", "v1_p157", "v1_p158", "v1_p159", "v1_p160"]),
     7: ("Chapter 7 (part 1): The Jordan",
-        "English translation by Codex (OpenAI), Luncz pp. 119–121",
+        "Draft English translation by Codex (OpenAI), Luncz pp. 119–121",
         ["v1_p161", "v1_p162", "v1_p163-7"]),
     8: ("Chapter 7 (part 2): Beit She’an",
         "Beit She’an’s status, its synagogue and produce, and Saul’s burial",
         ["v1_p163+7", "v1_p164", "v1_p165", "v1_p166-4"]),
     9: ("Chapter 7 (part 3): Seas, rivers, and the boundaries of the land",
-        "English translation by Codex (OpenAI), Luncz pp. 124–127",
+        "Draft English translation by Codex (OpenAI), Luncz pp. 124–127",
         ["v1_p166+4", "v1_p167", "v1_p168", "v1_p169-6"]),
     10: ("Chapter 7 (part 4): Ramla, Gaza, and Ashkelon",
          "Ramla and its neighbors, the status of coastal towns, and local law",
@@ -71,7 +71,10 @@ PARTS = {
          ["v1_p172+2", "v1_p173", "v1_p174", "v1_p175-4"]),
     12: ("Chapter 7 (part 6): The hot springs of Tiberias",
          "Bathing and cooking on Shabbat, and washing the hands with spring water",
-         ["v1_p175+4", "v1_p176", "v1_p177", "v1_p178"]),
+         ["v1_p175+4", "v1_p176", "v1_p177", "v1_p178-5"]),
+    13: ("Chapter 7 (part 7): Tiberias, Rabbi Akiva, and remembrance",
+         "Tiberias in rabbinic tradition, Rabbi Akiva’s disciples, and mourning during the Omer",
+         ["v1_p178+5", "v1_p179", "v1_p180"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -102,7 +105,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–12 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–13 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -118,7 +121,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapter 6 complete; Chapter 7 through part 6",
+    "status_label": "In progress · Chapter 6 complete; Chapter 7 through part 7",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
