@@ -50,7 +50,18 @@ def fmt_he(text, stem_for_calls):
 
 
 def toc_html():
-    return oslib.toc_parts(PARTS, C.REST)
+    # Use the same progress statement as the main site and retire a planned
+    # chapter as soon as its first installment appears.
+    status = C.WORK["status_label"].split(" · ")[-1].replace(" complete", " are complete")
+    pending = [
+        f"Chapter {chapter} ({topic})"
+        for chapter, topic in C.PLANNED_TOPICS.items()
+        if not any(title.startswith(f"Chapter {chapter} ") for title, _, _ in PARTS.values())
+    ]
+    note = status.rstrip(".") + "."
+    if pending:
+        note += " The translation will also cover " + " and ".join(pending) + "."
+    return oslib.toc_parts(PARTS, None) + f'<p class="toc-note">{e(note)}</p>'
 
 
 def index_page(counts):
