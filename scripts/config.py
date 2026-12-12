@@ -83,7 +83,10 @@ PARTS = {
          ["v1_p181+5", "v1_p182", "v1_p183-6"]),
     16: ("Chapter 8 (part 2): Reading the Megillah and inheriting the land",
          "Doubtful cases, Jerusalem and Tiberias, and the claims of Abraham’s heirs",
-         ["v1_p183+6", "v1_p184", "v1_p185"]),
+         ["v1_p183+6", "v1_p184", "v1_p185-4"]),
+    17: ("Chapter 9 (part 1): The western boundary of the Land of Israel",
+         "The islands of the Mediterranean, Mount Hor, and Rabbi Yehudah’s view of the boundary",
+         ["v1_p185+4", "v1_p186", "v1_p187"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -114,7 +117,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–16 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–17 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -130,7 +133,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapters 6–8 complete",
+    "status_label": "In progress · Chapters 6–8 complete; Chapter 9 through part 1",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
