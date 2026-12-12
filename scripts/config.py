@@ -89,7 +89,10 @@ PARTS = {
          ["v1_p185+4", "v1_p186", "v1_p187-9"]),
     18: ("Chapter 9 (part 2): Latitude and the limits of the Land of Israel",
          "The third and fourth climes, the latitude of Jerusalem, and the limits proposed by Maimonides",
-         ["v1_p187+9", "v1_p188", "v1_p189"]),
+         ["v1_p187+9", "v1_p188", "v1_p189-3"]),
+    19: ("Chapter 9 (part 3): Islands and cities west of the Land of Israel",
+         "Cyprus, Rhodes, and the western Mediterranean in the debate over Rabbi Yehudah’s ruling",
+         ["v1_p189+3", "v1_p190", "v1_p191"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -120,7 +123,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–18 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–19 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -136,7 +139,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapters 6–8 complete; Chapter 9 through part 2",
+    "status_label": "In progress · Chapters 6–9 complete",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
