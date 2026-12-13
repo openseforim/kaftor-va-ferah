@@ -34,16 +34,17 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 24 | Chapter 11 (part 5): From Mount Hor to the Wadi of Egypt | `v1_p295+0`–`v1_p296-3` (pp. 253–254, from ודע כי מי שהוא בראש זה ההר through ועקרון כמו ארבעה שעות) | Published |
 | 25 | Chapter 11 (part 6): Tyre, Sidon, and the territory of Asher | `v1_p296+3`–`v1_p297-2` (pp. 254–255, from וכבר ידעת כי עכו through כמין גאם) | Published |
 | 26 | Chapter 11 (part 7): Ekron and Caesarea | `v1_p297+2`–`v1_p299-2` (pp. 255–257, from מה שאני מניח עקרון וקסריאה through במאור תורתו) | Published |
-| 27 | Chapter 11 (part 8): From Mount Hor to the Dead Sea | `v1_p299+2`–`v1_p301` (pp. 257–259, from מהר ההר זה נטה through אלה גבולי הארץ של שבעה עממין לבד) | Published |
+| 27 | Chapter 11 (part 8): From Mount Hor to the Dead Sea | `v1_p299+2`–`v1_p301-1` (pp. 257–259, from מהר ההר זה נטה through אלה גבולי הארץ של שבעה עממין לבד) | Published |
+| 28 | Chapter 11 (part 9): The seven nations of Canaan | `v1_p301+1`–`v1_p303` (pp. 259–261, from ואין בכל התורה כלה through והכנעני אז בארץ) | Published |
 | — | Remainder of Chapter 11 and Chapter 16 | Remainder of core geography & realia | Planned |
 
-Next: p. 259 (`v1_p301+1`), ואין בכל התורה כלה שבכתב ושבעל פה שיכחיש את זה.
+Next: p. 261 (`v1_p303+2`), ואמנם בימי יהושע לא כבשו הכל שכן כתיב.
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–27 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–28 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence

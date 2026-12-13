@@ -116,7 +116,10 @@ PARTS = {
          ["v1_p297+2", "v1_p298", "v1_p299-2"]),
     27: ("Chapter 11 (part 8): From Mount Hor to the Dead Sea",
          "Hamath, Hazar-enan, and the eastern boundary by way of the Sea of Galilee",
-         ["v1_p299+2", "v1_p300", "v1_p301"]),
+         ["v1_p299+2", "v1_p300", "v1_p301-1"]),
+    28: ("Chapter 11 (part 9): The seven nations of Canaan",
+         "Why the Torah sometimes names only five or six nations",
+         ["v1_p301+1", "v1_p302", "v1_p303"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -147,7 +150,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–27 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–28 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
