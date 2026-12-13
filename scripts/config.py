@@ -110,7 +110,10 @@ PARTS = {
          ["v1_p295+0", "v1_p296-3"]),
     25: ("Chapter 11 (part 6): Tyre, Sidon, and the territory of Asher",
          "What the rule of foreign kings meant for the sanctity of the land",
-         ["v1_p296+3", "v1_p297"]),
+         ["v1_p296+3", "v1_p297-2"]),
+    26: ("Chapter 11 (part 7): Ekron and Caesarea",
+         "Which Caesarea did the Sages call the daughter of Edom?",
+         ["v1_p297+2", "v1_p298", "v1_p299"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -141,7 +144,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–25 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–26 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
