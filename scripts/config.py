@@ -98,7 +98,10 @@ PARTS = {
          ["v1_p288", "v1_p289-3"]),
     21: ("Chapter 11 (part 2): From the Dead Sea to the Wadi of Egypt",
          "The southern boundary, the Shihor, and Estori’s account of Wadi al-ʿArish",
-         ["v1_p289+3", "v1_p290", "v1_p291"]),
+         ["v1_p289+3", "v1_p290", "v1_p291-1"]),
+    22: ("Chapter 11 (part 3): In search of Mount Hor",
+         "The headlands of the Mediterranean coast and the towns of Asher",
+         ["v1_p291+1", "v1_p292", "v1_p293"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -129,7 +132,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–21 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–22 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
