@@ -101,7 +101,7 @@ def parse_pages(stems):
             body, fn = raw_lines[:k], raw_lines[k + 1:]
         if mode:
             breaks = [i for i, l in enumerate(body) if not l.strip() and any(x.strip() for x in body[:i])]
-            cut = breaks[kth - 1]
+            cut = breaks[kth - 1] if kth else 0  # -0 retains only a carried note, +0 the full body
             body = body[:cut] if mode == "-" else body[cut:]
             if mode == "+":
                 cur = None  # do not append into a footnote that belonged to the prior part
@@ -163,6 +163,9 @@ def parse_pages(stems):
                         continue
                     sys.exit(f"{stem}: footnote {orig} has no call in the text")
             elif cur and s and mode != "+":
+                if first and mode == "-" and kth == 0:
+                    cur[2] += f" {{page:{stem}}}"
+                    first = False
                 cur[2] += " " + s
     if para:
         units.append(("p", " ".join(para)))
@@ -201,13 +204,15 @@ def part_page(num):
         )
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
+        end = TOK.findall(h)
+        label = f"pp. {page_label(stem)}–{page_label(end[-1])}" if end else f"p. {page_label(stem)}"
         x = re.sub(r"^\d+\)\s*", "", x)
         fnrows.append(
-            f'<div class="row fnrow" id="fn-{n}" data-label="note {n} (p. {page_label(stem)})">'
+            f'<div class="row fnrow" id="fn-{n}" data-label="note {n} ({label})">'
             f'<a class="ln back" href="#fnref-{n}" title="Back to the text">{n}<span aria-hidden="true"> ↩</span></a>'
             f'<p class="en">{fmt_en(x)} <a class="fnback" href="#fnref-{n}">↩ back to the text</a></p>'
-            f'<p class="he" lang="he" dir="rtl">{e(h, quote=False)} '
-            f'<span class="fnpage">(p. {page_label(stem)})</span></p></div>'
+            f'<p class="he" lang="he" dir="rtl">{fmt_he(h, None) if end else e(h, quote=False)} '
+            f'<span class="fnpage">({label})</span></p></div>'
         )
     marks = set(re.findall(r"⚠(\d+)", " ".join(en + fn_en)))
     if marks - set(warn):
