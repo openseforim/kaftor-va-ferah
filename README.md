@@ -31,15 +31,16 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 21 | Chapter 11 (part 2): From the Dead Sea to the Wadi of Egypt | `v1_p289+3`–`v1_p291-1` (pp. 247–249, from הרי יש לנו שמקצוע through הוא זה הנחל) | Published |
 | 22 | Chapter 11 (part 3): In search of Mount Hor | `v1_p291+1`–`v1_p293-4` (pp. 249–251, from א"כ ממה שהתבאר through וזה מגובה ההר הזה) | Published |
 | 23 | Chapter 11 (part 4): Gebal and Sidon | `v1_p293+4`–`v1_p295-0` (pp. 251–252, from וכן לדרום זה ההר הוא מקום through וצידון מכללם, with the note continuing on p. 253) | Published |
+| 24 | Chapter 11 (part 5): From Mount Hor to the Wadi of Egypt | `v1_p295+0`–`v1_p296` (pp. 253–254, from ודע כי מי שהוא בראש זה ההר through ועקרון כמו ארבעה שעות) | Published |
 | — | Remainder of Chapter 11 and Chapter 16 | Remainder of core geography & realia | Planned |
 
-Next: p. 253 (`v1_p295+0`), ודע כי מי שהוא בראש זה ההר ופניו למזרח. Insert the body before the existing note continuation.
+Next: p. 254 (`v1_p296+3`), וכבר ידעת כי עכו הוא לשבט אשר וכן צידון.
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–23 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–24 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence
