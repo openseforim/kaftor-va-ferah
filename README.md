@@ -50,16 +50,24 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 40 | Chapter 11 (part 21): From Dan to Safed | `v1_p325+3`–`v1_p327-7` (pp. 283–285, from ונאמר שרצוני שנלך מצפון לדרום המדינות שהם through חלב צפוני מערבי לה הרבה.) | Published |
 | 41 | Chapter 11 (part 22): From Safed to Shechem | `v1_p327+7`–`v1_p330-4` (pp. 285–288, from ועוד אומר אני שנראה היות זאת העיר through שם פרעתון וקורין לו פִרְעְתָּא,) | Published |
 | 42 | Chapter 11 (part 23): From Dan to the Mediterranean | `v1_p330+4`–`v1_p332-5` (pp. 288–290, from עד כה באנו מדן עד הנה למזרח through כל מקום שהים עולה בזעפו.) | Published |
-| 43 | Chapter 11 (part 24): From Beit She’an to Sepphoris | `v1_p332+5`–`v1_p335` (pp. 290–293, from נחזור לבית שאן, למערבו ביושר, בשעה אחת through והיו בה בשוק שמונים אלף) | Published |
-| — | Remainder of Chapter 11 and Chapter 16 | Remainder of core geography & realia | Planned |
+| 43 | Chapter 11 (part 24): From Beit She’an to Sepphoris | `v1_p332+5`–`v1_p335-4` (pp. 290–293, from נחזור לבית שאן, למערבו ביושר, בשעה אחת through והיו בה בשוק שמונים אלף) | Published |
+| 44 | Chapter 11 (part 25): From Shunem to Shechem | `v1_p335+4`–`v1_p337-3` (pp. 293–295, from נחזור לשונם, כב׳ שעות למערבו ביושר; מגדו, through תמנתא הנזכר תמיד בתלמוד.) | Published |
+| 45 | Chapter 11 (part 26): Shiloh, Bethel, and Gilgal | `v1_p337+3`–`v1_p340-5` (pp. 295–298, from שילה הוא לדרום שכם כשלש שעות ביושר through ותשובתו הרמתה כי שם ביתו:) | Published |
+| 46 | Chapter 11 (part 27): Visiting holy places | `v1_p340+5`–`v1_p342-3` (pp. 298–300, from וכן ראוי לסבב ולבקר אותם המקומות הקדושים through דרומי כשלש שעות הוא בתר.) | Published |
+| 47 | Chapter 11 (part 28): From Jerusalem to the southern border | `v1_p342+3`–`v1_p346-3` (pp. 300–304, from למערב ירושלם כמו חצי שעה נוטה לצפון through הארץ [מצפון], והוא כשני ימים.) | Published |
+| 48 | Chapter 11 (part 29): The territories of the tribes | `v1_p346+3`–`v1_p348-3` (pp. 304–306, from בביאור־התחומין ומעמד השבטים כהשיג ידי, יהודה לדרום through עד שתכוין שאתה כנגד גזר,) | Published |
+| 49 | Chapter 11 (part 30): The northern tribes and the limits of settlement | `v1_p348+3`–`v1_p350-5` (pp. 306–308, from וזבולון, מזרחו אינו הולך עד הירדן מפני through במה מדליקין (שבת כ״ו א׳).) | Published |
+| 50 | Chapter 11 (part 31): Across the Jordan | `v1_p350+5`–`v1_p353-3` (pp. 308–311, from בכתבי הקדש נזכרים עיירות השבטים אשר בחלקיהם: through מאתים] וארבעים וששה שנים, ושופטים) | Published |
+| 51 | Chapter 11 (part 32): From Mahanaim to the Sea of Galilee | `v1_p353+3`–`v1_p354` (pp. 311–312, from עוד כתיב גבי חלק גד (יהושע י"ג through מן הירדן מזרח השמש וכו'.) | Published |
+| — | Chapter 16 | Remainder of core geography & realia | Planned |
 
-Next: p. 293 (`v1_p335+4`), נחזור לשונם, כב׳ שעות למערבו ביושר.
+Next: Chapter 16, vol. II, p. 377 (v2_p007), הפרק הששה עשר. לבאר קצת דיני מתנות כהונה, הזרוע והלחיים והקבה.
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–43 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence

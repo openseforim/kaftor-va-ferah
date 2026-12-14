@@ -10,7 +10,7 @@ SCAN_NAME = "the HebrewBooks scan"
 NOTES_HEAD = "Luncz's notes (Jerusalem 1897–99)"
 PLANNED_TOPICS = {
     11: "borders and cities of the Land of Israel",
-    16: "coins, weights, and measures",
+    16: "priestly gifts, redemption of the firstborn, coins, weights, and measures",
 }
 
 SCANS_DIR = Path(
@@ -164,7 +164,31 @@ PARTS = {
          ["v1_p330+4", "v1_p331", "v1_p332-5"]),
     43: ("Chapter 11 (part 24): From Beit She’an to Sepphoris",
          "Jezreel, Shunem, Mount Tabor, and the towns of the valley",
-         ["v1_p332+5", "v1_p333", "v1_p334", "v1_p335"]),
+         ["v1_p332+5", "v1_p333", "v1_p334", "v1_p335-4"]),
+    44: ("Chapter 11 (part 25): From Shunem to Shechem",
+         "The Jezreel Valley, Samaria, and the mountains of Gerizim and Ebal",
+         ["v1_p335+4", "v1_p336", "v1_p337-3"]),
+    45: ("Chapter 11 (part 26): Shiloh, Bethel, and Gilgal",
+         "The road to Jerusalem and the sanctuaries of the early Israelites",
+         ["v1_p337+3", "v1_p338", "v1_p339", "v1_p340-5"]),
+    46: ("Chapter 11 (part 27): Visiting holy places",
+         "Rachel’s tomb, Hebron, and the Cave of Machpelah",
+         ["v1_p340+5", "v1_p341", "v1_p342-3"]),
+    47: ("Chapter 11 (part 28): From Jerusalem to the southern border",
+         "Lod, Yavneh, the coastal towns, and the Wadi of Egypt",
+         ["v1_p342+3", "v1_p343", "v1_p344", "v1_p345", "v1_p346-3"]),
+    48: ("Chapter 11 (part 29): The territories of the tribes",
+         "Judah, Ephraim, and the lands around the Valley of Jezreel",
+         ["v1_p346+3", "v1_p347", "v1_p348-3"]),
+    49: ("Chapter 11 (part 30): The northern tribes and the limits of settlement",
+         "The coast of Asher and Zebulun, distances, and the towns left unconquered",
+         ["v1_p348+3", "v1_p349", "v1_p350-5"]),
+    50: ("Chapter 11 (part 31): Across the Jordan",
+         "The inheritance of Reuben, Gad, and half the tribe of Manasseh",
+         ["v1_p350+5", "v1_p351", "v1_p352", "v1_p353-3"]),
+    51: ("Chapter 11 (part 32): From Mahanaim to the Sea of Galilee",
+         "The Jabbok, Jabesh-gilead, and the boundaries of Gad",
+         ["v1_p353+3", "v1_p354"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -189,13 +213,13 @@ and is neither used as a base text nor translated here.</li>
 <ul>
 <li><b>Selected chapters.</b> This edition focuses on the geography and realia chapters: Chapters 6–9 (Jerusalem, the
 Jordan, Beit She'an, Gaza, Ashkelon, Tiberias, walled towns, Mediterranean islands), Chapter 11 (borders and towns of
-the Land of Israel), and Chapter 16 (coins, weights, and measures). A place index drawing on Estori's sites and Luncz's
+the Land of Israel), and Chapter 16 (priestly gifts, redemption of the firstborn, coins, weights, and measures). A place index drawing on Estori's sites and Luncz's
 index is planned once the core chapters are complete.</li>
 <li><b>Rows.</b> Long printed blocks are divided into readable Hebrew/English paragraph pairs at natural topic shifts.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–43 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -211,7 +235,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapters 6–9 complete. Chapter 11 is in progress",
+    "status_label": "In progress · Chapters 6–9 and 11 complete",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",

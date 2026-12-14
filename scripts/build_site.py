@@ -202,6 +202,10 @@ def part_page(num):
             f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
             f'<p class="en">{fmt_en(x)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h, None)}</p></div>'
         )
+        # Luncz repeats the same call on p. 310 without repeating its note.
+        if num == 50 and "¹)" in h:
+            rows[-1] = rows[-1].replace("¹)", '<sup class="fn"><a href="#fn-2">2</a></sup>').replace(
+                "[See note 2.]", '<sup class="fn" id="fnref-2b"><a href="#fn-2">2</a></sup>')
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
         end = TOK.findall(h)
@@ -214,6 +218,8 @@ def part_page(num):
             f'<p class="he" lang="he" dir="rtl">{fmt_he(h, None) if end else e(h, quote=False)} '
             f'<span class="fnpage">({label})</span></p></div>'
         )
+        if num == 50 and str(n) == "2":
+            fnrows[-1] = fnrows[-1].replace("↩ back to the text</a>", '↩ back to the text</a> <a class="fnback" href="#fnref-2b">↩ second call</a>')
     marks = set(re.findall(r"⚠(\d+)", " ".join(en + fn_en)))
     if marks - set(warn):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
