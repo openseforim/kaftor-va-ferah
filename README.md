@@ -38,16 +38,20 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 28 | Chapter 11 (part 9): The seven nations of Canaan | `v1_p301+1`–`v1_p303-2` (pp. 259–261, from ואין בכל התורה כלה through והכנעני אז בארץ) | Published |
 | 29 | Chapter 11 (part 10): From Joshua to Solomon | `v1_p303+2`–`v1_p305-3` (pp. 261–263, from ואמנם בימי יהושע through עד נחל מצרים וכמה כיוצא בזה) | Published |
 | 30 | Chapter 11 (part 11): Three regions for the sabbatical year and ḥallah | `v1_p305+3`–`v1_p307-3` (pp. 263–265, from וכן רבותינו ז"ל הזכירו הענין כך through אחרים נטלו אחר מות יהושע) | Published |
-| 31 | Chapter 11 (part 12): From the Wadi of Egypt to Mount Hor | `v1_p307+3`–`v1_p308` (pp. 265–266, from נמצא שעולי מצרים through מערבי צפוני) | Published |
+| 31 | Chapter 11 (part 12): From the Wadi of Egypt to Mount Hor | `v1_p307+3`–`v1_p308-4` (pp. 265–266, from נמצא שעולי מצרים through מערבי צפוני) | Published |
+| 32 | Chapter 11 (part 13): Aram, Tyre, and the laws of the camp | `v1_p308+4`–`v1_p310-3` (pp. 266–268, from וממה שכתבנו יתבאר שארם, שראשו דמשק through חצרות. אבל ערובי תחומין חייבין.) | Published |
+| 33 | Chapter 11 (part 14): Rekem and the frontier towns | `v1_p310+3`–`v1_p313-2` (pp. 268–271, from על מה ששנינו (גיטין ב׳ א׳) through לא היו מכבוש שני) | Published |
+| 34 | Chapter 11 (part 15): The borders of the Torah and the two conquests | `v1_p313+2`–`v1_p314-3` (pp. 271–272, from רבותינו ז"ל לא שנו ולא החליפו through בספרי וזכרנוהו ריש פרק י"ג.) | Published |
+| 35 | Chapter 11 (part 16): Tithes and the status of Acre | `v1_p314+3`–`v1_p316` (pp. 272–274, from אחר שהתבאר זה, אין צריך להזכיר through כמו יום, וכמו שנבאר בנ"ה.) | Published |
 | — | Remainder of Chapter 11 and Chapter 16 | Remainder of core geography & realia | Planned |
 
-Next: p. 266 (`v1_p308+4`), וממה שכתבנו יתבאר שארם, שראשו דמשק הוא חוץ למצרי ארץ ישראל המזרחיים.
+Next: p. 274 (`v1_p316+4`), וכן רבי שהתיר בית שאן וליכא מאן דאמר לאו ארץ ישראל הוא.
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–31 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–35 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence
