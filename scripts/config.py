@@ -125,7 +125,10 @@ PARTS = {
          ["v1_p303+2", "v1_p304", "v1_p305-3"]),
     30: ("Chapter 11 (part 11): Three regions for the sabbatical year and ḥallah",
          "The two conquests and the boundaries at Keziv, the River, and Mount Amana",
-         ["v1_p305+3", "v1_p306", "v1_p307"]),
+         ["v1_p305+3", "v1_p306", "v1_p307-3"]),
+    31: ("Chapter 11 (part 12): From the Wadi of Egypt to Mount Hor",
+         "The limits of the first conquest and the lands David left unconquered",
+         ["v1_p307+3", "v1_p308"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -156,7 +159,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–30 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–31 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>

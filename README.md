@@ -37,16 +37,17 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 27 | Chapter 11 (part 8): From Mount Hor to the Dead Sea | `v1_p299+2`–`v1_p301-1` (pp. 257–259, from מהר ההר זה נטה through אלה גבולי הארץ של שבעה עממין לבד) | Published |
 | 28 | Chapter 11 (part 9): The seven nations of Canaan | `v1_p301+1`–`v1_p303-2` (pp. 259–261, from ואין בכל התורה כלה through והכנעני אז בארץ) | Published |
 | 29 | Chapter 11 (part 10): From Joshua to Solomon | `v1_p303+2`–`v1_p305-3` (pp. 261–263, from ואמנם בימי יהושע through עד נחל מצרים וכמה כיוצא בזה) | Published |
-| 30 | Chapter 11 (part 11): Three regions for the sabbatical year and ḥallah | `v1_p305+3`–`v1_p307` (pp. 263–265, from וכן רבותינו ז"ל הזכירו הענין כך through אחרים נטלו אחר מות יהושע) | Published |
+| 30 | Chapter 11 (part 11): Three regions for the sabbatical year and ḥallah | `v1_p305+3`–`v1_p307-3` (pp. 263–265, from וכן רבותינו ז"ל הזכירו הענין כך through אחרים נטלו אחר מות יהושע) | Published |
+| 31 | Chapter 11 (part 12): From the Wadi of Egypt to Mount Hor | `v1_p307+3`–`v1_p308` (pp. 265–266, from נמצא שעולי מצרים through מערבי צפוני) | Published |
 | — | Remainder of Chapter 11 and Chapter 16 | Remainder of core geography & realia | Planned |
 
-Next: p. 265 (`v1_p307+3`), נמצא שעולי מצרים החזיקו כל גבולי ארץ ישראל.
+Next: p. 266 (`v1_p308+4`), וממה שכתבנו יתבאר שארם, שראשו דמשק הוא חוץ למצרי ארץ ישראל המזרחיים.
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–30 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–31 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence
