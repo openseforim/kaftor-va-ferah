@@ -42,16 +42,24 @@ Reader: <https://openseforim.org/kaftor-va-ferah/>
 | 32 | Chapter 11 (part 13): Aram, Tyre, and the laws of the camp | `v1_p308+4`–`v1_p310-3` (pp. 266–268, from וממה שכתבנו יתבאר שארם, שראשו דמשק through חצרות. אבל ערובי תחומין חייבין.) | Published |
 | 33 | Chapter 11 (part 14): Rekem and the frontier towns | `v1_p310+3`–`v1_p313-2` (pp. 268–271, from על מה ששנינו (גיטין ב׳ א׳) through לא היו מכבוש שני) | Published |
 | 34 | Chapter 11 (part 15): The borders of the Torah and the two conquests | `v1_p313+2`–`v1_p314-3` (pp. 271–272, from רבותינו ז"ל לא שנו ולא החליפו through בספרי וזכרנוהו ריש פרק י"ג.) | Published |
-| 35 | Chapter 11 (part 16): Tithes and the status of Acre | `v1_p314+3`–`v1_p316` (pp. 272–274, from אחר שהתבאר זה, אין צריך להזכיר through כמו יום, וכמו שנבאר בנ"ה.) | Published |
+| 35 | Chapter 11 (part 16): Tithes and the status of Acre | `v1_p314+3`–`v1_p316-4` (pp. 272–274, from אחר שהתבאר זה, אין צריך להזכיר through כמו יום, וכמו שנבאר בנ"ה.) | Published |
+| 36 | Chapter 11 (part 17): Beit She’an, Ashkelon, and Caesarea | `v1_p316+4`–`v1_p318-4` (pp. 274–276, from וכן רבי שהתיר בית שאן, וליכא מאן through תקיעה שלשה שברים תרועה ותקיעה.) | Published |
+| 37 | Chapter 11 (part 18): The road from Acre to Keziv | `v1_p318+4`–`v1_p321-1` (pp. 276–279, from ומה שאמרו ז״ל מסכת גיטין פ״ק (ז׳ through שהגליל לדרום צור הוא.) | Published |
+| 38 | Chapter 11 (part 19): From the coast to Antioch | `v1_p321+1`–`v1_p323-4` (pp. 279–281, from סוף דבר שמכבוש עולי מצרים לדרום הוא through רס"ז] כתיב דגר תושב היה.) | Published |
+| 39 | Chapter 11 (part 20): Judah and Galilee | `v1_p323+4`–`v1_p325-3` (pp. 281–283, from לכאורה מסתברא שמה שאמרו תמיד חכמים ז"ל through מרגל את הארץ, ברוך העוזר.) | Published |
+| 40 | Chapter 11 (part 21): From Dan to Safed | `v1_p325+3`–`v1_p327-7` (pp. 283–285, from ונאמר שרצוני שנלך מצפון לדרום המדינות שהם through חלב צפוני מערבי לה הרבה.) | Published |
+| 41 | Chapter 11 (part 22): From Safed to Shechem | `v1_p327+7`–`v1_p330-4` (pp. 285–288, from ועוד אומר אני שנראה היות זאת העיר through שם פרעתון וקורין לו פִרְעְתָּא,) | Published |
+| 42 | Chapter 11 (part 23): From Dan to the Mediterranean | `v1_p330+4`–`v1_p332-5` (pp. 288–290, from עד כה באנו מדן עד הנה למזרח through כל מקום שהים עולה בזעפו.) | Published |
+| 43 | Chapter 11 (part 24): From Beit She’an to Sepphoris | `v1_p332+5`–`v1_p335` (pp. 290–293, from נחזור לבית שאן, למערבו ביושר, בשעה אחת through והיו בה בשוק שמונים אלף) | Published |
 | — | Remainder of Chapter 11 and Chapter 16 | Remainder of core geography & realia | Planned |
 
-Next: p. 274 (`v1_p316+4`), וכן רבי שהתיר בית שאן וליכא מאן דאמר לאו ארץ ישראל הוא.
+Next: p. 293 (`v1_p335+4`), נחזור לשונם, כב׳ שעות למערבו ביושר.
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–35 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–43 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence

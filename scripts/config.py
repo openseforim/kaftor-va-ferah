@@ -140,7 +140,31 @@ PARTS = {
          ["v1_p313+2", "v1_p314-3"]),
     35: ("Chapter 11 (part 16): Tithes and the status of Acre",
          "Where produce comes from and how the Sages treated Acre and Keziv",
-         ["v1_p314+3", "v1_p315", "v1_p316"]),
+         ["v1_p314+3", "v1_p315", "v1_p316-4"]),
+    36: ("Chapter 11 (part 17): Beit She’an, Ashkelon, and Caesarea",
+         "Exemption from tithes and the ritual purity of the frontier towns",
+         ["v1_p316+4", "v1_p317", "v1_p318-4"]),
+    37: ("Chapter 11 (part 18): The road from Acre to Keziv",
+         "The strip of land along the road and the location of the Ladder of Tyre",
+         ["v1_p318+4", "v1_p319", "v1_p320", "v1_p321-1"]),
+    38: ("Chapter 11 (part 19): From the coast to Antioch",
+         "Laodicea, the entrance to Hamath, and the status of Syria",
+         ["v1_p321+1", "v1_p322", "v1_p323-4"]),
+    39: ("Chapter 11 (part 20): Judah and Galilee",
+         "The divisions of the land and how to find its ancient towns",
+         ["v1_p323+4", "v1_p324", "v1_p325-3"]),
+    40: ("Chapter 11 (part 21): From Dan to Safed",
+         "Banias, Birya, and the boundaries of Naphtali",
+         ["v1_p325+3", "v1_p326", "v1_p327-7"]),
+    41: ("Chapter 11 (part 22): From Safed to Shechem",
+         "The honey of Tzofim, the shores of the lake, and Joseph’s tomb",
+         ["v1_p327+7", "v1_p328", "v1_p329", "v1_p330-4"]),
+    42: ("Chapter 11 (part 23): From Dan to the Mediterranean",
+         "Gush Ḥalav, Meron, and the territories of Asher and Zebulun",
+         ["v1_p330+4", "v1_p331", "v1_p332-5"]),
+    43: ("Chapter 11 (part 24): From Beit She’an to Sepphoris",
+         "Jezreel, Shunem, Mount Tabor, and the towns of the valley",
+         ["v1_p332+5", "v1_p333", "v1_p334", "v1_p335"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -171,7 +195,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–35 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–43 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
