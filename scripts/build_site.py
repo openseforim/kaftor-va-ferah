@@ -19,7 +19,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
-import cite  # noqa: E402
+from oskit import cite  # noqa: E402  (citations -> Sefaria links: openseforim/kit, module oskit.cite)
 
 DOCS = ROOT / "docs"
 e = html.escape
@@ -29,8 +29,7 @@ PARTS = C.PARTS
 CALLS = {}    # (page stem, printed call number) -> sequential number 1..K within the part
 PRINTED = {}  # page file -> printed page number (from first line '@ N')
 
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD
 read_blocks, italics = oslib.read_blocks, oslib.italics
 
