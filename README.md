@@ -1,10 +1,14 @@
 # Estori ha-Parḥi, *Kaftor va-Feraḥ* (`כפתור ופרח`)
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
 Paragraph-aligned Hebrew text and English translation of the geography and realia chapters of Estori ha-Parḥi's *Kaftor va-Feraḥ* (1322), based on Abraham Moses Luncz's annotated edition (Jerusalem 1897–1899).
 
-Reader: <https://openseforim.org/kaftor-va-ferah/>
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/kaftor-va-ferah](https://openseforim.org/kaftor-va-ferah/)**
+
+- **Status:** In progress · Chapters 6–9 and 11 complete
+- **Cite:** Estori ha-Parḥi, *Kaftor va-Feraḥ*, Hebrew text (ed. Luncz 1897–99) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/kaftor-va-ferah/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/kaftor-va-ferah/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -75,3 +79,7 @@ Next: Chapter 16, vol. II, p. 377 (v2_p007), הפרק הששה עשר. לבאר 
 ## Licence
 
 Texts and translation: [CC BY-SA 4.0](LICENSE).
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
