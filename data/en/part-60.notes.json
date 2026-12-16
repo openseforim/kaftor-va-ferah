@@ -1,0 +1,22 @@
+{
+  "1": {
+    "he": "אחר כלה זה",
+    "note": "Apparent misprint in Luncz for אחר כל זה ('After all this')."
+  },
+  "2": {
+    "he": "וטורניש קטן וחצי פרוטה)",
+    "note": "Both the arithmetic and punctuation are irregular here: 12½ × 5/4 = 15⅝ silver tournois = 15½ silver tournois plus 1½ small tournois, so 'פרוטה' ('perutah') appears to be an intrusive word or corruption after 'וחצי' ('and a half'), and an unmatched closing parenthesis follows 'פרוטה)' (likely connected to Luncz's remark in FN10 on 'the parenthesized lines')."
+  },
+  "3": {
+    "he": "מנה גדול ק\"ן דרהם, מנה קטן י\"ח דרהם וג' רובעי דרהם",
+    "note": "Estori multiplies the rounded 30 dirhams ('thirty and a trifle') by 5 to obtain 150 (÷ 8 = 18¾), rather than the exact 15⅝ × 2 = 31¼ dirhams (× 5 = 156¼, ÷ 8 = 19 17/32)."
+  },
+  "4": {
+    "he": "וכפירש\"י בעל חמש, ופירש\"י",
+    "note": "In both the printed scan (v2_p037) and the digital Hebrew text, both forms carry gershayim as if abbreviating Rashi's commentary (פירוש רש\"י), whereas in context both represent the French coin parisis (פרשיש above, where 4 parisis = 5 tournois); moreover, 5 perutot exceeds 4 perutot by a quarter of a tournois (a fifth of the parisis itself)."
+  },
+  "5": {
+    "he": "בעל כן הרהב למעלה",
+    "note": "Apparent misprint in Luncz for הרחב ('wide/broad'), as the chalice depicted on the ancient shekel has a pedestal base and flares wide at the top."
+  }
+}

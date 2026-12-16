@@ -5,7 +5,7 @@ Paragraph-aligned Hebrew text and English translation of the geography and reali
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/kaftor-va-ferah](https://openseforim.org/kaftor-va-ferah/)**
 
-- **Status:** In progress · Chapters 6–9 and 11 complete; Chapter 16 is in progress
+- **Status:** Complete · Chapters 6–9, 11, and 16 complete
 - **Cite:** Estori ha-Parḥi, *Kaftor va-Feraḥ*, Hebrew text (ed. Luncz 1897–99) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/kaftor-va-ferah/>.
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/kaftor-va-ferah/issues) on this repository.
 <!-- end of top block -->
@@ -73,15 +73,20 @@ Paragraph-aligned Hebrew text and English translation of the geography and reali
 | 57 | Chapter 16 (part 6): The dirham, the ketubbah, and Mishnah values | `v2_p022+1`–`v2_p026-1` (vol. II, pp. 392–396, from אחר ההקדמה הזאת through אם הוא כסף צורי:) | Published |
 | 58 | Chapter 16 (part 7): Pure silver, French tournois, and the silver mark | `v2_p026+1`–`v2_p030-1` (vol. II, pp. 396–400, from סלע [של תורה] משקלו through כי זה ק"ן וזה קמ"ד :) | Published |
 | 59 | Chapter 16 (part 8): Rashi, Ibn Janaḥ, R. Baruch, the Rosh, and the Rashba | `v2_p030+1`–`v2_p034-4` (vol. II, pp. 400–404, from ונביא בג"ה מה שנמצא through וכל אלו המשקלים כסף צורי.) | Published |
-| — | Chapter 16 (parts 9–16) | `v2_p034+4`–`v2_p058` (vol. II, pp. 404–427; remaining realia, measures, animal tithe, firstborn) | Planned |
-
-Next: Chapter 16 (part 9), vol. II, p. 404 (`v2_p034+4`), נעריך זה החשבון אל מטבע הדרהם.
+| 60 | Chapter 16 (part 9): Ranking the authorities and an eyewitness Second Temple shekel | `v2_p034+4`–`v2_p038-2` (vol. II, pp. 404–407; skips unnumbered coin plate `v2_p035`, from נעריך through והרב בעל) | Published |
+| 61 | Chapter 16 (part 10): Comparing the authorities, the maneh, and the gold dinar | `v2_p038+2`–`v2_p041-1` (vol. II, pp. 407–410, from הנך רואה אל סלע המחלקות through ומעתה נצרף החשבון.) | Published |
+| 62 | Chapter 16 (part 11): Biblical sums: Araunah’s threshing floor, Machpelah, and Joseph’s sale | `v2_p041+1`–`v2_p044-1` (vol. II, pp. 410–413, from בית המקדש הוא בגורן through ורבינו סעדיה תרגם כ' דרהם.) | Published |
+| 63 | Chapter 16 (part 12): Fines, seizing a mitzvah, and rabbinic coin valuations | `v2_p044+1`–`v2_p046-2` (vol. II, pp. 413–415, from גרסי' פרק השותפין שרצו through אם כן נראין דברי הרי"ף ז"ל.) | Published |
+| 64 | Chapter 16 (part 13): Dry and liquid measures: the ḥomer, ephah, omer, and hin | `v2_p046+2`–`v2_p050-1` (vol. II, pp. 415–419, from במדות: פרק איזהו נשך through הרביעית.) | Published |
+| 65 | Chapter 16 (part 14): Drawn water in a mikveh and the measure of a revi'it | `v2_p050+1`–`v2_p052` (vol. II, pp. 419–421, from מקוה שיש בו ארבעים סאה through ושעור חלה אלף ועשרים.) | Published |
+| 66 | Chapter 16 (part 15): Animal tithe and the firstborn of kosher animals | `v2_p053`–`v2_p055-3` (vol. II, pp. 422–424, from נחזור לעניננו, מעשר בהמה through שמא יטמאום עם הארץ.) | Published |
+| 67 | Chapter 16 (part 16): The firstborn donkey and redemption of the firstborn son | `v2_p055+3`–`v2_p058` (vol. II, pp. 424–427, from בכור בהמה טמאה הוא פטר through דליכא למימר הכי מברכינן.) | Published |
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 and 52–59 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 and 52–67 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence

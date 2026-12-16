@@ -213,6 +213,30 @@ PARTS = {
     59: ("Chapter 16 (part 8): Rashi, Ibn Janaḥ, R. Baruch, the Rosh, and the Rashba",
          "Comparing Talmudic and medieval authorities on the sela, five sela'im of redemption, and the maneh",
          ["v2_p030+1", "v2_p031", "v2_p032", "v2_p033", "v2_p034-4"]),
+    60: ("Chapter 16 (part 9): Ranking the authorities and an eyewitness Second Temple shekel",
+         "Ordering eight authorities by coin weight, Estori’s Second Temple shekel, and a synthesis of the sela and maneh",
+         ["v2_p034+4", "v2_p036", "v2_p037", "v2_p038-2"]),
+    61: ("Chapter 16 (part 10): Comparing the authorities, the maneh, and the gold dinar",
+         "Comparing medieval authorities on the maneh and sela, the Rif’s Kairouan maneh, and the gold dinar",
+         ["v2_p038+2", "v2_p039", "v2_p040", "v2_p041-1"]),
+    62: ("Chapter 16 (part 11): Biblical sums: Araunah’s threshing floor, Machpelah, and Joseph’s sale",
+         "Reconciling Samuel and Chronicles on the Temple site, the Cave of Machpelah, and biblical weights in silver and gold",
+         ["v2_p041+1", "v2_p042", "v2_p043", "v2_p044-1"]),
+    63: ("Chapter 16 (part 12): Fines, seizing a mitzvah, and rabbinic coin valuations",
+         "Fixed Talmudic fines, seizing a mitzvah from another, stolen grain, and whether rabbinic fines follow local coin weights",
+         ["v2_p044+1", "v2_p045", "v2_p046-2"]),
+    64: ("Chapter 16 (part 13): Dry and liquid measures: the ḥomer, ephah, omer, and hin",
+         "Biblical and rabbinic dry and liquid measures, their silver-weight equivalents, and the measure of a revi'it",
+         ["v2_p046+2", "v2_p047", "v2_p048", "v2_p049", "v2_p050-1"]),
+    65: ("Chapter 16 (part 14): Drawn water in a mikveh and the measure of a revi'it",
+         "Three logs of drawn water in a mikveh, channeled conduits, and Maimonides and Naḥmanides on the revi'it and challah",
+         ["v2_p050+1", "v2_p051", "v2_p052"]),
+    66: ("Chapter 16 (part 15): Animal tithe and the firstborn of kosher animals",
+         "Laws of the animal tithe and firstborn kosher livestock outside the Land of Israel",
+         ["v2_p053", "v2_p054", "v2_p055-3"]),
+    67: ("Chapter 16 (part 16): The firstborn donkey and redemption of the firstborn son",
+         "Redeeming or decapitating the firstborn donkey, the order and blessings of pidyon ha-ben, and conditional gifts",
+         ["v2_p055+3", "v2_p056", "v2_p057", "v2_p058"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -243,7 +267,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 and 52–59 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 and 52–67 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -259,7 +283,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapters 6–9 and 11 complete; Chapter 16 is in progress",
+    "status_label": "Complete · Chapters 6–9, 11, and 16 complete",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",

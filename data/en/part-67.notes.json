@@ -1,0 +1,22 @@
+{
+  "1": {
+    "he": "רב נחמן בריה דרב",
+    "note": "The father's name is omitted in the printed text; standard Bekhorot 11a reads רב נחמן בריה דרב יוסף (\"Rav Naḥman son of Rav Joseph\")."
+  },
+  "2": {
+    "he": "בשורש הרביעי",
+    "note": "Estori prints \"in the fourth principle,\" whereas the standard Ibn Tibbon translation of Maimonides' Sefer ha-Mitzvot (Positive Commandment 81) reads בשורש השביעי (\"in the seventh principle\")."
+  },
+  "3": {
+    "he": "כי צדיק יהיה מחייב זה",
+    "note": "The printed phrase כי צדיק יהיה (literally \"that a righteous/just [argument] would...\") is obscure; the standard Ibn Tibbon translation of Sefer ha-Mitzvot (Positive Commandment 81) reads כי ההיקש מחייב זה (\"for analogy necessitates this\")."
+  },
+  "4": {
+    "he": "ובאורה מסכת קידושין פ\"ק (ח' א')",
+    "note": "The syntax jumping from Sefer ha-Orah to Kiddushin 1 (8a) is compressed, and Kiddushin 8a discusses the valuation of redemption items rather than the two blessings, which appear in Pesachim 121b (cited immediately below as 121a)."
+  },
+  "5": {
+    "he": "לא גמרת ויהבת לי מידעם? הילך",
+    "note": "Estori's text omits ביש (\"bad\") after מידעם (\"something\") and prints הילך (\"here [for you]\") instead of הילכך (\"therefore\"). Standard Bekhorot 51b reads: לא גמרת ויהיבת – מידעם ביש, הילכך אין בנו פדוי (\"You did not give with full intent—[you did] a bad thing; therefore his son is not redeemed\")."
+  }
+}
