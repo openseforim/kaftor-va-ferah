@@ -110,8 +110,10 @@ def parse_pages(stems):
 
             def _num(m):
                 nonlocal seq
-                seq += 1
                 orig = m.group(1)
+                if orig in local:
+                    return f"⟦{local[orig]}⟧"
+                seq += 1
                 local[orig] = seq
                 pending[orig] = seq
                 CALLS[(stem, orig)] = seq
@@ -161,7 +163,7 @@ def parse_pages(stems):
                         cur = None
                         continue
                     sys.exit(f"{stem}: footnote {orig} has no call in the text")
-            elif cur and s and mode != "+":
+            elif cur and s:
                 if first and mode == "-" and kth == 0:
                     cur[2] += f" {{page:{stem}}}"
                     first = False
@@ -171,10 +173,19 @@ def parse_pages(stems):
     return units, notes
 
 
-def fmt_en(text, before=""):
+def fmt_en(text, before="", seen_fn=None):
     text = cite.link_outside_osv(italics(e(text, quote=False)), before)
     text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
-    text = re.sub(r"\{(\d{1,3})\}", r'<sup class="fn" id="fnref-\1"><a href="#fn-\1">\1</a></sup>', text)
+    if seen_fn is None:
+        text = re.sub(r"\{(\d{1,3})\}", r'<sup class="fn" id="fnref-\1"><a href="#fn-\1">\1</a></sup>', text)
+    else:
+        def _fnref(m):
+            n = m.group(1)
+            if n in seen_fn:
+                return f'<sup class="fn"><a href="#fn-{n}">{n}</a></sup>'
+            seen_fn.add(n)
+            return f'<sup class="fn" id="fnref-{n}"><a href="#fn-{n}">{n}</a></sup>'
+        text = re.sub(r"\{(\d{1,3})\}", _fnref, text)
     return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
 
 
@@ -189,7 +200,7 @@ def part_page(num):
     for stem in dict.fromkeys(split_spec(s)[0] for s in stems):
         if not (DOCS / "scans" / f"{stem}.jpg").exists():
             sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
-    rows, cur = [], None
+    rows, cur, seen_fn = [], None, set()
     for i, ((kind, h), x) in enumerate(zip(units, en), 1):
         cls = "row head" if kind == "h" else "row"
         starts = [m.group(1) for m in TOK.finditer(h)]
@@ -199,7 +210,7 @@ def part_page(num):
         lab = f"row {i}, " + (f"p. {nums[0]}" if len(nums) == 1 else f"pp. {nums[0]}–{nums[-1]}")
         rows.append(
             f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
-            f'<p class="en">{fmt_en(x)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h, None)}</p></div>'
+            f'<p class="en">{fmt_en(x, seen_fn=seen_fn)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h, None)}</p></div>'
         )
         # Luncz repeats the same call on p. 310 without repeating its note.
         if num == 50 and "¹)" in h:

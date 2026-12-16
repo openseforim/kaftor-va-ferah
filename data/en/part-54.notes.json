@@ -1,0 +1,14 @@
+{
+  "1": {
+    "he": "במנה צורי, בפרוטה של מקדש. / כתב הגאון",
+    "note": "Mishnah Bekhorot 8:7 (49b) ends at במנה צורי and does not contain בפרוטה של מקדש. The phrase appears to introduce the next paragraph's discussion of the perutah used in betrothal (reading מְקַדֵּשׁ 'one who betroths' or possibly a corruption of קידושין/מקודש), with the printed comma and paragraph break misplaced."
+  },
+  "2": {
+    "he": "בזוזא דששכ\"נ",
+    "note": "Opaque abbreviation or corrupt reading in the printed quotation of the Rif on Kiddushin, left unexplained by Luncz."
+  },
+  "3": {
+    "he": "שבעה גרעיני חרוב ומשהו",
+    "note": "Arithmetic discrepancy: in U9, Estori equates 1 zuz (dinar) with 96 barleycorns = 24 qirats (carob seeds), so slightly less than half a dinar would be ~11+ carob seeds, not 7+ (7+ carob seeds would instead be slightly less than half of a 16-qirat dirham). Furthermore, reckoning the sela (96 qirats) at 20 asperi yields 4.8 qirats (1/5 dinar) per asper."
+  }
+}

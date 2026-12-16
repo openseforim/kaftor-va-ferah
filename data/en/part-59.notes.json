@@ -1,0 +1,30 @@
+{
+  "1": {
+    "he": "שהוא דרהם פחות נ' קירט וחצי",
+    "note": "Apparent misprint or scribal error for ג' קירט וחצי ('three and a half qirats'): since 1 dirham = 16 qirats, 3/4 dirham + 1/2 qirat = 12.5 qirats, which is 1 dirham minus 3.5 qirats (ג' and נ' are easily confused)."
+  },
+  "2": {
+    "he": "י\"ו זוז שלמים כלומר י\"ו דינרין, ולא היה חייב לו אלא י\"ו פחות שליש",
+    "note": "All three occurrences of י\"ו (16) are an apparent misprint or scribal error for י\"ז (17): Rav Ashi sent שבסר זוזי (17 zuzim, U3), 5 biblical sela'im equal 5 × 3⅓ = 16⅔ = 17 − ⅓ dinars, and adding the 3 zuzim demanded by the priest brings 17 to 20."
+  },
+  "3": {
+    "he": "כ\"ח זוזים וחצי זוז וחצי שתות",
+    "note": "28 + 1/2 + 1/12 = 28 7/12, whereas Estori's own division 144 ÷ 5 yields 28 4/5 (a difference of 13/60 zuz). The quoted Gaonic responsum either reflects a slightly different ratio or a textual corruption in the fraction."
+  },
+  "4": {
+    "he": "נוסיף שליש לכל אחד",
+    "note": "Arithmetic slip by Estori: since 1/3 of a dirham nuqra is copper and 2/3 is pure silver, converting pure-silver weight into dirham nuqra value requires multiplying by 3/2—i.e., adding one half (as Estori himself does in U7 and U14), not one third."
+  },
+  "5": {
+    "he": "ו' דרהם ורובע אלא משהו",
+    "note": "Minor sign slip: subtracting (31 1/4 − ε) (Rashi on the Torah) from 37 1/2 (Rashi on the Gemara) gives 6 1/4 + ε ('plus a trifle'), not 6 1/4 − ε."
+  },
+  "6": {
+    "he": "מנה גדול ב' זקוקים פחות אוקיא שהם ט\"ו אוקיא, מנה קטן אוקיא וחצי ורובע ושמינית שבאוקיא",
+    "note": "Arithmetic slip: Estori multiplied the 5-sela figure (1/2 zakuk − 1/4 oz = 3 3/4 oz) by 4 instead of 5, obtaining 15 oz (2 zakuk − 1 oz) instead of 18 3/4 oz (2 1/2 zakuk − 1 1/4 oz), and then divided that erroneous 15 oz by 8 to get 1 7/8 oz instead of 2 11/32 oz."
+  },
+  "7": {
+    "he": "משנא דתלמודא",
+    "note": "Apparent typographical error in Luncz for לישנא דתלמודא ('a Talmudic expression')."
+  }
+}

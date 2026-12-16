@@ -5,7 +5,7 @@ Paragraph-aligned Hebrew text and English translation of the geography and reali
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/kaftor-va-ferah](https://openseforim.org/kaftor-va-ferah/)**
 
-- **Status:** In progress · Chapters 6–9 and 11 complete
+- **Status:** In progress · Chapters 6–9 and 11 complete; Chapter 16 is in progress
 - **Cite:** Estori ha-Parḥi, *Kaftor va-Feraḥ*, Hebrew text (ed. Luncz 1897–99) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/kaftor-va-ferah/>.
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/kaftor-va-ferah/issues) on this repository.
 <!-- end of top block -->
@@ -65,15 +65,23 @@ Paragraph-aligned Hebrew text and English translation of the geography and reali
 | 49 | Chapter 11 (part 30): The northern tribes and the limits of settlement | `v1_p348+3`–`v1_p350-5` (pp. 306–308, from וזבולון, מזרחו אינו הולך עד הירדן מפני through במה מדליקין (שבת כ״ו א׳).) | Published |
 | 50 | Chapter 11 (part 31): Across the Jordan | `v1_p350+5`–`v1_p353-3` (pp. 308–311, from בכתבי הקדש נזכרים עיירות השבטים אשר בחלקיהם: through מאתים] וארבעים וששה שנים, ושופטים) | Published |
 | 51 | Chapter 11 (part 32): From Mahanaim to the Sea of Galilee | `v1_p353+3`–`v1_p354` (pp. 311–312, from עוד כתיב גבי חלק גד (יהושע י"ג through מן הירדן מזרח השמש וכו'.) | Published |
-| — | Chapter 16 | Remainder of core geography & realia | Planned |
+| 52 | Chapter 16 (part 1): Priestly gifts in the Land and abroad | `v2_p007`–`v2_p009-3` (vol. II, pp. 377–379, from הפרק הששה עשר through דכהנא הוא מסייע כהני) | Published |
+| 53 | Chapter 16 (part 2): R. Yoḥanan, the laws of the gifts, and first shearings | `v2_p009+3`–`v2_p013-1` (vol. II, pp. 379–383, from ואין ספק דרבי יוחנן through חלקנו על ס"ד.) | Published |
+| 54 | Chapter 16 (part 3): The perutah, provincial silver, and the zuz | `v2_p013+1`–`v2_p016-1` (vol. II, pp. 383–386, from במקום הזה ראיתי להאריך through ואין-כל.) | Published |
+| 55 | Chapter 16 (part 4): The shekel, the sela, and Maimonides on the perutah | `v2_p016+1`–`v2_p019-1` (vol. II, pp. 386–389, from שקל הוא לשון תורה through מספיק לכל.) | Published |
+| 56 | Chapter 16 (part 5): Rav Hai Gaon, the Rif, Tyrian silver, and the kikar | `v2_p019+1`–`v2_p022-1` (vol. II, pp. 389–392, from ונאמר: רבינו האיי ז"ל through כי הכיכר מאה ליטרין, ע"כ.) | Published |
+| 57 | Chapter 16 (part 6): The dirham, the ketubbah, and Mishnah values | `v2_p022+1`–`v2_p026-1` (vol. II, pp. 392–396, from אחר ההקדמה הזאת through אם הוא כסף צורי:) | Published |
+| 58 | Chapter 16 (part 7): Pure silver, French tournois, and the silver mark | `v2_p026+1`–`v2_p030-1` (vol. II, pp. 396–400, from סלע [של תורה] משקלו through כי זה ק"ן וזה קמ"ד :) | Published |
+| 59 | Chapter 16 (part 8): Rashi, Ibn Janaḥ, R. Baruch, the Rosh, and the Rashba | `v2_p030+1`–`v2_p034-4` (vol. II, pp. 400–404, from ונביא בג"ה מה שנמצא through וכל אלו המשקלים כסף צורי.) | Published |
+| — | Chapter 16 (parts 9–16) | `v2_p034+4`–`v2_p058` (vol. II, pp. 404–427; remaining realia, measures, animal tithe, firstborn) | Planned |
 
-Next: Chapter 16, vol. II, p. 377 (v2_p007), הפרק הששה עשר. לבאר קצת דיני מתנות כהונה, הזרוע והלחיים והקבה.
+Next: Chapter 16 (part 9), vol. II, p. 404 (`v2_p034+4`), נעריך זה החשבון אל מטבע הדרהם.
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 and 52–59 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence

@@ -189,6 +189,30 @@ PARTS = {
     51: ("Chapter 11 (part 32): From Mahanaim to the Sea of Galilee",
          "The Jabbok, Jabesh-gilead, and the boundaries of Gad",
          ["v1_p353+3", "v1_p354"]),
+    52: ("Chapter 16 (part 1): Priestly gifts in the Land and abroad",
+         "Foreleg, cheeks, and maw in Israel and outside the Land, and the story of Rav Kahana and R. Yoḥanan",
+         ["v2_p007", "v2_p008", "v2_p009-3"]),
+    53: ("Chapter 16 (part 2): R. Yoḥanan, the laws of the gifts, and first shearings",
+         "R. Yoḥanan ben Nappaḥa, exemptions for priests and Levites, and the laws of the first of the shearings",
+         ["v2_p009+3", "v2_p010", "v2_p011", "v2_p012", "v2_p013-1"]),
+    54: ("Chapter 16 (part 3): The perutah, provincial silver, and the zuz",
+         "Introducing coin weights, the perutah of Rav Hai Gaon and the Rif, and the zuz of ninety-six barleycorns",
+         ["v2_p013+1", "v2_p014", "v2_p015", "v2_p016-1"]),
+    55: ("Chapter 16 (part 4): The shekel, the sela, and Maimonides on the perutah",
+         "Biblical shekel and beka, rabbinic sela, and Maimonides’ reckoning of thirty-two barleycorns to the shekel",
+         ["v2_p016+1", "v2_p017", "v2_p018", "v2_p019-1"]),
+    56: ("Chapter 16 (part 5): Rav Hai Gaon, the Rif, Tyrian silver, and the kikar",
+         "The maneh, the qirat and ḥabbah, gold dinars, darkons, Tyrian and provincial silver, and the talent",
+         ["v2_p019+1", "v2_p020", "v2_p021", "v2_p022-1"]),
+    57: ("Chapter 16 (part 6): The dirham, the ketubbah, and Mishnah values",
+         "Arab and Canaanite dirhams, copper fulus, Maimonides’ bekhorot and ketubbah weights, and Mishnah valuations",
+         ["v2_p022+1", "v2_p023", "v2_p024", "v2_p025", "v2_p026-1"]),
+    58: ("Chapter 16 (part 7): Pure silver, French tournois, and the silver mark",
+         "Converting between coin systems, local currencies in Egypt and Acre, and French silver tournois and marks",
+         ["v2_p026+1", "v2_p027", "v2_p028", "v2_p029", "v2_p030-1"]),
+    59: ("Chapter 16 (part 8): Rashi, Ibn Janaḥ, R. Baruch, the Rosh, and the Rashba",
+         "Comparing Talmudic and medieval authorities on the sela, five sela'im of redemption, and the maneh",
+         ["v2_p030+1", "v2_p031", "v2_p032", "v2_p033", "v2_p034-4"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -219,7 +243,7 @@ index is planned once the core chapters are complete.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 and 52–59 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -235,7 +259,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · Chapters 6–9 and 11 complete",
+    "status_label": "In progress · Chapters 6–9 and 11 complete; Chapter 16 is in progress",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
