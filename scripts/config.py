@@ -237,6 +237,18 @@ PARTS = {
     67: ("Chapter 16 (part 16): The firstborn donkey and redemption of the firstborn son",
          "Redeeming or decapitating the firstborn donkey, the order and blessings of pidyon ha-ben, and conditional gifts",
          ["v2_p055+3", "v2_p056", "v2_p057", "v2_p058"]),
+    68: ("Chapter 47 (Transjordan, part 1): Edom, Moab, Ammon, and the geography of Transjordan",
+         "Estori’s tour from Edom (al-Shawbak) through Moab, Arnon, Heshbon, Jabbok, Gilead, Bashan, Golan, and Mount Hermon, and Sihon’s conquest",
+         ["v2_p261+1", "v2_p262", "v2_p263", "v2_p264", "v2_p265-1"]),
+    69: ("Chapter 47 (Transjordan, part 2): Sihon, Og, and what the Sages mean by Ammon and Moab",
+         "Dividing the conquered territories, why Sihon’s and Og’s lands kept their older names, karka einah nigzelet, and Transjordan in Tannaitic sources",
+         ["v2_p265+1", "v2_p266", "v2_p267-2"]),
+    70: ("Chapter 47 (Transjordan, part 3): Tithes, Sabbatical law, and first fruits in Transjordan",
+         "Rabbinic authorities (R. Samson, Semag, Rabbenu Tam, Rashi, Maimonides) on Ammon and Moab versus Transjordan proper for tithes, Sabbatical produce, and bikkurim",
+         ["v2_p267+2", "v2_p268", "v2_p269-2"]),
+    71: ("Chapter 47 (Transjordan, part 4): The dimensions of Moses’ conquest and his kingship",
+         "Equating Moses’ Transjordan with western Israel, cities of refuge, hints of the Messiah, and Moses’ kingship, birth, and burial between Reuben and Gad",
+         ["v2_p269+2", "v2_p270", "v2_p271", "v2_p272-2"]),
 }
 
 ABOUT = """Ishtori (Estori) ha-Parḥi (c. 1280–c. 1355), a Provençal scholar exiled from France in 1306 who settled in
@@ -261,13 +273,14 @@ and is neither used as a base text nor translated here.</li>
 <ul>
 <li><b>Selected chapters.</b> This edition focuses on the geography and realia chapters: Chapters 6–9 (Jerusalem, the
 Jordan, Beit She'an, Gaza, Ashkelon, Tiberias, walled towns, Mediterranean islands), Chapter 11 (borders and towns of
-the Land of Israel), and Chapter 16 (priestly gifts, redemption of the firstborn, coins, weights, and measures). A place index drawing on Estori's sites and Luncz's
-index is planned once the core chapters are complete.</li>
+the Land of Israel), Chapter 16 (priestly gifts, redemption of the firstborn, coins, weights, and measures), and the
+geographical section of Chapter 47 (Edom, Moab, Ammon, Sihon, Og, and Moses' Transjordan conquest). A
+<a href="places.html">place index</a> lists Estori's sites and Arabic identifications across all translated parts.</li>
 <li><b>Rows.</b> Long printed blocks are divided into readable Hebrew/English paragraph pairs at natural topic shifts.</li>
 <li><b>English.</b> Close to the Hebrew; Estori's citations are kept as he gives them and linked where matched in the
 Sefaria corpus, with the translator's biblical and explanatory additions in <span class="ref">[gray brackets]</span>.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
-<li><b>Translator.</b> Parts 1–3 and 52–67 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 were translated by Codex (OpenAI).</li>
+<li><b>Translator.</b> Parts 1–3 and 52–71 were translated by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 were translated by Codex (OpenAI).</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -283,7 +296,7 @@ WORK = {
     "title_he": TITLE_HE,
     "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
     "source_lang": "Hebrew",
-    "status_label": "Complete · Chapters 6–9, 11, and 16 complete",
+    "status_label": "Complete · Chapters 6–9, 11, 16, and 47 (Transjordan) complete",
     "start": "part-01.html",
     "start_label": "Chapter 6 (part 1)",
     "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",

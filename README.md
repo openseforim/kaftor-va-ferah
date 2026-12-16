@@ -5,7 +5,7 @@ Paragraph-aligned Hebrew text and English translation of the geography and reali
 <!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
 **[Read it at openseforim.org/kaftor-va-ferah](https://openseforim.org/kaftor-va-ferah/)**
 
-- **Status:** Complete · Chapters 6–9, 11, and 16 complete
+- **Status:** Complete · Chapters 6–9, 11, 16, and 47 (Transjordan) complete
 - **Cite:** Estori ha-Parḥi, *Kaftor va-Feraḥ*, Hebrew text (ed. Luncz 1897–99) with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/kaftor-va-ferah/>.
 - **Found a mistake?** [Open an issue](https://github.com/openseforim/kaftor-va-ferah/issues) on this repository.
 <!-- end of top block -->
@@ -81,12 +81,16 @@ Paragraph-aligned Hebrew text and English translation of the geography and reali
 | 65 | Chapter 16 (part 14): Drawn water in a mikveh and the measure of a revi'it | `v2_p050+1`–`v2_p052` (vol. II, pp. 419–421, from מקוה שיש בו ארבעים סאה through ושעור חלה אלף ועשרים.) | Published |
 | 66 | Chapter 16 (part 15): Animal tithe and the firstborn of kosher animals | `v2_p053`–`v2_p055-3` (vol. II, pp. 422–424, from נחזור לעניננו, מעשר בהמה through שמא יטמאום עם הארץ.) | Published |
 | 67 | Chapter 16 (part 16): The firstborn donkey and redemption of the firstborn son | `v2_p055+3`–`v2_p058` (vol. II, pp. 424–427, from בכור בהמה טמאה הוא פטר through דליכא למימר הכי מברכינן.) | Published |
+| 68 | Chapter 47 (Transjordan, part 1): Edom, Moab, Ammon, and the geography of Transjordan | `v2_p261+1`–`v2_p265-1` (vol. II, pp. 630–634, from אגיד לך מה שהראו לנו through ולא אבה סיחון מלך חשבון העבירנו בו:) | Published |
+| 69 | Chapter 47 (Transjordan, part 2): Sihon, Og, and what the Sages mean by Ammon and Moab | `v2_p265+1`–`v2_p267-2` (vol. II, pp. 634–636, from עכשו הוצרכנו לחפש through והם למזרח הירדן.) | Published |
+| 70 | Chapter 47 (Transjordan, part 3): Tithes, Sabbatical law, and first fruits in Transjordan | `v2_p267+2`–`v2_p269-2` (vol. II, pp. 636–638, from מסתברא שסתם עבר הירדן through לדרום סיחון ועוג וכמו שקדם.) | Published |
+| 71 | Chapter 47 (Transjordan, part 4): The dimensions of Moses’ conquest and his kingship | `v2_p269+2`–`v2_p272-2` (vol. II, pp. 638–641, from וברוך אל עליון through פרשת חקת (כ' י"ח) על זה.) | Published |
 
 ## Sources and Method
 
 - **Base text:** A. M. Luncz, Jerusalem 1897–1899 (public domain), digitized at HebrewBooks [32811](https://hebrewbooks.org/32811) (Part 1) and [32812](https://hebrewbooks.org/32812) (Part 2).
 - **OCR:** Kraken with PP-OCRv6 (`data/he_raw/`), proofread line by line against 2× strips of the scan (`data/he/`). Printed spelling, abbreviations, and Luncz's public-domain footnotes are preserved.
-- **Translation:** Parts 1–3 and 52–67 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`.
+- **Translation:** Parts 1–3 and 52–71 by Gemini (Google), directed and reviewed by Ezra Brand. Parts 4–51 by Codex (OpenAI) (`data/en/`). References are checked against local Sefaria corpora; uncertain readings are marked `⚠n` and explained in `part-NN.notes.json`. Includes a curated `312`-entry place index (`data/index/places.json`, `scripts/places_index.py`).
 - **Site build:** `py -3.13 -I scripts/make_scans.py ...` and `py -3.13 -I scripts/build_site.py` (uses `../openseforim-site/tools/oslib.py`).
 
 ## Licence

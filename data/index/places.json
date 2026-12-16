@@ -1,0 +1,3472 @@
+[
+  {
+    "id": "jerusalem",
+    "region": "jerusalem",
+    "name": "Jerusalem",
+    "he": "ירושלים",
+    "note": "Holy city and eternal sanctuary on the border of Judah and Benjamin (Shalem, Yireh; Lat. 32°).",
+    "patterns": [
+      "Jerusalem",
+      "Yerushalem",
+      "Shalem",
+      "Yireh"
+    ]
+  },
+  {
+    "id": "temple-mount",
+    "region": "jerusalem",
+    "name": "Temple Mount",
+    "he": "הר הבית",
+    "note": "500×500 cubits; contains Soreg, Ḥeil, Women's Court, Azarah, and gates (Shushan, Ḥuldah, Tadi, Kiponus, Nikanor, Parbar).",
+    "patterns": [
+      "Temple Mount",
+      "Soreg",
+      "Ḥeil",
+      "Shushan Gate",
+      "Ḥuldah Gates",
+      "Tadi",
+      "Kiponus Gate",
+      "Gate of Nikanor",
+      "Nikanor's Gate",
+      "Gates of Nikanor",
+      "Parbar",
+      "Women's Court",
+      "Court of Israel",
+      "Court of the Priests",
+      "the Shop"
+    ]
+  },
+  {
+    "id": "mount-moriah",
+    "region": "jerusalem",
+    "name": "Mount Moriah",
+    "he": "הר המוריה",
+    "note": "Sacred mountain in Jerusalem (Exod 15:17), site of the Temple above the Valley of Jehoshaphat.",
+    "patterns": [
+      "Mount Moriah",
+      "Land of Moriah"
+    ]
+  },
+  {
+    "id": "even-shetiyyah",
+    "region": "jerusalem",
+    "name": "Even Shetiyyah (Foundation Stone)",
+    "he": "אבן שתייה",
+    "note": "Stone in the Holy of Holies from the First Prophets, called navel of the earth (Yoma 53b; PRE 35).",
+    "patterns": [
+      "Even Shetiyyah",
+      "Foundation Stone"
+    ]
+  },
+  {
+    "id": "chamber-of-hewn-stone",
+    "region": "jerusalem",
+    "name": "Chamber of Hewn Stone",
+    "he": "לשכת הגזית",
+    "note": "Seat of the Great Court in the Temple Courtyard and first stage of the Sanhedrin's exile (Sanhedrin 86b).",
+    "patterns": [
+      "Chamber of Hewn Stone"
+    ]
+  },
+  {
+    "id": "gates-of-mercy",
+    "region": "jerusalem",
+    "name": "Gates of Mercy",
+    "he": "שערי רחמים / באב אלרחמה",
+    "note": "Two closed iron gates in the eastern Temple Mount wall north of Shushan Gate (Arabic: Bab al-Raḥma); prayer site.",
+    "patterns": [
+      "Gates of Mercy",
+      "Bab al-Raḥma"
+    ]
+  },
+  {
+    "id": "gate-of-the-tribes",
+    "region": "jerusalem",
+    "name": "Gate of the Tribes",
+    "he": "שער השבטים",
+    "note": "Gate at the northeastern corner of the Temple Mount, with ash-covered earth outside; linked to Gehenna's entrance.",
+    "patterns": [
+      "Gate of the Tribes",
+      "Sha'ar ha-Shevatim"
+    ]
+  },
+  {
+    "id": "araunah-threshing-floor",
+    "region": "jerusalem",
+    "name": "Threshing Floor of Araunah",
+    "he": "גורן ארוונה / ארנן",
+    "note": "Jebusite site purchased by David for the Temple (2 Sam 24:24; 1 Chr 21:25); priced in tournois and dirhams.",
+    "patterns": [
+      "threshing floor of King Araunah",
+      "threshing floor of Araunah",
+      "Ornan"
+    ]
+  },
+  {
+    "id": "zion",
+    "region": "jerusalem",
+    "name": "Zion",
+    "he": "ציון",
+    "note": "Holy hill and City of David; mountains of Zion comprise Zion, Mount Moriah, Mount of Olives, and Ein Etam.",
+    "patterns": [
+      "Zion"
+    ]
+  },
+  {
+    "id": "city-of-david",
+    "region": "jerusalem",
+    "name": "City of David",
+    "he": "עיר דוד",
+    "note": "Seat of kingship on Mount Zion, adjoining the Millo (1 Chr 11:8).",
+    "patterns": [
+      "City of David"
+    ]
+  },
+  {
+    "id": "millo",
+    "region": "jerusalem",
+    "name": "Millo",
+    "he": "מלוא",
+    "note": "Citadel structure on Mount Zion built around from the City of David (1 Chr 11:8).",
+    "patterns": [
+      "Millo"
+    ]
+  },
+  {
+    "id": "mount-of-olives",
+    "region": "jerusalem",
+    "name": "Mount of Olives",
+    "he": "הר הזיתים / הר המשחה",
+    "note": "East of Jerusalem across the Kidron; site of the Red Heifer burning (Parah 3:6) and Huldah's tomb in Estori's day.",
+    "patterns": [
+      "Mount of Olives",
+      "Mount of Anointing"
+    ]
+  },
+  {
+    "id": "tomb-of-huldah",
+    "region": "jerusalem",
+    "name": "Tomb of Huldah",
+    "he": "קבר חולדה",
+    "note": "Placed in Jerusalem by Tosefta Bava Batra 1; seen by Estori atop the Mount of Olives, south of the Red Heifer site.",
+    "patterns": [
+      "tomb of Huldah"
+    ]
+  },
+  {
+    "id": "kidron-jehoshaphat",
+    "region": "jerusalem",
+    "name": "Wadi Kidron / Valley of Jehoshaphat",
+    "he": "נחל קדרון / עמק יהושפט",
+    "note": "Valley east of Mount Moriah into which the Temple tombs' subterranean channel drained (Tosefta Bava Batra 1).",
+    "patterns": [
+      "Wadi Kidron",
+      "Valley of Jehoshaphat"
+    ]
+  },
+  {
+    "id": "siloam",
+    "region": "jerusalem",
+    "name": "Pool of Siloam",
+    "he": "שילוח",
+    "note": "Jerusalem spring whose waters diminished during the Roman siege (Tosefta Parah 9; Arakhin 10b).",
+    "patterns": [
+      "Siloam"
+    ]
+  },
+  {
+    "id": "ein-etam",
+    "region": "jerusalem",
+    "name": "Ein Etam",
+    "he": "עין עיטם",
+    "note": "Spring 23 cubits above the Temple Courtyard floor, supplying water by aqueduct (Yoma 31a; Zevaḥim 54b).",
+    "patterns": [
+      "Ein Etam"
+    ]
+  },
+  {
+    "id": "beit-ha-deshen",
+    "region": "jerusalem",
+    "name": "Beit ha-Deshen",
+    "he": "בית הדשן",
+    "note": "Place of the ashes north of Jerusalem where burned offerings were cremated; a low mound in the outer cemetery.",
+    "patterns": [
+      "Beit ha-Deshen"
+    ]
+  },
+  {
+    "id": "tzofim",
+    "region": "jerusalem",
+    "name": "Ha-Tzofim (Mount Scopus)",
+    "he": "הצופים",
+    "note": "Vantage point ~half an hour out where Jerusalem first comes into view and pilgrims rend garments (Pesaḥim 49a).",
+    "patterns": [
+      "(?:Ha-)?Tzofim"
+    ]
+  },
+  {
+    "id": "cave-of-zedekiah",
+    "region": "jerusalem",
+    "name": "Cave of Zedekiah",
+    "he": "מערת צדקיהו",
+    "note": "Large cave inside Jerusalem's northern wall (Eruvin 61b); printed text reads Hezekiah, corrected to Zedekiah.",
+    "patterns": [
+      "cave of \\(Hezekiah\\)"
+    ]
+  },
+  {
+    "id": "beit-pagei",
+    "region": "jerusalem",
+    "name": "Beit Pagei",
+    "he": "בית פגי",
+    "note": "Place near or just outside the Temple Courtyard / Jerusalem wall where the two loaves and showbread were valid.",
+    "patterns": [
+      "Beit Pagei",
+      "Beit Pagi"
+    ]
+  },
+  {
+    "id": "beit-honyo",
+    "region": "jerusalem",
+    "name": "Temple of Ḥonyo (Onias)",
+    "he": "בית חוניו",
+    "note": "Altar built by Ḥonyo son of Shimon the Just in Alexandria, Egypt (Menaḥot 109a); stood 200 years.",
+    "patterns": [
+      "Temple of Ḥonyo",
+      "Temple of Onias"
+    ]
+  },
+  {
+    "id": "shiloh",
+    "region": "jerusalem",
+    "name": "Shiloh",
+    "he": "שילה / סאילון",
+    "note": "Pre-Temple sanctuary 3 hours south of Shechem (Arabic: Sailun); marked by Qubbat al-Sakina.",
+    "patterns": [
+      "Shiloh",
+      "Sailun",
+      "Qubbat al-Sakina",
+      "Ma’ida Bani Isra’il"
+    ]
+  },
+  {
+    "id": "nov",
+    "region": "jerusalem",
+    "name": "Nov (Nob)",
+    "he": "נוב",
+    "note": "City of priests where the Tabernacle stood with Gibeon for 57 years; ~3 hours west of Ramah and 2 east of Ramla.",
+    "patterns": [
+      "Nov",
+      "Nob"
+    ]
+  },
+  {
+    "id": "gibeon",
+    "region": "jerusalem",
+    "name": "Gibeon",
+    "he": "גבעון",
+    "note": "Sanctuary site in Benjamin near Nob (57 years before Jerusalem; Zevaḥim 118b); battleground before Abner's flight.",
+    "patterns": [
+      "Gibeon"
+    ]
+  },
+  {
+    "id": "modiim",
+    "region": "judah",
+    "name": "Modi‘im",
+    "he": "מודיעים / מודיעין",
+    "note": "Town 15 mil from Jerusalem (Pesaḥim 93b), distinguished by Estori from Galilean Modi‘it near Beit She'an.",
+    "patterns": [
+      "Modi[‘’']i[mn]"
+    ]
+  },
+  {
+    "id": "judah-territory",
+    "region": "judah",
+    "name": "Judah / Judea (Territory)",
+    "he": "ארץ יהודה / נחלת יהודה",
+    "note": "Southern half of the Land of Israel, ~5 days' journey from the Wadi of Egypt to northern Jerusalem.",
+    "patterns": [
+      "Judea",
+      "land of Judah",
+      "territory of Judah",
+      "portion of Judah",
+      "tribe of Judah",
+      "allotment of Judah",
+      "cities of Judah",
+      "people of Judah",
+      "south of Judah",
+      "northern edge of Judah",
+      "northern Judah",
+      "southern Judah",
+      "Judah’s portion",
+      "Judah is in the south",
+      "portions of Judah",
+      "between Judah and Benjamin",
+      "between Judah and Ephraim",
+      "west of Judah",
+      "into Judah",
+      "from Judah"
+    ]
+  },
+  {
+    "id": "benjamin-territory",
+    "region": "judah",
+    "name": "Territory of Benjamin",
+    "he": "ארץ בנימין",
+    "note": "Strip ~1 day wide between Judah and Ephraim (Jerusalem to Shiloh), from the Jordan to the Great Sea.",
+    "patterns": [
+      "land of Benjamin",
+      "territory of Benjamin",
+      "portion of Benjamin",
+      "tribe of Benjamin",
+      "Benjamin’s portion",
+      "Benjamin’s inheritance",
+      "southern edge of Benjamin",
+      "northern border of Benjamin",
+      "Beeroth of Benjamin",
+      "Bethel of Benjamin",
+      "Benjaminites"
+    ]
+  },
+  {
+    "id": "simeon-territory",
+    "region": "judah",
+    "name": "Territory of Simeon",
+    "he": "נחלת שמעון",
+    "note": "Allotment in western southern Judah containing extra towns from Judah (Josh 15:32).",
+    "patterns": [
+      "Simeon",
+      "Simeonites"
+    ]
+  },
+  {
+    "id": "hebron",
+    "region": "judah",
+    "name": "Hebron",
+    "he": "חברון / חברא / אלכליל",
+    "note": "City of refuge in Judah, a winter day south of Jerusalem; hill called Ḥabra, town moved to Cave called al-Khalil.",
+    "patterns": [
+      "Hebron",
+      "Ḥabra",
+      "al-Khalil"
+    ]
+  },
+  {
+    "id": "cave-of-machpelah",
+    "region": "judah",
+    "name": "Cave of Machpelah",
+    "he": "מערת המכפלה",
+    "note": "Burial cave of the Patriarchs east of Hebron's mountain, enclosed by Solomon's stone wall (Bava Batra 58a).",
+    "patterns": [
+      "Machpelah",
+      "Abraham’s cave"
+    ]
+  },
+  {
+    "id": "wadi-of-eshcol",
+    "region": "judah",
+    "name": "Wadi of Eshcol",
+    "he": "נחל אשכול",
+    "note": "Valley located north of the mountain where ancient Hebron stood.",
+    "patterns": [
+      "Wadi of Eshcol"
+    ]
+  },
+  {
+    "id": "migdal-eder",
+    "region": "judah",
+    "name": "Migdal-eder",
+    "he": "מגדל עדר",
+    "note": "Site located about half an hour west of Hebron.",
+    "patterns": [
+      "Migdal-eder"
+    ]
+  },
+  {
+    "id": "tomb-of-abner",
+    "region": "judah",
+    "name": "Tomb of Abner",
+    "he": "קבר אבנר בן נר",
+    "note": "Burial site of Abner son of Ner about a bowshot west of the Cave of Machpelah in Hebron.",
+    "patterns": [
+      "resting place of Abner"
+    ]
+  },
+  {
+    "id": "rachels-tomb",
+    "region": "judah",
+    "name": "Rachel's Tomb",
+    "he": "קבורת רחל",
+    "note": "Located an hour south of Jerusalem, ~2,000 cubits from Bethlehem and ~8 hours from Bethel (Gen 35:16).",
+    "patterns": [
+      "Rachel’s tomb"
+    ]
+  },
+  {
+    "id": "bethlehem",
+    "region": "judah",
+    "name": "Bethlehem",
+    "he": "בית לחם",
+    "note": "Town ~2,000 cubits beyond Rachel's Tomb south of Jerusalem.",
+    "patterns": [
+      "Bethlehem"
+    ]
+  },
+  {
+    "id": "azazel",
+    "region": "judah",
+    "name": "Mount Azazel",
+    "he": "הר עזאזל",
+    "note": "Site ~3 hours from Jerusalem near Ḥalḥul and Tekoa (Part 46); scapegoat atonement mountain (Lev 16; Part 71).",
+    "patterns": [
+      "Azazel"
+    ]
+  },
+  {
+    "id": "halhul",
+    "region": "judah",
+    "name": "Ḥalḥul",
+    "he": "חלחול",
+    "note": "Judean town noted by Estori near Tekoa and ~3 hours from Jerusalem near Azazel.",
+    "patterns": [
+      "Ḥalḥul"
+    ]
+  },
+  {
+    "id": "tekoa",
+    "region": "judah",
+    "name": "Tekoa",
+    "he": "תקוע",
+    "note": "Judean town noted by Estori near Ḥalḥul and Azazel.",
+    "patterns": [
+      "Tekoa"
+    ]
+  },
+  {
+    "id": "betar",
+    "region": "judah",
+    "name": "Betar",
+    "he": "בתר",
+    "note": "Site located about three hours southwest of Jerusalem.",
+    "patterns": [
+      "Betar"
+    ]
+  },
+  {
+    "id": "beit-guvrin",
+    "region": "judah",
+    "name": "Beit Guvrin",
+    "he": "בית גוברין",
+    "note": "Town halfway between Hebron and Gaza (half a day west of Hebron); name unchanged; Tosefta Ohalot 18.",
+    "patterns": [
+      "Beit Guvrin"
+    ]
+  },
+  {
+    "id": "mareshah",
+    "region": "judah",
+    "name": "Mareshah",
+    "he": "מרישה",
+    "note": "Biblical Judean town; Estori places it near Kefar Dikhrin north of Lod (Luncz corrects to south of Beit Guvrin).",
+    "patterns": [
+      "Mareshah"
+    ]
+  },
+  {
+    "id": "en-gedi",
+    "region": "judah",
+    "name": "En-gedi",
+    "he": "עין גדי",
+    "note": "Half a day east of Hebron; famous for balsam gatherers from En-gedi to Kamarya (Jer 52:16; Shabbat 26a).",
+    "patterns": [
+      "En-gedi"
+    ]
+  },
+  {
+    "id": "juttah",
+    "region": "judah",
+    "name": "Juttah",
+    "he": "יוטה",
+    "note": "Town in Judah about two hours south of Hebron; name unchanged.",
+    "patterns": [
+      "Juttah"
+    ]
+  },
+  {
+    "id": "jattir",
+    "region": "judah",
+    "name": "Jattir",
+    "he": "יתיר / עתיר",
+    "note": "Hill-country town of Judah (Josh 15:48) ~4 hours south of Hebron near Socoh (Arabic: ʿAttīr); wilderness begins.",
+    "patterns": [
+      "Jattir",
+      "‘Attir",
+      "ʿAttīr"
+    ]
+  },
+  {
+    "id": "socoh",
+    "region": "judah",
+    "name": "Socoh",
+    "he": "שוכה",
+    "note": "Town a day south of Hebron near Jattir (Josh 15:48); also Valley of Elah battleground with Azekah (1 Sam 17:1).",
+    "patterns": [
+      "Socoh"
+    ]
+  },
+  {
+    "id": "shamir",
+    "region": "judah",
+    "name": "Shamir",
+    "he": "שמיר",
+    "note": "Hill-country town of Judah named alongside Jattir and Socoh in Joshua 15:48.",
+    "patterns": [
+      "Shamir"
+    ]
+  },
+  {
+    "id": "azekah",
+    "region": "judah",
+    "name": "Azekah",
+    "he": "עזקה / זעקה",
+    "note": "Judean site paired with Socoh (1 Sam 17:1); Estori also identifies Za‘qa a day south of Gaza toward Wadi of Egypt.",
+    "patterns": [
+      "Azekah",
+      "Za‘qa"
+    ]
+  },
+  {
+    "id": "adullam",
+    "region": "judah",
+    "name": "Adullam",
+    "he": "עדולם",
+    "note": "Judean town (Gen 38); Estori locates it in the mountains south of Tyre near Timnah (Luncz corrects to Judah).",
+    "patterns": [
+      "Adullam"
+    ]
+  },
+  {
+    "id": "maon-judah",
+    "region": "judah",
+    "name": "Maon (in Judah)",
+    "he": "מעון",
+    "note": "Town in Judah's portion (Josh 15:55); explicitly distinguished by Estori from Maon west of Tiberias.",
+    "patterns": [
+      "Maon mentioned in Judah"
+    ]
+  },
+  {
+    "id": "zorah",
+    "region": "judah",
+    "name": "Zorah",
+    "he": "צרעה",
+    "note": "Town ~3 hours southeast of Lod, paired with Eshtaol in Dan's border west of northern Judah; name unchanged.",
+    "patterns": [
+      "Zorah"
+    ]
+  },
+  {
+    "id": "eshtaol",
+    "region": "judah",
+    "name": "Eshtaol",
+    "he": "אשתאול",
+    "note": "Town ~3 hours southeast of Lod, paired with Zorah in Dan's border west of northern Judah; name unchanged.",
+    "patterns": [
+      "Eshtaol"
+    ]
+  },
+  {
+    "id": "beersheba",
+    "region": "judah",
+    "name": "Beersheba",
+    "he": "באר שבע / ביר סבע",
+    "note": "Southern limit of Israel ('from Dan to Beersheba'), ~1 day SW of Hebron and SE of Gaza (Arabic: Bir Sab‘).",
+    "patterns": [
+      "Beersheba",
+      "Bir Sab‘"
+    ]
+  },
+  {
+    "id": "hormah",
+    "region": "judah",
+    "name": "Hormah",
+    "he": "חרמה",
+    "note": "City in the land of Judah in Simeon's portion (Judg 1:17), distinguished from Safed in Naphtali.",
+    "patterns": [
+      "Hormah"
+    ]
+  },
+  {
+    "id": "eglon",
+    "region": "judah",
+    "name": "Eglon",
+    "he": "עגלון",
+    "note": "Canaanite royal city west of the Jordan in Judah's allotment (Josh 12:12), distinguished from ‘Ajlun in Gilead.",
+    "patterns": [
+      "Eglon"
+    ]
+  },
+  {
+    "id": "kiriath-jearim",
+    "region": "judah",
+    "name": "Kiriath-jearim",
+    "he": "קרית יערים",
+    "note": "Judah/Benjamin border town where the Ark rested before David brought it up (1 Chr 13:5–6).",
+    "patterns": [
+      "Kiriath-jearim"
+    ]
+  },
+  {
+    "id": "kinah-dimonah-adadah",
+    "region": "judah",
+    "name": "Kinah, Dimonah, and Adadah",
+    "he": "קינה, דימונה ועדעדה",
+    "note": "Southern Judean towns (Josh 15:22) cited in Gittin 7a as settlements of the Land of Israel.",
+    "patterns": [
+      "Kinah",
+      "Dimonah",
+      "Adadah"
+    ]
+  },
+  {
+    "id": "goshen-judah",
+    "region": "judah",
+    "name": "Goshen (in Judah)",
+    "he": "גושן",
+    "note": "Southern region in Josh 11:16, linked by midrash to Egyptian Goshen and granted to Judah's portion.",
+    "patterns": [
+      "Goshen"
+    ]
+  },
+  {
+    "id": "dead-sea",
+    "region": "judah",
+    "name": "Dead Sea (Salt Sea / Sea of Sodom)",
+    "he": "ים המלח / ים סדום",
+    "note": "Southeastern corner of the Land of Israel (Num 34:3, 12), terminus of the Jordan; also called Sea of Sodom.",
+    "patterns": [
+      "Salt Sea",
+      "Sea of Sodom",
+      "land of Sodom"
+    ]
+  },
+  {
+    "id": "bethel",
+    "region": "judah",
+    "name": "Bethel",
+    "he": "בית אל / ביתי",
+    "note": "Estori distinguishes Jacob's Bethel near Shiloh (Arabic: Beitai) from Abraham's Bethel near Ai in Benjamin's Arabah.",
+    "patterns": [
+      "Bethel",
+      "Beitai"
+    ]
+  },
+  {
+    "id": "luz",
+    "region": "judah",
+    "name": "Luz",
+    "he": "לוז",
+    "note": "Former name of Jacob's Bethel on the Ephraim–Benjamin border (Gen 28:19; Josh 18:13; Judg 1:23).",
+    "patterns": [
+      "Luz"
+    ]
+  },
+  {
+    "id": "beth-aven",
+    "region": "judah",
+    "name": "Beth-aven",
+    "he": "בית און",
+    "note": "Name applied to Benjamin's Bethel near Gilgal in the Book of Amos (3:14; 4:4; 5:5).",
+    "patterns": [
+      "Beth-aven"
+    ]
+  },
+  {
+    "id": "ai",
+    "region": "judah",
+    "name": "Ai",
+    "he": "עי",
+    "note": "Town in the Arabah near Benjamin's Bethel (Gen 13:3; Josh 8:14); site of Israel's defeat after Achan's sin.",
+    "patterns": [
+      "Ai"
+    ]
+  },
+  {
+    "id": "mizpah",
+    "region": "judah",
+    "name": "Mizpah",
+    "he": "מצפה",
+    "note": "Sanctuary circuit town visited annually by Samuel alongside Bethel and Gilgal (1 Sam 7:16).",
+    "patterns": [
+      "Mizpah"
+    ]
+  },
+  {
+    "id": "gilgal",
+    "region": "judah",
+    "name": "Gilgal",
+    "he": "גלגל",
+    "note": "In the plains of Jericho near Benjamin's Bethel; Tabernacle stood 14 years (Zevaḥim 118b); Saul's kingship renewed.",
+    "patterns": [
+      "Gilgal"
+    ]
+  },
+  {
+    "id": "jericho",
+    "region": "judah",
+    "name": "Jericho",
+    "he": "יריחו",
+    "note": "10 parasangs east of Jerusalem, southern head of the Arabah; name from balsam fragrance (reaḥ); Jordan crossing.",
+    "patterns": [
+      "Jericho",
+      "City of Palms"
+    ]
+  },
+  {
+    "id": "noadan",
+    "region": "judah",
+    "name": "No‘adan",
+    "he": "נועדן",
+    "note": "Neighboring town paired with Jericho in Eikhah Rabbati on Lam 1:17 ('Jericho to No‘adan').",
+    "patterns": [
+      "No‘adan"
+    ]
+  },
+  {
+    "id": "ramah",
+    "region": "judah",
+    "name": "Ramah",
+    "he": "רמה",
+    "note": "Samuel's home and burial place ~half an hour NW of Jerusalem (1 Sam 7:17); also Naioth in Ramah (1 Sam 19:18).",
+    "patterns": [
+      "Ramah",
+      "Naioth"
+    ]
+  },
+  {
+    "id": "gibeah",
+    "region": "judah",
+    "name": "Gibeah (of Benjamin)",
+    "he": "גבעה",
+    "note": "Benjaminite town, site of the concubine affair in Judges 20:1 ('from Dan to Beersheba').",
+    "patterns": [
+      "Gibeah"
+    ]
+  },
+  {
+    "id": "beeroth",
+    "region": "judah",
+    "name": "Beeroth",
+    "he": "בארות / אל-בירא",
+    "note": "Beeroth of Benjamin (Arabic: al-Bīra), ~3 hours south of Lebonah and 1 hour north of Ramah; distinct from Beirut.",
+    "patterns": [
+      "Beeroth",
+      "al-Bira",
+      "al-Bīra"
+    ]
+  },
+  {
+    "id": "beit-gofnin",
+    "region": "judah",
+    "name": "Beit Gofnin",
+    "he": "בית גופנין / גיפנא",
+    "note": "Wine-growing town ~2 hours SW of Shiloh (Arabic: Jifna); source of witness Ya‘akov ben Yitzḥak (Tosefta Ohalot 18).",
+    "patterns": [
+      "Beit Gofnin",
+      "Jifna"
+    ]
+  },
+  {
+    "id": "eilat-jerusalem",
+    "region": "judah",
+    "name": "Eilat (South of Jerusalem)",
+    "he": "אילת",
+    "note": "Southern limit (1 day from Jerusalem) for 4th-year vineyard produce (Ma‘aser Sheni 5:2); distinct from Moab's Eilat.",
+    "patterns": [
+      "Eilat on the south"
+    ]
+  },
+  {
+    "id": "beth-horon",
+    "region": "judah",
+    "name": "Lower Beth-horon",
+    "he": "בית חורון",
+    "note": "Border town between Benjamin and Ephraim extending westward toward Gezer and the sea (Josh 16:3).",
+    "patterns": [
+      "Beth-horon"
+    ]
+  },
+  {
+    "id": "wadi-of-egypt",
+    "region": "judah",
+    "name": "Wadi of Egypt (Shihor / Wadi al-ʿArish)",
+    "he": "נחל מצרים / שיחור / ואדי אלעריש",
+    "note": "Southwestern border of the Land of Israel ~3 days from Gaza (Arabic: Wādī al-ʿArīsh); identified with Shihor.",
+    "patterns": [
+      "Wadi of Egypt",
+      "Brook of Egypt",
+      "River of Egypt",
+      "Wādī al-ʿArīsh",
+      "Shihor"
+    ]
+  },
+  {
+    "id": "wilderness-of-zin",
+    "region": "judah",
+    "name": "Wilderness of Zin",
+    "he": "מדבר צין",
+    "note": "Southern border region alongside Edom (Num 34:3–4); also listed among the five names of Sinai (Shabbat 89a).",
+    "patterns": [
+      "Zin"
+    ]
+  },
+  {
+    "id": "kadesh-barnea",
+    "region": "judah",
+    "name": "Kadesh-barnea",
+    "he": "קדש ברנע / מי מריבת קדש",
+    "note": "Southern border station west of Zin and Ascent of Akrabbim (Num 34:4; Ezek 48:28); one of Sinai's five names.",
+    "patterns": [
+      "Kadesh-barnea",
+      "Meribath-kadesh",
+      "wilderness of Kadesh"
+    ]
+  },
+  {
+    "id": "ascent-of-akrabbim",
+    "region": "judah",
+    "name": "Ascent of Akrabbim",
+    "he": "מעלה עקרבים",
+    "note": "Southern border landmark where the boundary bends northward from Edom toward Zin (Num 34:4).",
+    "patterns": [
+      "Ascent of Akrabbim"
+    ]
+  },
+  {
+    "id": "hazar-addar",
+    "region": "judah",
+    "name": "Hazar-addar",
+    "he": "חצר אדר",
+    "note": "Southern border point between Kadesh-barnea and Atzmon (Num 34:4).",
+    "patterns": [
+      "Hazar-addar"
+    ]
+  },
+  {
+    "id": "atzmon",
+    "region": "judah",
+    "name": "Atzmon",
+    "he": "עצמון",
+    "note": "Southern border point before the Wadi of Egypt (Num 34:4–5); Saadiah Gaon translates it as Māzil.",
+    "patterns": [
+      "Atzmon",
+      "Māzil"
+    ]
+  },
+  {
+    "id": "shechem",
+    "region": "samaria-coast",
+    "name": "Shechem / Nablus",
+    "he": "שכם / באלטא / נאבלוס",
+    "note": "Between Mount Gerizim and Mount Ebal; Estori identifies biblical Shechem (near Joseph's tomb) with the village of Balata rather than Nablus a Sabbath limit to its west.",
+    "patterns": [
+      "Shechem",
+      "Nablus",
+      "Balata"
+    ]
+  },
+  {
+    "id": "mount-gerizim",
+    "region": "samaria-coast",
+    "name": "Mount Gerizim",
+    "he": "הר גריזים",
+    "note": "Twin mountain bordering Shechem alongside Mount Ebal, marking the acceptance of the Torah (Deut 11:29).",
+    "patterns": [
+      "Mount Gerizim"
+    ]
+  },
+  {
+    "id": "mount-ebal",
+    "region": "samaria-coast",
+    "name": "Mount Ebal",
+    "he": "הר עיבל",
+    "note": "Twin mountain bordering Shechem alongside Mount Gerizim (Deut 11:29).",
+    "patterns": [
+      "Mount Ebal"
+    ]
+  },
+  {
+    "id": "samaria",
+    "region": "samaria-coast",
+    "name": "Samaria / Sebaste",
+    "he": "שומרון / סבסטיא",
+    "note": "About two hours west of Shechem in the hill country of Ephraim; called Sebastia in Arabic and Sebaste in the Talmud (Arakhin 14a).",
+    "patterns": [
+      "Samaria",
+      "Sebast[ei]a?"
+    ]
+  },
+  {
+    "id": "lebonah",
+    "region": "samaria-coast",
+    "name": "Lebonah",
+    "he": "לבונה / לובאן",
+    "note": "Landmark on the highway south of Shechem toward Shiloh (Judg 21:19), called Lubban in Arabic.",
+    "patterns": [
+      "Lebonah",
+      "Lubban"
+    ]
+  },
+  {
+    "id": "timnath-heres",
+    "region": "samaria-coast",
+    "name": "Timnath-heres",
+    "he": "תמנת חרס / כפר חרס",
+    "note": "Located two hours south of Shechem, called Kefar Ḥeres; Estori also raises whether it is Kefar Timnata (biblical Timnath).",
+    "patterns": [
+      "Timnath-heres",
+      "Kefar Ḥeres",
+      "Kefar Timnata"
+    ]
+  },
+  {
+    "id": "gibeath-pinehas",
+    "region": "samaria-coast",
+    "name": "Gibeath-pinehas",
+    "he": "גבעת פנחס / עורתא",
+    "note": "Two hours due east of Shechem, called ‘Avarta, where Estori notes the tombs of Eleazar, Ithamar, Phinehas, and the seventy elders.",
+    "patterns": [
+      "Gibeath-pinehas",
+      "[ʿ‘]Avarta"
+    ]
+  },
+  {
+    "id": "pirathon",
+    "region": "samaria-coast",
+    "name": "Pirathon",
+    "he": "פרעתון / פרעתא",
+    "note": "About two hours west-southwest of Shechem, called Fir‘ata.",
+    "patterns": [
+      "Pirathon",
+      "Fir[‘’']?ata"
+    ]
+  },
+  {
+    "id": "bezek",
+    "region": "samaria-coast",
+    "name": "Bezek",
+    "he": "בזק / איבזיק",
+    "note": "In the hills south of Beit She’an on the ascent toward Shechem, called Ibziq; where Saul mustered Israel before crossing the Jordan (1 Sam 11:8).",
+    "patterns": [
+      "Bezek",
+      "Ibziq"
+    ]
+  },
+  {
+    "id": "thebez",
+    "region": "samaria-coast",
+    "name": "Thebez",
+    "he": "תבץ",
+    "note": "An hour due south of Bezek on the climb toward Shechem, called Tabbaṣ.",
+    "patterns": [
+      "Thebez",
+      "Tabbaṣ"
+    ]
+  },
+  {
+    "id": "dothan",
+    "region": "samaria-coast",
+    "name": "Dothan",
+    "he": "דותן / דותא",
+    "note": "About four hours north of Shechem and half an hour south of Estori's Gezer (Ganzur), with a fine spring; called Dotha.",
+    "patterns": [
+      "Dothan",
+      "Dotha"
+    ]
+  },
+  {
+    "id": "gezer",
+    "region": "samaria-coast",
+    "name": "Gezer",
+    "he": "גזר / גנזור",
+    "note": "Border town of Ephraim (Josh 16:3); Estori locates Gezer of Ephraim two hours south of En-gannim at Ganzur (which Luncz notes confuses western Gezer with eastern Ganzur).",
+    "patterns": [
+      "Gezer(?:\\s+of\\s+Ephraim)?",
+      "Ganzur"
+    ]
+  },
+  {
+    "id": "git",
+    "region": "samaria-coast",
+    "name": "Git",
+    "he": "גית",
+    "note": "Town on an isolated low hill two hours south of Shechem, bordering the coastal plain to its west.",
+    "patterns": [
+      "Git"
+    ]
+  },
+  {
+    "id": "akrabat",
+    "region": "samaria-coast",
+    "name": "Akrabat",
+    "he": "עקרבת",
+    "note": "Northern boundary of the one-day radius from Jerusalem for fourth-year vineyard produce (Ma‘aser Sheni 5:2), called Qaraba about a day north of Jerusalem.",
+    "patterns": [
+      "Akrabat",
+      "Qaraba"
+    ]
+  },
+  {
+    "id": "antipatris",
+    "region": "samaria-coast",
+    "name": "Antipatris",
+    "he": "אנטיפטריס",
+    "note": "Listed in Gittin 76a as a border town in Judah (contrasted with Kefar Otnai in Galilee) and in Yevamot 62b as the southern bound of R. Akiva's disciples ('from Gevat to Antipatris').",
+    "patterns": [
+      "Antipatris"
+    ]
+  },
+  {
+    "id": "gevat",
+    "region": "samaria-coast",
+    "name": "Gevat",
+    "he": "גבת",
+    "note": "Mentioned in Yevamot 62b ('from Gevat to Antipatris') for the range of R. Akiva's twelve thousand pairs of disciples.",
+    "patterns": [
+      "Gevat"
+    ]
+  },
+  {
+    "id": "caesarea",
+    "region": "samaria-coast",
+    "name": "Caesarea",
+    "he": "קסרין / קיסרי",
+    "note": "Coastal city (al-Qaysāriyya / Qesari) exempted from tithes and sabbatical laws by twenty-four elders and seat of R. Abbahu; in ch. 11 Estori also discusses identifying Qesari with Ekron.",
+    "patterns": [
+      "Caesarea",
+      "Qesari",
+      "Qesarin",
+      "al-Qays[aā]riyya"
+    ]
+  },
+  {
+    "id": "qastra",
+    "region": "samaria-coast",
+    "name": "Qastra",
+    "he": "קסטרא",
+    "note": "Site near Haifa ('as Qastra was to Haifa,' Eikhah Rabbati) with a large Roman building, which Estori suggests identifying with Caesarea.",
+    "patterns": [
+      "Qastra",
+      "Kastra"
+    ]
+  },
+  {
+    "id": "achshaph-arsuf",
+    "region": "samaria-coast",
+    "name": "Achshaph / Arsuf",
+    "he": "אכשף / אכסוף / ארסוף",
+    "note": "Coastal town four hours south of Taanach; Estori identifies biblical Achshaph with Arsuf (Aksuf) on the Sharon coast.",
+    "patterns": [
+      "Achshaph",
+      "Aksuf",
+      "Arsuf"
+    ]
+  },
+  {
+    "id": "haifa",
+    "region": "samaria-coast",
+    "name": "Haifa",
+    "he": "חיפה",
+    "note": "Port town at the foot of Mount Carmel along the bay south of Acre; noted in Megillah 24b regarding pronunciation of alefs and ayins.",
+    "patterns": [
+      "Haifa",
+      "Ḥaifani"
+    ]
+  },
+  {
+    "id": "mount-carmel",
+    "region": "samaria-coast",
+    "name": "Mount Carmel",
+    "he": "הר הכרמל",
+    "note": "Coastal mountain south of Haifa where Elijah made his altar and from which one looks out toward Miriam's well (Shabbat 35a).",
+    "patterns": [
+      "Mount Carmel"
+    ]
+  },
+  {
+    "id": "jaffa",
+    "region": "samaria-coast",
+    "name": "Jaffa",
+    "he": "יפו",
+    "note": "Port city two hours west of Lod, where produce bought aboard ship is liable to tithing (Tosefta Demai 1:9).",
+    "patterns": [
+      "Jaffa"
+    ]
+  },
+  {
+    "id": "lod",
+    "region": "samaria-coast",
+    "name": "Lod",
+    "he": "לוד",
+    "note": "Walled town of Benjamin since Joshua's day, three mil from Ono and 1,500 cubits north of Ramla; seat of R. Yehoshua ben Levi and western limit for fourth-year produce.",
+    "patterns": [
+      "Lod"
+    ]
+  },
+  {
+    "id": "ono",
+    "region": "samaria-coast",
+    "name": "Ono",
+    "he": "אונו",
+    "note": "Walled town of Benjamin three mil from Lod (Ketubot 111b; Arakhin 32a).",
+    "patterns": [
+      "Ono"
+    ]
+  },
+  {
+    "id": "hadid",
+    "region": "samaria-coast",
+    "name": "Hadid",
+    "he": "חדיד / חדאתא",
+    "note": "Walled town atop a round hill two hours east of Lod (Arakhin 32a), called Ḥadta.",
+    "patterns": [
+      "[HḤ]adid",
+      "[HḤ]adta"
+    ]
+  },
+  {
+    "id": "kefar-ludim",
+    "region": "samaria-coast",
+    "name": "Kefar Ludim",
+    "he": "כפר לודים / כפר לובין",
+    "note": "Enclave town near Lod (Gittin 2a), which Estori investigated in person and identified with Kefar Lubbin two hours northwest of Lod.",
+    "patterns": [
+      "Kefar Lud[im]+n?",
+      "Kefar Lubb?in"
+    ]
+  },
+  {
+    "id": "tzerifin",
+    "region": "samaria-coast",
+    "name": "Tzerifin",
+    "he": "צריפין / צרפן",
+    "note": "Town west of Ramla called Tzarfan, whose garden supplied barley for the omer offering (Menaḥot 64b).",
+    "patterns": [
+      "Tzerifin",
+      "Tzarfan(?!\\.\\s*It is on the seashore near Sidon)"
+    ]
+  },
+  {
+    "id": "ramla",
+    "region": "samaria-coast",
+    "name": "Ramla",
+    "he": "רמלה / פלסטין",
+    "note": "Town 1,500 cubits south of Lod called al-Ramla or Filastin in Arabic, whose coordinates Estori cites from Ptolemy and which he links to Philistine Gath.",
+    "patterns": [
+      "(?:al-)?Ramla",
+      "Filastin"
+    ]
+  },
+  {
+    "id": "gath",
+    "region": "samaria-coast",
+    "name": "Gath",
+    "he": "גת",
+    "note": "One of the five Philistine cities, breached by Uzziah alongside Yavneh and Ashdod (2 Chr 26:6); Estori suggests identifying it with Ramla.",
+    "patterns": [
+      "Gath"
+    ]
+  },
+  {
+    "id": "pekiin",
+    "region": "samaria-coast",
+    "name": "Peki‘in",
+    "he": "פקיעין",
+    "note": "Town where R. Yoḥanan ben Beroka and R. Elazar Ḥisma greeted R. Yehoshua (Tosefta Sotah 7), located by Estori between Lod and Yavneh.",
+    "patterns": [
+      "Peki[‘’']in"
+    ]
+  },
+  {
+    "id": "yavneh",
+    "region": "samaria-coast",
+    "name": "Yavneh",
+    "he": "יבנה",
+    "note": "Station of the Sanhedrin after Jerusalem and tomb of Rabban Gamliel, a good hour south of Ramla and two hours from Lod.",
+    "patterns": [
+      "Yavneh"
+    ]
+  },
+  {
+    "id": "kefar-dikhrin",
+    "region": "samaria-coast",
+    "name": "Kefar Dikhrin",
+    "he": "כפר דכרין",
+    "note": "Village whose name had not changed, placed by Estori among the hills north of Lod.",
+    "patterns": [
+      "Kefar Dikhrin"
+    ]
+  },
+  {
+    "id": "ekron",
+    "region": "samaria-coast",
+    "name": "Ekron",
+    "he": "עקרון / עאקיר",
+    "note": "Philistine city four hours from the sea and east of Yavneh, called ‘Aqir in Arabic; Estori discusses whether it corresponds to Caesarea.",
+    "patterns": [
+      "Ekron",
+      "[ʿ‘]Ā?qir"
+    ]
+  },
+  {
+    "id": "ashdod",
+    "region": "samaria-coast",
+    "name": "Ashdod",
+    "he": "אשדוד / אסדוד",
+    "note": "Philistine coastal city three hours south of Yavneh and three hours from Ekron, called Asdud.",
+    "patterns": [
+      "Ashdod",
+      "Asdud"
+    ]
+  },
+  {
+    "id": "ashkelon",
+    "region": "samaria-coast",
+    "name": "Ashkelon",
+    "he": "אשקלון / עסקלאן",
+    "note": "Coastal Philistine city four hours south of Ashdod, called ‘Asqalan; a southern rabbinic boundary marker exempted from tithes as an enclave.",
+    "patterns": [
+      "Ashkelon",
+      "[ʿ‘]Asqalan"
+    ]
+  },
+  {
+    "id": "gaza",
+    "region": "samaria-coast",
+    "name": "Gaza",
+    "he": "עזה",
+    "note": "Southern Philistine city three hours south of Ashkelon, conquered by Judah (Judg 1:18); its territory contained Ḥurveta Segirta (Sanhedrin 71a).",
+    "patterns": [
+      "Gaza"
+    ]
+  },
+  {
+    "id": "kefar-darom",
+    "region": "samaria-coast",
+    "name": "Kefar Darom / Daron",
+    "he": "דרום / דרון / כפר דרום",
+    "note": "Coastal town two hours south of Gaza, birthplace of R. Eliezer ben Yitzḥak of Kefar Darom (Sotah 20b).",
+    "patterns": [
+      "Kefar Darom",
+      "(?<!Kefar )Darom",
+      "Daron"
+    ]
+  },
+  {
+    "id": "rafah",
+    "region": "samaria-coast",
+    "name": "Rafaḥ / Ḥatzerim",
+    "he": "חצרים / רפאח",
+    "note": "Two hours south of Daron; identified by Estori (following R. Saadiah Gaon) with biblical Ḥatzerim (Deut 2:23).",
+    "patterns": [
+      "Rafaḥ",
+      "Ḥatzerim"
+    ]
+  },
+  {
+    "id": "galilee",
+    "region": "galilee",
+    "name": "Galilee",
+    "he": "גליל",
+    "note": "Northern half of the Land of Israel, comprising Upper and Lower Galilee; Estori spent two years exploring Galilee in person.",
+    "patterns": [
+      "(?:Upper\\s+|Lower\\s+)?Galilee"
+    ]
+  },
+  {
+    "id": "tiberias",
+    "region": "galilee",
+    "name": "Tiberias",
+    "he": "טבריא / רקת",
+    "note": "Situated at the 'navel of the Land of Israel' on the Sea of Tiberias and identified with biblical Rakkat (Megillah 6a); final seat of the Sanhedrin and home to thirteen synagogues.",
+    "patterns": [
+      "Tiberias",
+      "Rakkat"
+    ]
+  },
+  {
+    "id": "hammat-tiberias",
+    "region": "galilee",
+    "name": "Hot Springs of Tiberias",
+    "he": "חמתן / חמי טבריא",
+    "note": "Natural thermal springs at Tiberias (Ḥamtan, Shabbat 40a, 109a), whose laws of bathing, cooking, and handwashing on Shabbat Estori analyzes at length.",
+    "patterns": [
+      "[Hh]ot springs of Tiberias",
+      "waters of Tiberias",
+      "Tiberias water",
+      "Ḥamtan"
+    ]
+  },
+  {
+    "id": "sea-of-tiberias",
+    "region": "galilee",
+    "name": "Sea of Tiberias / Kinneret",
+    "he": "ים טבריא / ים כנרת / ים גנוסר",
+    "note": "Lake through which the Jordan flows and along whose eastern shore the Torah's eastern boundary runs (Num 34:11); assigned to Naphtali.",
+    "patterns": [
+      "Sea of Tiberias",
+      "Sea of Kinneret",
+      "Sea of Gennesar"
+    ]
+  },
+  {
+    "id": "ginnosar",
+    "region": "galilee",
+    "name": "Ginosar / Chinnereth",
+    "he": "גנוסר / כנרת",
+    "note": "Town and plain half an hour north of Tiberias, identified with biblical Chinnereth (Megillah 6a).",
+    "patterns": [
+      "(?<!Sea of )Gennesar",
+      "Ginnosar",
+      "Chinnereth",
+      "(?<!Sea of )Kinneret"
+    ]
+  },
+  {
+    "id": "jordan",
+    "region": "galilee",
+    "name": "Jordan River",
+    "he": "ירדן",
+    "note": "Chief river of the Land of Israel, rising at Panyas (Dan) and flowing north to south through the Sea of Sivkhi and Sea of Tiberias to the Salt Sea.",
+    "patterns": [
+      "Jordan",
+      "Yarden"
+    ]
+  },
+  {
+    "id": "arabah",
+    "region": "galilee",
+    "name": "Arabah (Jordan Valley)",
+    "he": "ערבה / אלגור",
+    "note": "The Jordan Rift Valley extending from the Sea of Tiberias south to Jericho, translated al-Ghawr by R. Saadiah Gaon.",
+    "patterns": [
+      "(?<!Wadi of the )(?<!Sea of the )Arabah",
+      "al-Ghawr"
+    ]
+  },
+  {
+    "id": "beit-shean",
+    "region": "galilee",
+    "name": "Beit She’an",
+    "he": "בית שאן",
+    "note": "Where Estori settled and wrote Kaftor va-Feraḥ, taking it as the center of his survey; half a day south of Tiberias and an hour west of the Jordan.",
+    "patterns": [
+      "Beit She[’']an",
+      "Beit Shan",
+      "Beishani"
+    ]
+  },
+  {
+    "id": "gevul",
+    "region": "galilee",
+    "name": "Gevul",
+    "he": "גבול תחתון / גבול עליון",
+    "note": "Twin villages—Lower Gevul in the wadi and Upper Gevul two hours farther up on the lakeside—encountered on the road north from Beit She’an to Tiberias.",
+    "patterns": [
+      "(?:Lower\\s+|Upper\\s+)?Gevul"
+    ]
+  },
+  {
+    "id": "kefar-tzema",
+    "region": "galilee",
+    "name": "Kefar Tzema",
+    "he": "כפר צמח",
+    "note": "Town in the Jordan Valley south of the Sea of Tiberias (Yerushalmi Demai 2:1), grouped by Estori with Beit She’an as exempted from second-conquest tithes.",
+    "patterns": [
+      "Kefar Tzema"
+    ]
+  },
+  {
+    "id": "maon-tiberias",
+    "region": "galilee",
+    "name": "Maon / Beit Ma’on",
+    "he": "מעון / בית מעון",
+    "note": "Village 2,000 cubits west of Tiberias; Estori identifies it with the synagogue of Maon in Zevaḥim 118b and David's Maon in the Arabah (distinct from Maon in Judah).",
+    "patterns": [
+      "Beit Ma[’']?on",
+      "(?<!Beit )Ma[’']?on(?! mentioned in Judah| and Carmel)"
+    ]
+  },
+  {
+    "id": "arbel",
+    "region": "galilee",
+    "name": "Arbel",
+    "he": "ארבל",
+    "note": "Town half an hour north of Tiberias, birthplace of Nittai the Arbelite.",
+    "patterns": [
+      "Arbel"
+    ]
+  },
+  {
+    "id": "hittin",
+    "region": "galilee",
+    "name": "Ḥittin / Kefar Ittim",
+    "he": "חטין / כפר עתים / כפר חיטיא",
+    "note": "Village northwest of Arbel called Ḥittin, which Estori suggests identifying with Kefar Ittim (Bekhorot 55a) or Kefar Ḥittaya (Ḥagigah 5b).",
+    "patterns": [
+      "Ḥittin",
+      "Kefar Ittim",
+      "Kefar Ḥittaya"
+    ]
+  },
+  {
+    "id": "zeredah",
+    "region": "galilee",
+    "name": "Zeredah",
+    "he": "צרדה / ציידין",
+    "note": "Village half an hour south-southwest of Akhbara and an hour north of Gennesar, called Ṣaydin.",
+    "patterns": [
+      "Zeredah",
+      "Ṣaydin"
+    ]
+  },
+  {
+    "id": "tanhum",
+    "region": "galilee",
+    "name": "Tanḥum",
+    "he": "תנחום",
+    "note": "Site half an hour east of Gennesar within Naphtali.",
+    "patterns": [
+      "(?<!R\\.\\s)Tanḥum"
+    ]
+  },
+  {
+    "id": "hukkok",
+    "region": "galilee",
+    "name": "Hukkok",
+    "he": "חקוק / יאקוק",
+    "note": "Border town of Naphtali (Josh 19:34) two hours southwest of Safed, called Yaquq; Estori saw a paved ancient synagogue there and the local tradition of Habakkuk's tomb.",
+    "patterns": [
+      "Hukk?ok",
+      "Yaquq"
+    ]
+  },
+  {
+    "id": "akhbara",
+    "region": "galilee",
+    "name": "Akhbara",
+    "he": "עכברא",
+    "note": "Village half an hour south of Safed and an hour south of Meron, with a fine spring; mentioned in Yerushalmi Terumot ch. 10 and Bava Metzia 84b.",
+    "patterns": [
+      "Akhbar[ay]+"
+    ]
+  },
+  {
+    "id": "safed",
+    "region": "galilee",
+    "name": "Safed",
+    "he": "צפת / צופיה / הצפיא",
+    "note": "Mountain town in Naphtali with a large Jewish community in Estori's day, identified by him with Talmudic Tzofiyah / Ha-Tzefaya (Sotah 48b); Luncz distinguishes the nearby village of Safed Wali.",
+    "patterns": [
+      "Safed",
+      "Tzofiyah",
+      "Ha-Tzefaya"
+    ]
+  },
+  {
+    "id": "biri",
+    "region": "galilee",
+    "name": "Biri / Birya",
+    "he": "בירי / ביריא",
+    "note": "Mountain village less than 2,000 cubits north of Safed, called Birya; associated with R. Dostai of Biri (Eruvin 45a) and Rabban Gamliel's sons (Pesaḥim 51a).",
+    "patterns": [
+      "Biri",
+      "Birya"
+    ]
+  },
+  {
+    "id": "dama",
+    "region": "galilee",
+    "name": "Dama",
+    "he": "דמא",
+    "note": "Village two hours west of Biri, associated with R. Dostai of Kefar Dama (Orlah 2:5).",
+    "patterns": [
+      "Dama"
+    ]
+  },
+  {
+    "id": "amukah",
+    "region": "galilee",
+    "name": "Amukah",
+    "he": "עמוקה",
+    "note": "Town in Naphtali north of Akhbara and Safed.",
+    "patterns": [
+      "Amukah"
+    ]
+  },
+  {
+    "id": "susita",
+    "region": "galilee",
+    "name": "Susita / Sama‘",
+    "he": "סוסיתא / סמאיע",
+    "note": "Enclave town in the Land of Israel (Tosefta Ohalot 18) paired with Tiberias in Eikhah Rabbati; Estori identifies Susita with Sama‘, four hours west of Safed.",
+    "patterns": [
+      "Susita",
+      "Suswata",
+      "Sama[‘’']?"
+    ]
+  },
+  {
+    "id": "meron",
+    "region": "galilee",
+    "name": "Meron",
+    "he": "מירון",
+    "note": "Village half an hour south of Gush Ḥalav, site of the burial caves of R. Shimon ben Yoḥai, R. Elazar, Hillel, and Shammai; linked by Estori to biblical Merom.",
+    "patterns": [
+      "Mero[nm]"
+    ]
+  },
+  {
+    "id": "gush-halav",
+    "region": "galilee",
+    "name": "Gush Ḥalav",
+    "he": "גוש חלב / גיוש",
+    "note": "Walled town since Joshua's day (Arakhin 32a), called Jush, two hours south of Timnath; Estori notes the custom of reading the Megillah on both 14 and 15 Adar.",
+    "patterns": [
+      "Gush Ḥalav",
+      "Jush"
+    ]
+  },
+  {
+    "id": "kedesh-naphtali",
+    "region": "galilee",
+    "name": "Kedesh Naphtali",
+    "he": "קדש / קדס",
+    "note": "City of refuge in the hill country of Naphtali, half a day south of Dan/Shepham, called Qedes.",
+    "patterns": [
+      "Kedesh",
+      "Qedes",
+      "This Kadesh"
+    ]
+  },
+  {
+    "id": "dan",
+    "region": "galilee",
+    "name": "Dan / Paneas",
+    "he": "דן / ליש / לשם / שפם / פנייס / בנייס",
+    "note": "Northernmost city of the Land of Israel ('from Dan to Beersheba'), identified with Leshem, Laish, Shepham, Paneas/Panyas, and Bānyās in Arabic, where the Jordan rises.",
+    "patterns": [
+      "(?<!house of )(?<!tribe of )(?<!Leshem )Dan(?![’']s|\\s+(?:son|will|shall|about))",
+      "Leshem(?:\\s+Dan)?",
+      "Laish",
+      "Shepham",
+      "Pan[ey]as",
+      "(?<!Sea of )Pamyas",
+      "Bānyās"
+    ]
+  },
+  {
+    "id": "geba-dan",
+    "region": "galilee",
+    "name": "Geba (near Dan)",
+    "he": "גבע / ג'בע / נווה",
+    "note": "Town two hours west of Dan called Jaba‘, identified by Estori with Neva in 'from Geba to Beersheba' (2 Kgs 23:8).",
+    "patterns": [
+      "Geba",
+      "Jaba[‘’']?",
+      "Neva"
+    ]
+  },
+  {
+    "id": "sea-of-sivkhi",
+    "region": "galilee",
+    "name": "Sea of Sivkhi / Samkhi",
+    "he": "ימה של סיבכי / ים סמכי",
+    "note": "Lake north of the Sea of Tiberias (Lake Hula) through which the Jordan passes after issuing from the cave of Pamyas (Bava Batra 74b).",
+    "patterns": [
+      "Sea of Sivkhi",
+      "Sea of Sivkhta",
+      "Sea of Samkhi"
+    ]
+  },
+  {
+    "id": "kefar-hanina",
+    "region": "galilee",
+    "name": "Kefar Ḥanina",
+    "he": "כפר חנינא / כפר ענן",
+    "note": "Town on the border of Galilee mentioned in Shevi‘it 9:2, an hour west of Akhbara, called Kefar ‘Anan.",
+    "patterns": [
+      "Kefar Ḥanina",
+      "Kefar [‘’']Anan"
+    ]
+  },
+  {
+    "id": "shezor",
+    "region": "galilee",
+    "name": "Shezor",
+    "he": "שזור",
+    "note": "Town an hour west of Kefar Ḥanina and half a day east of Acre, whose name remained unchanged.",
+    "patterns": [
+      "Shezor"
+    ]
+  },
+  {
+    "id": "kefar-sami",
+    "region": "galilee",
+    "name": "Kefar Sami / Kefar Sisai",
+    "he": "כפר סמי / כפר סאמיע",
+    "note": "Town an hour north of Shezor on the border of the Land of Israel, nearer to Sepphoris than Acre (Tosefta Gittin 1; Gittin 6b), called Kefar Sami‘.",
+    "patterns": [
+      "Kefar Sami[‘’']?",
+      "Kefar Sisai",
+      "Kefar Susai"
+    ]
+  },
+  {
+    "id": "usha",
+    "region": "galilee",
+    "name": "Usha",
+    "he": "אושה / הושא",
+    "note": "Station of the Sanhedrin after Yavneh, placed by Estori two hours south of Shezor and called Husha.",
+    "patterns": [
+      "Usha",
+      "Husha"
+    ]
+  },
+  {
+    "id": "shefaram",
+    "region": "galilee",
+    "name": "Shefar‘am",
+    "he": "שפרעם",
+    "note": "Station of the Sanhedrin between Usha and Beit She‘arim, close to Usha, whose name remained unchanged.",
+    "patterns": [
+      "Shefar[‘’']am"
+    ]
+  },
+  {
+    "id": "kabul",
+    "region": "galilee",
+    "name": "Kabul",
+    "he": "כבול",
+    "note": "Town two hours north of Usha and two hours east of Acre, whose name remained unchanged.",
+    "patterns": [
+      "Kabul"
+    ]
+  },
+  {
+    "id": "acre",
+    "region": "galilee",
+    "name": "Acre",
+    "he": "עכו",
+    "note": "Northern coastal city of Asher on the boundary of the second conquest, where Rabbis parted at the border of the Land and whose stones R. Abba would kiss (Ketubot 112a).",
+    "patterns": [
+      "Acre"
+    ]
+  },
+  {
+    "id": "kefar-akko",
+    "region": "galilee",
+    "name": "Kefar Akko",
+    "he": "כפר עכו",
+    "note": "Galilean village near Acre, home of R. Tanḥum son of Rav Ḥiyya (Yevamot 45a).",
+    "patterns": [
+      "Kefar Akko"
+    ]
+  },
+  {
+    "id": "kefar-kamar",
+    "region": "galilee",
+    "name": "Kefar Kamar / Tzomarya",
+    "he": "כפר כמר / צומריה",
+    "note": "Village in the district of Susita half an hour north of Acre near the sea, called Tzomarya.",
+    "patterns": [
+      "Kefar Kamar",
+      "Tzomarya"
+    ]
+  },
+  {
+    "id": "shihor-libnath",
+    "region": "galilee",
+    "name": "Shiḥor-libnath",
+    "he": "שחור לבנת / ביצא רמלה",
+    "note": "Stream just south of Acre called Bayḍā Ramla ('white sand'), north of Mount Carmel and Haifa.",
+    "patterns": [
+      "Shiḥor-libnath",
+      "Bayḍā Ramla"
+    ]
+  },
+  {
+    "id": "ziph",
+    "region": "galilee",
+    "name": "Ziph / Zif (Wilderness of Ziph)",
+    "he": "זיף / מדבר זיף",
+    "note": "Placed by Estori 2 hours north of Acre; Luncz corrects to Tell Zif south of Hebron (1 Sam. 26:1).",
+    "patterns": [
+      "Ziph",
+      "Ziphites",
+      "Zif"
+    ]
+  },
+  {
+    "id": "keziv",
+    "region": "galilee",
+    "name": "Keziv / Achzib",
+    "he": "כזיב / אכזיב",
+    "note": "Northern limit of the second conquest (those who came up from Babylonia), a day's journey north of Acre and three mil from the Ladder of Tyre.",
+    "patterns": [
+      "Keziv",
+      "Achzib"
+    ]
+  },
+  {
+    "id": "sepphoris",
+    "region": "galilee",
+    "name": "Sepphoris",
+    "he": "צפורי / קטרון",
+    "note": "Principal city of Lower Galilee in Zebulun, identified with biblical Kitron (Megillah 6a); walled since Joshua's day, residence of R. Yehudah ha-Nasi, and penultimate seat of the Sanhedrin.",
+    "patterns": [
+      "Sepphoris",
+      "Tzippori",
+      "Kitron",
+      "Katryon",
+      "Qetryon"
+    ]
+  },
+  {
+    "id": "beit-shearim",
+    "region": "galilee",
+    "name": "Beit She‘arim",
+    "he": "בית שערים / אשערה",
+    "note": "Station of the Sanhedrin and burial site of R. Yehudah ha-Nasi two hours east of Sepphoris, called Ash‘ara.",
+    "patterns": [
+      "Beit She[‘’']arim",
+      "Ash[‘’']ara"
+    ]
+  },
+  {
+    "id": "tivon",
+    "region": "galilee",
+    "name": "Tiv‘on",
+    "he": "טבעון",
+    "note": "Town in Manasseh half an hour east of Shunem (Megillah 24b; Makhshirin 1:3), whose name remained unchanged.",
+    "patterns": [
+      "Tiv[‘’']?on"
+    ]
+  },
+  {
+    "id": "kefar-mando",
+    "region": "galilee",
+    "name": "Kefar Mando",
+    "he": "כפר מנדו",
+    "note": "Village near Sepphoris; Estori notes local Muslims mistakenly called it Midian (Luncz links it to biblical Madon).",
+    "patterns": [
+      "Kefar Mando"
+    ]
+  },
+  {
+    "id": "romi",
+    "region": "galilee",
+    "name": "Romi",
+    "he": "רומי",
+    "note": "Town in Zebulun about three hours due north of Sepphoris.",
+    "patterns": [
+      "Romi"
+    ]
+  },
+  {
+    "id": "simona",
+    "region": "galilee",
+    "name": "Simona",
+    "he": "סימוניא",
+    "note": "Town about two hours southwest of Sepphoris.",
+    "patterns": [
+      "(?<!bar\\s)Simona"
+    ]
+  },
+  {
+    "id": "beit-shemesh-galilee",
+    "region": "galilee",
+    "name": "Beit Shemesh (Issachar / Naphtali)",
+    "he": "בית שמש / שומשיה",
+    "note": "Town of Issachar (Josh 19:22) an hour due south of Sepphoris, called Shumshiyya; also noted in Naphtali (Judg 1:33).",
+    "patterns": [
+      "Beit Shemesh",
+      "Beth-shemesh",
+      "Shumshiyya"
+    ]
+  },
+  {
+    "id": "rimmon-zebulun",
+    "region": "galilee",
+    "name": "Rimmon (Zebulun)",
+    "he": "רמון / רומנה",
+    "note": "Town of Zebulun (Josh 19:13) near Sepphoris, called Rumaniyya.",
+    "patterns": [
+      "Rimmon(?:\\s+of\\s+Zebulun)?",
+      "Rumaniyya"
+    ]
+  },
+  {
+    "id": "beth-anath",
+    "region": "galilee",
+    "name": "Beth-anath",
+    "he": "בית ענת",
+    "note": "Town of Naphtali whose Canaanite inhabitants were not dispossessed (Judg 1:33).",
+    "patterns": [
+      "Beth-anath"
+    ]
+  },
+  {
+    "id": "yodfat",
+    "region": "galilee",
+    "name": "Yodfat",
+    "he": "יודפת",
+    "note": "'Old Yodfat,' listed in Arakhin 32a among towns walled since the days of Joshua son of Nun.",
+    "patterns": [
+      "Yodfat"
+    ]
+  },
+  {
+    "id": "gamla",
+    "region": "galilee",
+    "name": "Gamla",
+    "he": "גמלא",
+    "note": "Listed in Arakhin 32a as a town in Galilee walled since the days of Joshua son of Nun.",
+    "patterns": [
+      "Gamla"
+    ]
+  },
+  {
+    "id": "kefar-otnai",
+    "region": "galilee",
+    "name": "Kefar Otnai",
+    "he": "כפר עותנאי",
+    "note": "Border town placed in Galilee in Gittin 76a (contrasted with Antipatris in Judah).",
+    "patterns": [
+      "Kefar Otnai"
+    ]
+  },
+  {
+    "id": "mount-tabor",
+    "region": "galilee",
+    "name": "Mount Tabor",
+    "he": "הר תבור / אזנות תבור",
+    "note": "Lone, helmet-shaped mountain in Zebulun two hours north of En-dor, site of Barak's battle and Aznoth-tabor at its summit.",
+    "patterns": [
+      "Mount Tabor",
+      "(?<!Mount )(?<!plain of )Tabor",
+      "Aznoth(?:-tabor)?"
+    ]
+  },
+  {
+    "id": "elon-tabor",
+    "region": "galilee",
+    "name": "Elon-tabor",
+    "he": "אלון תבור / מרג' בני עמר",
+    "note": "The plain of Tabor (Jezreel Valley), called Marj Bani ‘Amr in Arabic.",
+    "patterns": [
+      "Elon-tabor",
+      "plain of Tabor",
+      "Marj Bani [‘’']Amr"
+    ]
+  },
+  {
+    "id": "daberath",
+    "region": "galilee",
+    "name": "Daberath",
+    "he": "דברת / דבוריא",
+    "note": "Town just east of Mount Tabor, called Daburiyya.",
+    "patterns": [
+      "Daberath",
+      "Daburiyya"
+    ]
+  },
+  {
+    "id": "dana",
+    "region": "galilee",
+    "name": "Dana",
+    "he": "דנה / דן אלחאכם",
+    "note": "Site half an hour east of Mount Tabor with an ancient tomb called Dana al-Ḥākim, which Estori links to Dan son of Jacob.",
+    "patterns": [
+      "Dana(?:\\s+al-Ḥākim)?"
+    ]
+  },
+  {
+    "id": "chisloth-tabor",
+    "region": "galilee",
+    "name": "Chisloth-tabor",
+    "he": "כסלות תבור / כסל",
+    "note": "Town an hour west of Mount Tabor, called Ksal.",
+    "patterns": [
+      "Chisloth-tabor",
+      "Ksal"
+    ]
+  },
+  {
+    "id": "hapharaim",
+    "region": "galilee",
+    "name": "Hapharaim",
+    "he": "חפרים / חפרה",
+    "note": "Elevated site two hours due east of Daberath, called Ḥafra.",
+    "patterns": [
+      "Hapharaim",
+      "Ḥafra"
+    ]
+  },
+  {
+    "id": "ibleam",
+    "region": "galilee",
+    "name": "Ibleam",
+    "he": "יבלעם / יבלה",
+    "note": "Mound with seasonal springs half an hour south of Hapharaim, called Yabla.",
+    "patterns": [
+      "Ibleam",
+      "Yabla"
+    ]
+  },
+  {
+    "id": "kishon",
+    "region": "galilee",
+    "name": "Kishon Stream",
+    "he": "נחל קישון / קיסון",
+    "note": "Stream rising an hour south of Chisloth-tabor and flowing south of Mount Tabor and between Tiberias and Beit She’an, called Qisun.",
+    "patterns": [
+      "Wadi Kishon",
+      "(?<!Wadi )Kishon(?:\\s+River|\\s+stream)?",
+      "Qisun"
+    ]
+  },
+  {
+    "id": "neoran",
+    "region": "galilee",
+    "name": "Ne‘oran",
+    "he": "נעורן / נעורה",
+    "note": "Village at the eastern foot of a mountain an hour south-southwest of the Kishon source, mentioned in Ḥullin 5a and Sotah 46b ('the little girl from Ne‘oran'), called Na‘ura.",
+    "patterns": [
+      "Ne[‘’']oran",
+      "Na[‘’']ura"
+    ]
+  },
+  {
+    "id": "anam",
+    "region": "galilee",
+    "name": "‘Anam",
+    "he": "ענם",
+    "note": "Town of Issachar near Ne‘oran (1 Chr 6:58), identified with ‘Anin.",
+    "patterns": [
+      "[‘’']Anam(?:\\s+of\\s+Issachar)?"
+    ]
+  },
+  {
+    "id": "en-dor",
+    "region": "galilee",
+    "name": "En-dor",
+    "he": "עין דאר / אנדאר",
+    "note": "Town an hour and a half north-northeast of the spring of Jezreel, called Andar, home of the medium consulted by Saul.",
+    "patterns": [
+      "En-dor",
+      "Andar"
+    ]
+  },
+  {
+    "id": "shunem",
+    "region": "galilee",
+    "name": "Shunem",
+    "he": "שונם / סלם",
+    "note": "Town half an hour north of Jezreel with a rock spring, called Salem; Estori saw an open house by the spring and identified it with Elisha's upper room and the Philistine camp before Saul's battle.",
+    "patterns": [
+      "Shunem",
+      "Salem"
+    ]
+  },
+  {
+    "id": "jezreel",
+    "region": "galilee",
+    "name": "Jezreel",
+    "he": "יזרעאל / זרעין / עמק יזרעאל",
+    "note": "Town of Issachar an hour and a half west of Beit She’an, called Zar‘in, giving its name to the Valley of Jezreel.",
+    "patterns": [
+      "(?<!“and )(?:Valley of )?Jezreel",
+      "Zar[‘’']in"
+    ]
+  },
+  {
+    "id": "ayn-jalut",
+    "region": "galilee",
+    "name": "‘Ayn Jalut",
+    "he": "עין ג'לות",
+    "note": "Spring issuing from Mount Gilboa just east of Jezreel where Israel encamped before Saul's battle (Spring of Harod); Estori corrects the local attribution to David and Goliath.",
+    "patterns": [
+      "[‘’']Ayn Jalut"
+    ]
+  },
+  {
+    "id": "tovnia",
+    "region": "galilee",
+    "name": "Tovnia",
+    "he": "טובניא / בית אואני",
+    "note": "Village ~500 cubits east of ‘Ayn Jalut on its stream, identified with Tovnia of Pesaḥim 53a (alongside Beit U’ani).",
+    "patterns": [
+      "Tovnia",
+      "Beit U[’']ani"
+    ]
+  },
+  {
+    "id": "mount-gilboa",
+    "region": "galilee",
+    "name": "Mount Gilboa",
+    "he": "גלבוע / גלבון",
+    "note": "Mountain range south of Jezreel and west of Beit She’an from which ‘Ayn Jalut issues, called Jalbun.",
+    "patterns": [
+      "(?:mountains of )?Gilboa",
+      "Jalbun"
+    ]
+  },
+  {
+    "id": "modiit",
+    "region": "galilee",
+    "name": "Modi‘it",
+    "he": "מודיעית / מידעה",
+    "note": "Site east of Mount Gilboa about an hour west of Beit She’an, called Mida‘a, where Estori places the Modi‘it of Kiddushin 66a (distinct from Modi‘in near Jerusalem).",
+    "patterns": [
+      "Modi[‘’']it",
+      "Mida[‘’']a"
+    ]
+  },
+  {
+    "id": "megiddo",
+    "region": "galilee",
+    "name": "Megiddo",
+    "he": "מגדו / לגיון",
+    "note": "Town in the Valley of Jezreel two hours west of Shunem, in Manasseh's inheritance, called Lajjun.",
+    "patterns": [
+      "Megiddo",
+      "Lajjun"
+    ]
+  },
+  {
+    "id": "taanach",
+    "region": "galilee",
+    "name": "Taanach",
+    "he": "תענך",
+    "note": "Town in the Valley of Jezreel an hour south of Megiddo, whose name remained unchanged.",
+    "patterns": [
+      "Taanach"
+    ]
+  },
+  {
+    "id": "en-gannim",
+    "region": "galilee",
+    "name": "En-gannim",
+    "he": "עין גנים / ג'נין",
+    "note": "Town two hours south of Jezreel with a spring of the same name, called Jenin, marking the southern limit of Issachar toward Gezer.",
+    "patterns": [
+      "En-gannim",
+      "Jenin"
+    ]
+  },
+  {
+    "id": "barak",
+    "region": "galilee",
+    "name": "Barak",
+    "he": "ברק / ברקון",
+    "note": "Town in Issachar half an hour west of En-gannim, called Barqun.",
+    "patterns": [
+      "Barak(?!\\s+son\\s+of)",
+      "Barqun"
+    ]
+  },
+  {
+    "id": "dar-marwan",
+    "region": "galilee",
+    "name": "Marwan / Dar Marwan",
+    "he": "מרואן / דאר מרואן",
+    "note": "Site in the southern Gilboa mountains west of the Arabah and south of Beit She’an, two hours east of En-gannim, called Dar Marwan; identified by Estori with one of the thirty-one Canaanite kingdoms.",
+    "patterns": [
+      "(?:Dar\\s+)?Marwan"
+    ]
+  },
+  {
+    "id": "mount-hor",
+    "region": "north-syria",
+    "name": "Mount Hor (Ṭurei Samnos / Jabal al-Aqraʿ)",
+    "he": "הר ההר / טורי סמנוס / ג'בל אלאקרע",
+    "note": "Northwestern corner of the Land of Israel in Num. 34:7 (distinct from Aaron's southern Mount Hor); Estori identifies Talmudic Ṭurei Samnos with Jabal al-Aqraʿ north of Laodicea, and notes Saadiah's Jabal al-Hūr.",
+    "patterns": [
+      "Mount Hor",
+      "Hor ha-Har",
+      "mountains of Samnos",
+      "Ṭurei Samnos",
+      "(?<!mountains of )(?<!Ṭurei )Samnos",
+      "Jabal al-Aqraʿ",
+      "Jabal al-Hūr"
+    ]
+  },
+  {
+    "id": "kaflorya",
+    "region": "north-syria",
+    "name": "Kaflorya (Kaploria)",
+    "he": "קפלוריא",
+    "note": "Town perched on the peak of Mount Hor marking the northern boundary in Rashi (Gittin 8a); Estori tentatively compares it to Qabūtiya.",
+    "patterns": [
+      "Kaflorya",
+      "Kaploria"
+    ]
+  },
+  {
+    "id": "amana-border",
+    "region": "north-syria",
+    "name": "Amana / Amnas (Northern Border)",
+    "he": "אמנה / אמנס",
+    "note": "Mishnaic northern limit of the first conquest (Shevi'it 6:1; Ḥallah 4:8) and Song of Songs 4:8, identified by Maimonides and Estori with Mount Hor / Samnos.",
+    "patterns": [
+      "Amana",
+      "Amnas",
+      "Amnos"
+    ]
+  },
+  {
+    "id": "al-huri-ada",
+    "region": "north-syria",
+    "name": "al-Hūrī Ada",
+    "he": "אל הורי אדה",
+    "note": "Small mountain between Laodicea and Jabal al-Aqraʿ (Mount Hor).",
+    "patterns": [
+      "al-Hūrī Ada"
+    ]
+  },
+  {
+    "id": "qabutiya",
+    "region": "north-syria",
+    "name": "Qabūtiya",
+    "he": "קבותיא",
+    "note": "Coastal town about half an hour from the sea between Laodicea and Mount Hor, compared by Estori to Kaflorya.",
+    "patterns": [
+      "Qabūtiya"
+    ]
+  },
+  {
+    "id": "wajh-al-hajar",
+    "region": "north-syria",
+    "name": "Wajh al-Ḥajar & Raʾs al-Bāsiṭ",
+    "he": "וג'ה אלחג'ר / ראס אלבאסיט",
+    "note": "Mediterranean headlands north of Mount Carmel on the coast toward Mount Hor.",
+    "patterns": [
+      "Wajh al-Ḥajar",
+      "Raʾs al-Bāsiṭ"
+    ]
+  },
+  {
+    "id": "ummah",
+    "region": "north-syria",
+    "name": "Ummah (ʿĪm)",
+    "he": "עֻמָה / עים",
+    "note": "Town of Asher (Josh. 19:30) half a day east of Mount Hor, slightly to the north; Estori identifies it as ʿĪm.",
+    "patterns": [
+      "Ummah",
+      "ʿĪm"
+    ]
+  },
+  {
+    "id": "helbah",
+    "region": "north-syria",
+    "name": "Helbah",
+    "he": "חֶלְבָּה",
+    "note": "Town of Asher (Judg. 1:31) about two days south of Mount Hor, whose name Estori reports remained unchanged.",
+    "patterns": [
+      "Helbah"
+    ]
+  },
+  {
+    "id": "rehob",
+    "region": "north-syria",
+    "name": "Rehob (Raḥab)",
+    "he": "רחוב / רחב",
+    "note": "Town of Asher (Judg. 1:31) about two days south of Mount Hor, called Raḥab; Estori also cites Beth-rehob near Laish/Dan (Judg. 18:28).",
+    "patterns": [
+      "Rehob",
+      "Beth-rehob",
+      "Raḥab"
+    ]
+  },
+  {
+    "id": "hammon",
+    "region": "north-syria",
+    "name": "Hammon (Ḥamas)",
+    "he": "חמון / חמס",
+    "note": "Town of Asher about two days south of Mount Hor, called Ḥamas in Arabic.",
+    "patterns": [
+      "Hammon",
+      "Ḥamas"
+    ]
+  },
+  {
+    "id": "ladder-of-tyre",
+    "region": "north-syria",
+    "name": "Ladder of Tyre (al-Nawāqīr)",
+    "he": "סולמא דצור / אלנאואקיר",
+    "note": "Coastal crag (Rashi: a rock surrounded by a high mountain) three mil from Keziv, identified by Estori with Arabic al-Nawāqīr.",
+    "patterns": [
+      "Ladder of Tyre",
+      "al-Nawāqīr"
+    ]
+  },
+  {
+    "id": "tyre",
+    "region": "north-syria",
+    "name": "Tyre (Tzor)",
+    "he": "צור",
+    "note": "Coastal city ('the bestower of crowns') midway between Acre and Sidon in Asher's territory; also cited throughout Ch. 16 for the Talmudic Tyrian silver standard.",
+    "patterns": [
+      "(?<!Ladder of )Tyre",
+      "Tyrian"
+    ]
+  },
+  {
+    "id": "sidon",
+    "region": "north-syria",
+    "name": "Sidon (Tzidon)",
+    "he": "צידון",
+    "note": "Coastal city in Asher's allotment north of Tyre; ruled by gentile kings in biblical times and treated in rabbinic sources as on the edge of the second conquest.",
+    "patterns": [
+      "Sidon",
+      "Sidonians"
+    ]
+  },
+  {
+    "id": "zarephath",
+    "region": "north-syria",
+    "name": "Zarephath",
+    "he": "צרפת",
+    "note": "Coastal town belonging to Sidon (1 Kgs. 17:9) between Sidon and Tyre, west of the road, called Tzarfan (distinct from Tzerifin near Lod).",
+    "patterns": [
+      "Zarephath"
+    ]
+  },
+  {
+    "id": "gebal",
+    "region": "north-syria",
+    "name": "Gebal / Byblos (Gublā / Gebala)",
+    "he": "גבל / גובלא / גבלא",
+    "note": "Phoenician coastal city south of Mount Hor (1 Kgs. 5:32; Ezek. 27:9), called Gublā in Arabic; Estori identifies it with Talmudic Gebala (Yevamot 46a; Ketubot 112a).",
+    "patterns": [
+      "Gebal",
+      "Gublā",
+      "Gebala",
+      "Gebalites"
+    ]
+  },
+  {
+    "id": "beirut",
+    "region": "north-syria",
+    "name": "Beirut (Beiruta / Berothah)",
+    "he": "בירות / בֵּירְתָא / בירותה",
+    "note": "Coastal city about two days south of Sin (Tripoli), identified by Estori with biblical Berothah (Ezek. 47:16) and Talmudic Beiruta (Ta'anit 24a), distinct from Beeroth in Benjamin.",
+    "patterns": [
+      "Beirut",
+      "Beiruta",
+      "Beirta",
+      "Berothah"
+    ]
+  },
+  {
+    "id": "tripoli-syria",
+    "region": "north-syria",
+    "name": "Tripoli in Syria / Sin (Ṭarābulus al-Shām)",
+    "he": "סין / טראבלוס אלשאם",
+    "note": "Great coastal city about two days south of Mount Hor at latitude 34°, identified by Estori with biblical Sin (Gen. 10:17) and Arabic Ṭarābulus al-Shām.",
+    "patterns": [
+      "Sin",
+      "Ṭarābulus al-Shām",
+      "Tripoli"
+    ]
+  },
+  {
+    "id": "arqa",
+    "region": "north-syria",
+    "name": "Arqa (Arkite)",
+    "he": "ערקא / הערקי",
+    "note": "Town near Sin (Tripoli) whose name remained unchanged, paired by Estori with Sin for 'the Arkite and the Sinite' (Gen. 10:17).",
+    "patterns": [
+      "Arqa",
+      "Arkite"
+    ]
+  },
+  {
+    "id": "laodicea",
+    "region": "north-syria",
+    "name": "Laodicea (Lādhiqiyya)",
+    "he": "לודקיא / לאדקיא / אללנא",
+    "note": "Coastal city half a day south of Mount Hor, called Lādhiqiyya in Arabic and Allanā/Allena in the vernacular; site of Jewish residence in Talmudic times (Shabbat 119a; Menaḥot 85b).",
+    "patterns": [
+      "Laodicea",
+      "Lādhiqiyya",
+      "Allanā",
+      "Allena"
+    ]
+  },
+  {
+    "id": "antioch",
+    "region": "north-syria",
+    "name": "Antioch",
+    "he": "אנטוכיא",
+    "note": "Major Syrian city at latitude 34° in the fourth clime, east and half a day north of Mount Hor and three days northwest of Hamath; identified by Rashi with Riblah and 'Antioch of Egypt' (Lebo-hamath).",
+    "patterns": [
+      "Antioch"
+    ]
+  },
+  {
+    "id": "lebo-hamath",
+    "region": "north-syria",
+    "name": "Lebo-hamath",
+    "he": "לבא חמת",
+    "note": "Biblical northern border landmark (Num. 34:8; Ezek. 47:20; 1 Kgs. 8:65) three days east-southeast of Mount Hor; Rashi glosses it as 'Antioch of Egypt.'",
+    "patterns": [
+      "Lebo-hamath"
+    ]
+  },
+  {
+    "id": "hamath",
+    "region": "north-syria",
+    "name": "Hamath (Ḥamat)",
+    "he": "חמת",
+    "note": "Syrian city directly east of Mount Hor and four days north of Damascus; Estori uses it as a key reference point for the northeastern border.",
+    "patterns": [
+      "(?<!Lebo-)Hamath",
+      "Ḥamat"
+    ]
+  },
+  {
+    "id": "hazar-enan",
+    "region": "north-syria",
+    "name": "Hazar-enan (Ḥiṣn al-Qārṭ)",
+    "he": "חצר עינן / חצן אלקארט",
+    "note": "Northeastern corner of the biblical boundaries (Num. 34:9–10; Ezek. 48:1), located by Estori a day west-southwest of Hamath on a moderate mountain called Ḥiṣn al-Qārṭ.",
+    "patterns": [
+      "Hazar-enan",
+      "Ḥiṣn al-Qārṭ"
+    ]
+  },
+  {
+    "id": "sibraim",
+    "region": "north-syria",
+    "name": "Sibraim (Sanjar)",
+    "he": "סברים / סג'ר",
+    "note": "Northern border town (Ezek. 47:16) placed by Estori about half a day west of Hamath and identified as Sanjar.",
+    "patterns": [
+      "Sibraim",
+      "Sanjar"
+    ]
+  },
+  {
+    "id": "riblah",
+    "region": "north-syria",
+    "name": "Riblah",
+    "he": "רבלה",
+    "note": "Eastern border town south of Shepham (Num. 34:11), distinguished by Estori from 'Riblah in the land of Hamath' (Jer. 39:5), which Rashi identifies with Antioch.",
+    "patterns": [
+      "Riblah"
+    ]
+  },
+  {
+    "id": "hethlon",
+    "region": "north-syria",
+    "name": "Hethlon",
+    "he": "חתלון",
+    "note": "Northern border landmark along the way to Lebo-hamath in Ezek. 47:15 and 48:1.",
+    "patterns": [
+      "Hethlon"
+    ]
+  },
+  {
+    "id": "zedad",
+    "region": "north-syria",
+    "name": "Zedad",
+    "he": "צדדה",
+    "note": "Northern border town in Ezek. 47:15 between Hethlon and Hamath.",
+    "patterns": [
+      "Zedad"
+    ]
+  },
+  {
+    "id": "ziphron",
+    "region": "north-syria",
+    "name": "Ziphron",
+    "he": "זפרון",
+    "note": "Northern border station before Hazar-enan in Num. 34:9.",
+    "patterns": [
+      "Ziphron"
+    ]
+  },
+  {
+    "id": "amaq-al-harim",
+    "region": "north-syria",
+    "name": "ʿĀmaq al-Ḥārim",
+    "he": "עאמק אלחארם",
+    "note": "Great wilderness and pastureland lying north of Hamath and the Mount Hor region.",
+    "patterns": [
+      "ʿĀmaq al-Ḥārim"
+    ]
+  },
+  {
+    "id": "sahyun-masyat",
+    "region": "north-syria",
+    "name": "Ṣahyūn, Ḥiṣn al-Qaryat & Maṣyāt",
+    "he": "צהיון / חצן אלקרית / מציאת",
+    "note": "Well-known Syrian fortresses and towns between Mount Hor (Jabal al-Aqraʿ) and Hamath.",
+    "patterns": [
+      "Ṣahyūn",
+      "Ḥiṣn al-Qaryat",
+      "Maṣyāt"
+    ]
+  },
+  {
+    "id": "homs",
+    "region": "north-syria",
+    "name": "Homs",
+    "he": "חמץ",
+    "note": "Syrian city located in the territory southeast of the Mount Hor–Hamath–Hazar-enan–Dan quadrilateral.",
+    "patterns": [
+      "Homs"
+    ]
+  },
+  {
+    "id": "baalbek",
+    "region": "north-syria",
+    "name": "Baalbek",
+    "he": "בעל ביק",
+    "note": "Syrian city in the Beqaa Valley located southeast of the Mount Hor–Hamath–Hazar-enan–Dan quadrilateral.",
+    "patterns": [
+      "Baalbek"
+    ]
+  },
+  {
+    "id": "baalath",
+    "region": "north-syria",
+    "name": "Baalath",
+    "he": "בעלת",
+    "note": "City fortified by Solomon alongside Tadmor (1 Kgs. 9:18), cited in Part 32.",
+    "patterns": [
+      "Baalath"
+    ]
+  },
+  {
+    "id": "damascus",
+    "region": "north-syria",
+    "name": "Damascus (Dormeskinin / Hadrach)",
+    "he": "דמשק / דורמסקינין / חדרך",
+    "note": "Capital of Aram four days south of Hamath; cited for its rabbinic connections (Hadrach, Dormeskinin), halakhic status in Syria, and contemporary weight standards (ounce and litra) in Ch. 16.",
+    "patterns": [
+      "Damascus",
+      "Dormeskinin",
+      "Hadrach"
+    ]
+  },
+  {
+    "id": "karmion-amanah",
+    "region": "north-syria",
+    "name": "Karmion / Amanah River",
+    "he": "קרמיון / אמנה",
+    "note": "One of the four rivers bordering the Land of Israel (Bava Batra 74b; Parah 8:4), identified by the Arukh as the Amanah on the road to Damascus.",
+    "patterns": [
+      "Karmion",
+      "Amanah"
+    ]
+  },
+  {
+    "id": "figah-parpar",
+    "region": "north-syria",
+    "name": "Figah / Parpar River",
+    "he": "פיגה / פרפר",
+    "note": "River bordering the Land of Israel (Bava Batra 74b; Parah 8:4, Finah), identified by the Arukh as the Parpar near Damascus.",
+    "patterns": [
+      "Figah",
+      "Finah",
+      "Parpar"
+    ]
+  },
+  {
+    "id": "aram",
+    "region": "north-syria",
+    "name": "Aram (Aram-naharaim / Aram-zobah / Ṣovah)",
+    "he": "ארם / ארם נהרים / ארם צובא / צובה",
+    "note": "Aram (capital Damascus), including Aram-naharaim and Aram-zobah (Ṣovah / Aleppo), conquered by King David before completing the conquest within Israel's borders.",
+    "patterns": [
+      "Aram(?![-\\w])",
+      "Aram-naharaim",
+      "Aram-zobah",
+      "Zobah",
+      "Ṣovah",
+      "Arameans"
+    ]
+  },
+  {
+    "id": "syria",
+    "region": "north-syria",
+    "name": "Syria (Surya / Balad al-Shām)",
+    "he": "סוריא / בלד אלשאם",
+    "note": "Territory conquered by King David and annexed to the Land of Israel (subject to rabbinic tithes and bikkurim), lying southeast of the northern quadrilateral; also Arabic Balad al-Shām.",
+    "patterns": [
+      "Syria",
+      "Balad al-Shām"
+    ]
+  },
+  {
+    "id": "uz-al-ghuta",
+    "region": "north-syria",
+    "name": "Land of Uz (al-Ghuta / al-Ḥula / Dar Ayyub)",
+    "he": "ארץ עוץ / אלגותה / אלחולא / דאר איוב",
+    "note": "Territory south of Damascus and north of Nebo and Baal Meon, identified by Estori (following Saadiah on Gen. 10:23) as al-Ghuta and al-Ḥula, with Job's site Dar Ayyub.",
+    "patterns": [
+      "Uz",
+      "al-Ghuta",
+      "al-Ḥula",
+      "Dar Ayyub"
+    ]
+  },
+  {
+    "id": "tadmor",
+    "region": "north-syria",
+    "name": "Tadmor (Palmyra)",
+    "he": "תדמור / תרמוד",
+    "note": "Ancient city south of Damascus (1 Kgs. 9:18), cited in rabbinic midrashim regarding the Temple's destruction and in Shabbat 21b ('Tarmodites').",
+    "patterns": [
+      "Tadmor",
+      "Tarmodites"
+    ]
+  },
+  {
+    "id": "euphrates",
+    "region": "north-syria",
+    "name": "Euphrates River",
+    "he": "נהר פרת",
+    "note": "Great northeastern river named in the patriarchal promise (Gen. 15:18; Deut. 11:24) and David's campaign limit (1 Chr. 18:3).",
+    "patterns": [
+      "Euphrates"
+    ]
+  },
+  {
+    "id": "mount-lebanon",
+    "region": "north-syria",
+    "name": "Mount Lebanon",
+    "he": "הר הלבנון",
+    "note": "Northern mountain range (Josh. 13:5; Deut. 11:24), whose summits Estori cites from Ptolemy (lat. 33°30′ and 33°40′) and associates with the Phoenician coast.",
+    "patterns": [
+      "Lebanon"
+    ]
+  },
+  {
+    "id": "baal-gad",
+    "region": "north-syria",
+    "name": "Baal-gad (with Mearah & Aphek)",
+    "he": "בעל גד / מערה / אפק",
+    "note": "Northern border landmarks below Mount Hermon marking the unconquered northern reaches in Joshua's day (Josh. 13:4–5; Judg. 1:31).",
+    "patterns": [
+      "Baal-gad",
+      "Mearah",
+      "Aphek"
+    ]
+  },
+  {
+    "id": "transjordan",
+    "region": "transjordan",
+    "name": "Transjordan (Ever ha-Yarden)",
+    "he": "עבר הירדן",
+    "note": "Territory east of the Jordan conquered by Moses from Sihon and Og and allotted to Reuben, Gad, and half of Manasseh; distinguished halakhically from Ammon and Moab regarding shevi'it and bikkurim.",
+    "patterns": [
+      "Transjordan",
+      "beyond the Jordan"
+    ]
+  },
+  {
+    "id": "sihon-and-og",
+    "region": "transjordan",
+    "name": "Land of Sihon and Og",
+    "he": "ארץ סיחון ועוג",
+    "note": "The Amorite kingdoms from the Arnon to Mount Hermon conquered by Moses (distinct from Ammon along the Jabbok and Moab south of the Arnon), obligated in tithes, shevi'it, and bikkurim.",
+    "patterns": [
+      "land of Sihon",
+      "land of Og",
+      "cities of Sihon and Og",
+      "territories of Sihon and Og",
+      "kingdom of Sihon",
+      "kingdom of Og"
+    ]
+  },
+  {
+    "id": "mount-seir-edom",
+    "region": "transjordan",
+    "name": "Mount Seir / Edom (Bilad al-Shawbak)",
+    "he": "הר שעיר / אדום / בלד אלשובאק",
+    "note": "Esau's inheritance south of Moab and the Land of Israel, identified by Estori with Bilad al-Shawbak (two days south of Pisgah/al-Karak).",
+    "patterns": [
+      "Seir",
+      "Bilad al-Shawbak",
+      "al-Shubak",
+      "land of Edom",
+      "territory of Edom",
+      "alongside Edom",
+      "Alongside Edom"
+    ]
+  },
+  {
+    "id": "moab",
+    "region": "transjordan",
+    "name": "Moab",
+    "he": "מואב",
+    "note": "Territory south of the Arnon (and originally north to the Jabbok before Sihon's conquest); Estori clarifies which parts were 'purified through Sihon' and which remained outside Israel's conquest.",
+    "patterns": [
+      "(?<!plains of )Moab",
+      "Moabites"
+    ]
+  },
+  {
+    "id": "plains-of-moab",
+    "region": "transjordan",
+    "name": "Plains of Moab",
+    "he": "ערבות מואב",
+    "note": "Eastern bank of the Jordan where Moses set up one of the three sets of stones (Tosefta Sotah 8:4).",
+    "patterns": [
+      "plains of Moab"
+    ]
+  },
+  {
+    "id": "ammon",
+    "region": "transjordan",
+    "name": "Ammon",
+    "he": "עמון / בני עמון",
+    "note": "Territory along the Jabbok River and the hills of Gilead; Estori argues Sihon never conquered Ammon proper, so Israel was forbidden to take it (Deut. 2:37).",
+    "patterns": [
+      "Ammon",
+      "Ammonites"
+    ]
+  },
+  {
+    "id": "ar-al-karak",
+    "region": "transjordan",
+    "name": "Ar (al-Karak)",
+    "he": "ער / אלכרך",
+    "note": "Chief city and territory of Moab south of the Arnon River (Deut. 2:29), identified by Estori as the high mountain fortress al-Karak.",
+    "patterns": [
+      "al-Karak",
+      "Ar and more",
+      "Ar and its territory",
+      "north of Ar",
+      "(?<=Rabbath, )Ar",
+      "dwell in Ar",
+      "Ar(?=, Rabbah)"
+    ]
+  },
+  {
+    "id": "rabbah",
+    "region": "transjordan",
+    "name": "Rabbah / Rabbath Ammon",
+    "he": "רבת / רבה",
+    "note": "Major Moabite/Ammonite city south of the Arnon near Ar (al-Karak), called Rabbah (distinct from the talmudic sage and Midrash Rabbah).",
+    "patterns": [
+      "Rabbat",
+      "Rabbath",
+      "facing Rabbah",
+      "against Rabbah",
+      "(?<=Ar, )Rabbah",
+      "call \\*Rabbah\\*"
+    ]
+  },
+  {
+    "id": "arnon",
+    "region": "transjordan",
+    "name": "Arnon River (al-Mujib)",
+    "he": "נחל ארנון / אלמוג'ב",
+    "note": "Great ravine and river (Arabic al-Mujib / Arnov) forming the southern boundary of Moses' conquest and separating Moab from the Amorites.",
+    "patterns": [
+      "Arnon",
+      "al-Mujib",
+      "Arnov"
+    ]
+  },
+  {
+    "id": "eilat-moab",
+    "region": "transjordan",
+    "name": "Eilat (in Moab) & al-‘Anab",
+    "he": "אילת / אלענב",
+    "note": "Towns along the route south from Dibon toward Rabbat and the Arnon valley (al-Mujib), where al-‘Anab sits in the valley.",
+    "patterns": [
+      "to Eilat",
+      "from Eilat",
+      "al-‘Anab"
+    ]
+  },
+  {
+    "id": "aroer",
+    "region": "transjordan",
+    "name": "Aroer (‘Ar‘ar)",
+    "he": "ערער",
+    "note": "Town on the northern bank of the Arnon, about a day south of Heshbon; Estori notes its name remained unchanged as ‘Ar‘ar.",
+    "patterns": [
+      "Aroer",
+      "‘Ar‘ar"
+    ]
+  },
+  {
+    "id": "heshbon",
+    "region": "transjordan",
+    "name": "Heshbon (Ḥisban / Ḥasban)",
+    "he": "חשבון / חִסְבַּאן",
+    "note": "City of Sihon one day north of Aroer and one day east of Jericho; Estori identifies it as Arabic Ḥisban / Ḥasban.",
+    "patterns": [
+      "Heshbon",
+      "Ḥisban",
+      "Ḥasban"
+    ]
+  },
+  {
+    "id": "jabbok",
+    "region": "transjordan",
+    "name": "Jabbok River (Wadi al-Zarqa)",
+    "he": "נחל יבוק / ואדי אלזארקא",
+    "note": "River about a day north of Heshbon, identified by Estori as Wadi al-Zarqa, marking the border of Ammon.",
+    "patterns": [
+      "Jabbok",
+      "Wadi al-Zarqa"
+    ]
+  },
+  {
+    "id": "gilead",
+    "region": "transjordan",
+    "name": "Gilead (Jarash)",
+    "he": "גלעד / גרש",
+    "note": "Mountainous region north of the Jabbok and south of Bashan, identified by Estori with Jarash, a day and a half east of the Jordan.",
+    "patterns": [
+      "(?<!Jabesh-)(?<!Jabesh )(?<!Ramoth in )Gilead",
+      "Gileadite",
+      "Jarash"
+    ]
+  },
+  {
+    "id": "jabesh-gilead",
+    "region": "transjordan",
+    "name": "Jabesh-gilead (Nufan)",
+    "he": "יבש גלעד / נופן",
+    "note": "Town in Gilead three hours due east of Beit She'an (and a day north of the Jabbok), identified by Estori with Nufan ('dryness' in Arabic).",
+    "patterns": [
+      "Jabesh-gilead",
+      "Jabesh Gilead",
+      "Jabesh(?!-gilead)(?! Gilead)",
+      "Nufan"
+    ]
+  },
+  {
+    "id": "bashan",
+    "region": "transjordan",
+    "name": "Bashan (al-Bathaniyya)",
+    "he": "בשן / אלבתניה",
+    "note": "Kingdom of Og north of Gilead and south of the Golan, rendered al-Bathaniyya by Saadiah Gaon.",
+    "patterns": [
+      "Bashan",
+      "al-Bathaniyya"
+    ]
+  },
+  {
+    "id": "golan",
+    "region": "transjordan",
+    "name": "Golan",
+    "he": "גולן",
+    "note": "Region and city of refuge in Bashan (opposite Kedesh in Galilee), north of Bashan and south of Mount Hermon; source of the Yarmuk River.",
+    "patterns": [
+      "Golan"
+    ]
+  },
+  {
+    "id": "mount-hermon",
+    "region": "transjordan",
+    "name": "Mount Hermon (Senir / Jabal al-Thalj)",
+    "he": "הר חרמון / שניר / ג'בל אל תלג'",
+    "note": "Northern limit of Moses' Transjordanian conquest, opposite Beirut; Estori notes its biblical name Senir is called Jabal al-Thalj ('Mountain of Snow').",
+    "patterns": [
+      "Hermon",
+      "Senir",
+      "Jabal al-Thalj"
+    ]
+  },
+  {
+    "id": "edrei",
+    "region": "transjordan",
+    "name": "Edrei (Adhraʿāt)",
+    "he": "אדרעי / אדרעאת",
+    "note": "Fortified town of Og in Bashan (Deut. 3:10), a day west of Salcah with a Jewish community in Estori's day; Saadiah renders it Adhraʿāt.",
+    "patterns": [
+      "Edrei",
+      "Adhraʿāt"
+    ]
+  },
+  {
+    "id": "salcah",
+    "region": "transjordan",
+    "name": "Salcah (Salkhāt)",
+    "he": "סלכה / סלכאת",
+    "note": "Eastern border town of Og in Bashan high in the mountains a day east of Edrei, with a Jewish community in Estori's day; Saadiah renders it Salkhāt.",
+    "patterns": [
+      "Salcah",
+      "Salkhāt"
+    ]
+  },
+  {
+    "id": "ashtaroth",
+    "region": "transjordan",
+    "name": "Ashtaroth (Qarn al-Ḥara)",
+    "he": "עשתרות / קרן אלחארה",
+    "note": "Town in Bashan about a day north of Zuzim (Zizun), identified by Estori as Qarn al-Ḥara.",
+    "patterns": [
+      "Ashtaroth",
+      "Qarn al-Ḥara"
+    ]
+  },
+  {
+    "id": "zuzim",
+    "region": "transjordan",
+    "name": "Zuzim (Zizun)",
+    "he": "זוזים / זיזון",
+    "note": "Site with many sheepfolds four hours northwest of Edrei and south of Ashtaroth, identified by Estori as Zizun.",
+    "patterns": [
+      "Zuzim",
+      "Zizun"
+    ]
+  },
+  {
+    "id": "gader",
+    "region": "transjordan",
+    "name": "Gader / Hammat Gader",
+    "he": "גדר / חמי גדר / מחתנא דגדר",
+    "note": "Hot springs and descent of Gader (Eruvin 22b; Megillah 6a; Shabbat 109a) mingling with the Yarmuk River east of the Jordan.",
+    "patterns": [
+      "Gader",
+      "Ḥammat"
+    ]
+  },
+  {
+    "id": "yarmuk",
+    "region": "transjordan",
+    "name": "Yarmuk River",
+    "he": "נהר ירמוך",
+    "note": "One of the four rivers of the Land of Israel (Bava Batra 74b; Parah 8:4); Estori corrects Rashi, noting it flows down from Golan in Bashan, receives the hot springs of Gader, and joins the Jordan an hour south of the Sea of Tiberias.",
+    "patterns": [
+      "Yarmuk"
+    ]
+  },
+  {
+    "id": "succoth",
+    "region": "transjordan",
+    "name": "Succoth (in Gad)",
+    "he": "סכות",
+    "note": "Town in the Jordan valley allotted to the tribe of Gad (Josh. 13:27).",
+    "patterns": [
+      "Succoth"
+    ]
+  },
+  {
+    "id": "mahanaim",
+    "region": "transjordan",
+    "name": "Mahanaim (Maḥna)",
+    "he": "מחנים / מחנה",
+    "note": "Town in Gad's allotment (Josh. 13:26; 2 Sam. 2:29) half a day due east of Beit She'an, identified by Estori as Maḥna.",
+    "patterns": [
+      "Mahanaim",
+      "Maḥna"
+    ]
+  },
+  {
+    "id": "bithron",
+    "region": "transjordan",
+    "name": "Bithron (al-Athrun)",
+    "he": "בתרון / אלאתרון",
+    "note": "District crossed by Abner's men on their way to Mahanaim (2 Sam. 2:29), south of Mahanaim and identified by Estori as al-Athrun.",
+    "patterns": [
+      "Bithron",
+      "al-Athrun"
+    ]
+  },
+  {
+    "id": "al-istib-wadi-yabas",
+    "region": "transjordan",
+    "name": "al-Istib & Wadi al-Yabas (Wadi Ilyas)",
+    "he": "אלאסתיב / ואד אליבאס / ואדי אליאס",
+    "note": "Town an hour south of Mahanaim reputed to be the home of Elijah the Tishbite (cf. Rashi: Tashuv), with the perennial stream Wadi Ilyas / Wadi al-Yabas just to its north.",
+    "patterns": [
+      "al-Istib",
+      "Wadi al-Yabas",
+      "Wadi Ilyas",
+      "Tashuv"
+    ]
+  },
+  {
+    "id": "ramoth-gilead",
+    "region": "transjordan",
+    "name": "Ramoth-gilead / Ramath Mizpeh / Ramathah",
+    "he": "רמות בגלעד / רמת המצפה / רמתה",
+    "note": "City of refuge in Gilead opposite Shechem (Makkot 9b), along with Gadite Ramath Mizpeh (Josh. 13:26) and Ramathah midway between Ḥawara and Edrei.",
+    "patterns": [
+      "Ramoth in Gilead",
+      "Ramath Mizpeh",
+      "Ramathah"
+    ]
+  },
+  {
+    "id": "jazer",
+    "region": "transjordan",
+    "name": "Jazer (Zar‘a)",
+    "he": "יעזר / זרעה",
+    "note": "Town in Gad's allotment (Josh. 13:25) an hour north of Beit Nimrah, identified by Estori as Zar‘a.",
+    "patterns": [
+      "Jazer",
+      "Zar‘a"
+    ]
+  },
+  {
+    "id": "dibon",
+    "region": "transjordan",
+    "name": "Dibon (Diban)",
+    "he": "דיבון / דיבאן",
+    "note": "Town in Reuben's allotment (Josh. 13:17) half a day south of Heshbon, called Diban.",
+    "patterns": [
+      "Dibon",
+      "Diban"
+    ]
+  },
+  {
+    "id": "medeba",
+    "region": "transjordan",
+    "name": "Medeba",
+    "he": "מידבא",
+    "note": "Tableland city in Reuben's allotment (Josh. 13:16).",
+    "patterns": [
+      "Medeba"
+    ]
+  },
+  {
+    "id": "nebo",
+    "region": "transjordan",
+    "name": "Nebo / Mount Nebo / Pisgah / Mount Abarim",
+    "he": "נבו / הר נבו / פסגה / הר העברים",
+    "note": "Reubenite town and mountain (Mount Abarim / Mount Nebo) where Moses died (Deut. 32:49–50); Estori also places a town Nebo north of the Golan and identifies the summit of Pisgah as Moab (al-Karak).",
+    "patterns": [
+      "Nebo",
+      "Mount Abarim",
+      "Pisgah"
+    ]
+  },
+  {
+    "id": "bezer",
+    "region": "transjordan",
+    "name": "Bezer (Bozrah)",
+    "he": "בצר במדבר / בצרה",
+    "note": "City of refuge in the wilderness opposite Hebron (Makkot 9b), placed by Estori half a day east of Edrei and identified with Bozrah.",
+    "patterns": [
+      "Bezer",
+      "Bozrah"
+    ]
+  },
+  {
+    "id": "havvoth-jair",
+    "region": "transjordan",
+    "name": "Havvoth Jair (Ḥawara)",
+    "he": "חות יאיר / חוארה",
+    "note": "Pastoral district in Gilead four hours west of Edrei, called Ḥawara, enumerated by Joshua within the border of the Land of Israel.",
+    "patterns": [
+      "Havvoth Jair",
+      "Ḥawara"
+    ]
+  },
+  {
+    "id": "argob",
+    "region": "transjordan",
+    "name": "Argob",
+    "he": "ארגוב",
+    "note": "Region of sixty fortified towns in Bashan (Deut. 3:4; Arakhin 32b).",
+    "patterns": [
+      "Argob"
+    ]
+  },
+  {
+    "id": "kamon",
+    "region": "transjordan",
+    "name": "Kamon (Qumayma)",
+    "he": "קמון / קומימא",
+    "note": "Burial place of Jair the Gileadite five hours east of the Jordan opposite Beit She'an (slightly south), identified by Estori as Qumayma.",
+    "patterns": [
+      "Kamon",
+      "Qumayma"
+    ]
+  },
+  {
+    "id": "jahaz",
+    "region": "transjordan",
+    "name": "Jahaz",
+    "he": "יהצה",
+    "note": "Eastern border town of Reuben's allotment (Josh. 13:18) half a day south of Salcah, north of the mountains dividing the settled country from the wilderness.",
+    "patterns": [
+      "Jahaz"
+    ]
+  },
+  {
+    "id": "beit-nimrah",
+    "region": "transjordan",
+    "name": "Beit Nimrah (Namir)",
+    "he": "בית נמרה / נאמר",
+    "note": "Town in Gad's allotment (Josh. 13:25, 27) about an hour south of Jazer, called Namir.",
+    "patterns": [
+      "Beit Nimrah",
+      "Namir"
+    ]
+  },
+  {
+    "id": "gad-valley-towns",
+    "region": "transjordan",
+    "name": "Beit Haram, Betonim, Zaphon & Debir",
+    "he": "בית הרם / בטנים / צפון / דביר",
+    "note": "Towns of Gad's allotment in Transjordan listed in Josh. 13:26–27.",
+    "patterns": [
+      "Beit Haram",
+      "Betonim",
+      "Zaphon",
+      "Debir"
+    ]
+  },
+  {
+    "id": "baal-meon",
+    "region": "transjordan",
+    "name": "Baal Meon (Ṣanamayn)",
+    "he": "בעל מעון / צנמיין",
+    "note": "Town four hours north of Nebo, identified by Estori with Arabic Ṣanamayn ('two idols').",
+    "patterns": [
+      "Baal Meon",
+      "Ṣanamayn"
+    ]
+  },
+  {
+    "id": "sibmah",
+    "region": "transjordan",
+    "name": "Sibmah (Shahba)",
+    "he": "שבמה / שאהבה",
+    "note": "Town a day northeast of Jazer, identified by Estori as Shahba.",
+    "patterns": [
+      "Sibmah",
+      "Shahba"
+    ]
+  },
+  {
+    "id": "kiriathaim",
+    "region": "transjordan",
+    "name": "Kiriathaim (Qaryatayn)",
+    "he": "קריתים / קרייתין",
+    "note": "Reubenite town (Num. 32:37) in the Hauran region near Sibmah, called Qaryatayn.",
+    "patterns": [
+      "Kiriathaim",
+      "Qaryatayn"
+    ]
+  },
+  {
+    "id": "kenath",
+    "region": "transjordan",
+    "name": "Kenath (al-Quniyya)",
+    "he": "קנת / אלקונייא",
+    "note": "Town in the Hauran region near Sibmah and Kiriathaim, called al-Quniyya.",
+    "patterns": [
+      "Kenath",
+      "al-Quniyya"
+    ]
+  },
+  {
+    "id": "elealeh-arad",
+    "region": "transjordan",
+    "name": "Elealeh (‘Ala) & Arad (‘Araddakh)",
+    "he": "אלעלא / עלה / ערדך",
+    "note": "Towns a day south of Heshbon in Reuben's/Gad's territory, called ‘Ala and ‘Araddakh in Arabic.",
+    "patterns": [
+      "Elealeh",
+      "‘Ala",
+      "‘Araddakh"
+    ]
+  },
+  {
+    "id": "ajlun",
+    "region": "transjordan",
+    "name": "‘Ajlun",
+    "he": "עג'לון",
+    "note": "Town in Gilead noted by Estori as distinct from Eglon in Judah west of the Jordan.",
+    "patterns": [
+      "‘Ajlun"
+    ]
+  },
+  {
+    "id": "gedud",
+    "region": "transjordan",
+    "name": "Gedud",
+    "he": "גדוד",
+    "note": "Transjordanian town listed in Arakhin 32a among cities walled since the days of Joshua.",
+    "patterns": [
+      "Gedud"
+    ]
+  },
+  {
+    "id": "jabal-bani-hilal",
+    "region": "transjordan",
+    "name": "Jabal Bani Hilal / Jabal Bani Isra'il",
+    "he": "ג'בל בני הלל / ג'בל בני ישראל",
+    "note": "Eastern mountain chain bordering Gilead, Bashan, and the Golan.",
+    "patterns": [
+      "Jabal Bani Hilal",
+      "Jabal Bani Isra'il"
+    ]
+  },
+  {
+    "id": "tih-bani-israil",
+    "region": "transjordan",
+    "name": "Tih Bani Isra’il (Eastern Wilderness)",
+    "he": "תיה בני אסראיל",
+    "note": "Wilderness east of Heshbon beyond the settled country, called 'wilderness of the children of Israel.'",
+    "patterns": [
+      "Tih Bani Isra’il"
+    ]
+  },
+  {
+    "id": "land-of-gad",
+    "region": "transjordan",
+    "name": "Allotment of Gad",
+    "he": "נחלת גד / ארץ גד",
+    "note": "Tribal territory east of the Jordan (Josh. 13:24–27; 1 Sam. 13:7) extending along the eastern bank of the Jordan up to the Sea of Kinneret.",
+    "patterns": [
+      "land of Gad",
+      "territory of Gad",
+      "Gad’s allotment",
+      "children of Gad",
+      "Gadites"
+    ]
+  },
+  {
+    "id": "allotment-of-reuben",
+    "region": "transjordan",
+    "name": "Allotment of Reuben",
+    "he": "נחלת ראובן",
+    "note": "Tribal territory east of the Jordan from Aroer and the Arnon to Heshbon and Mount Nebo (Josh. 13:15–18; Yerushalmi Sotah 1:10).",
+    "patterns": [
+      "Reubenites"
+    ]
+  },
+  {
+    "id": "great-sea",
+    "region": "islands-abroad",
+    "name": "Great Sea (Mediterranean / Spanish Sea)",
+    "he": "הים הגדול / הים הגדול הספרדי",
+    "note": "The Mediterranean Sea, forming the western boundary of the Land of Israel (Num. 34:6) and called by Ibn Ezra the 'Spanish Sea.'",
+    "patterns": [
+      "Great Sea",
+      "Spanish Sea",
+      "Western Sea"
+    ]
+  },
+  {
+    "id": "ocean",
+    "region": "islands-abroad",
+    "name": "Ocean (Western Ocean)",
+    "he": "ים אוקיינוס",
+    "note": "The western Ocean at the end of the world, used in R. Yehudah's boundary projection from Kaflorya and the Wadi of Egypt (Gittin 8a).",
+    "patterns": [
+      "Ocean"
+    ]
+  },
+  {
+    "id": "cyprus",
+    "region": "islands-abroad",
+    "name": "Cyprus",
+    "he": "קפרוס",
+    "note": "Mediterranean island in the fourth clime close to the Land of Israel, aligned within Rabbi Yehudah's maritime latitudes (and cited in Eikhah Rabbah on Trajan).",
+    "patterns": [
+      "Cyprus"
+    ]
+  },
+  {
+    "id": "rhodes",
+    "region": "islands-abroad",
+    "name": "Rhodes",
+    "he": "רודוס",
+    "note": "Mediterranean island in the fourth clime noted by Estori alongside Cyprus as aligned with the Land of Israel.",
+    "patterns": [
+      "Rhodes"
+    ]
+  },
+  {
+    "id": "sicily",
+    "region": "islands-abroad",
+    "name": "Sicily (Mount Etna / Mont Gvir)",
+    "he": "סיצילאה / מונט גביר",
+    "note": "Mediterranean island where Estori locates the sea-entrance to Gehenna (Eruvin 19a), at the volcanic mountain 'Mont Gvir' [Etna].",
+    "patterns": [
+      "Sicily",
+      "Mont Gvir"
+    ]
+  },
+  {
+    "id": "caphtor-damietta",
+    "region": "islands-abroad",
+    "name": "Caphtor (Damietta)",
+    "he": "כפתור / דמייט",
+    "note": "Biblical Caphtor, identified by Estori as Damietta in the Nile Delta, about two days from the southern limit of the Land of Israel (parallel to Antioch in the north).",
+    "patterns": [
+      "Caphtor",
+      "Damietta"
+    ]
+  },
+  {
+    "id": "majorca",
+    "region": "islands-abroad",
+    "name": "Majorca (Balearic Islands)",
+    "he": "מיורקא",
+    "note": "Western Mediterranean island at latitude 34°, falling within the 30°–35° latitudinal band opposite the Land of Israel.",
+    "patterns": [
+      "Majorca"
+    ]
+  },
+  {
+    "id": "ifriqiya-qartaginia",
+    "region": "islands-abroad",
+    "name": "Ifrīqiya (Tarshish) & Qarṭaginia (Carthage / Tunis)",
+    "he": "אפריקיא / תרשיש / קרטגיניא",
+    "note": "North African regions aligned opposite the Land of Israel: Ifrīqiya (identified with Tarshish following Targum Jonathan) at lat. 33°, and Talmudic Qarṭaginia (Ketubot 27b) at lat. 32°.",
+    "patterns": [
+      "Ifrīqiya",
+      "Tarshish",
+      "Qarṭaginia",
+      "Africa"
+    ]
+  },
+  {
+    "id": "tripoli-west",
+    "region": "islands-abroad",
+    "name": "Ṭarābulus al-Gharb (Tripoli in Libya)",
+    "he": "טראבלוס אלגרב",
+    "note": "North African port at latitude 32°, distinguished from Sin / Ṭarābulus al-Shām in Syria.",
+    "patterns": [
+      "Ṭarābulus al-Gharb"
+    ]
+  },
+  {
+    "id": "kairouan",
+    "region": "islands-abroad",
+    "name": "Kairouan (al-Qayrawan)",
+    "he": "אל-קירואן / קירואן",
+    "note": "North African center of scholarship at latitude 31°, frequently cited in Ch. 16 via the Rif's standard of the Qayrawan maneh and dirham (144 dirhams per litra).",
+    "patterns": [
+      "Kairouan",
+      "al-Qayrawan"
+    ]
+  },
+  {
+    "id": "fez",
+    "region": "islands-abroad",
+    "name": "Fez",
+    "he": "פאס",
+    "note": "Moroccan city at latitude 33°, listed among mainland cities aligned opposite the Land of Israel.",
+    "patterns": [
+      "Fez"
+    ]
+  },
+  {
+    "id": "marrakesh",
+    "region": "islands-abroad",
+    "name": "Marrakesh",
+    "he": "מראכש",
+    "note": "Moroccan city at latitude 31°, listed among mainland cities aligned opposite the Land of Israel.",
+    "patterns": [
+      "Marrakesh"
+    ]
+  },
+  {
+    "id": "almeria",
+    "region": "islands-abroad",
+    "name": "Almería",
+    "he": "אלמריה",
+    "note": "Andalusian port city at latitude 34°40′, falling within Maimonides' 30°–35° latitudinal band opposite the Land of Israel.",
+    "patterns": [
+      "Almería"
+    ]
+  },
+  {
+    "id": "al-andalus-barcelona",
+    "region": "islands-abroad",
+    "name": "al-Andalus (Spain) & Barcelona",
+    "he": "אנדלוס / ברצלונה",
+    "note": "Iberian lands: al-Andalus (cited for its scholars and the Rashba's ruling) and Barcelona ('a city of mighty men, scholars of world renown') with nearby natural hot springs where bathing on Shabbat is permitted.",
+    "patterns": [
+      "al-Andalus",
+      "Barcelona"
+    ]
+  },
+  {
+    "id": "provence-france",
+    "region": "islands-abroad",
+    "name": "Provence & France",
+    "he": "פרובנציא / צרפת",
+    "note": "Estori's homeland region ('land of the Romance speakers'), cited in Ch. 16 for its coinage by count and weight (zakuk/mark, silver and small tournois, parisis, melgoires, and Paris).",
+    "patterns": [
+      "Provence",
+      "France",
+      "Paris",
+      "Romance speakers"
+    ]
+  },
+  {
+    "id": "cologne",
+    "region": "islands-abroad",
+    "name": "Cologne",
+    "he": "קולוניא",
+    "note": "Cited via Rashi (on Exod. 21:32) in Ch. 16 for defining the biblical shekel as half an ounce by the true weight of Cologne.",
+    "patterns": [
+      "Cologne"
+    ]
+  },
+  {
+    "id": "rome-italy",
+    "region": "islands-abroad",
+    "name": "Rome & Italy (Venice)",
+    "he": "רומי / איטליא",
+    "note": "Rome, located northwest of the Land of Israel (Ibn Ezra on Daniel) and paired with Qesarin in Eikhah Rabbah; also Italian wine (Eruvin 64b), the Italian issar, and Venetian grossi in Ch. 16.",
+    "patterns": [
+      "Rome",
+      "Italian",
+      "Venetian"
+    ]
+  },
+  {
+    "id": "greece-constantinople",
+    "region": "islands-abroad",
+    "name": "Greece, Athens & Constantinople",
+    "he": "יוון / אתונא / קונסטנטינא",
+    "note": "Constantinople (located northwest of the Land of Israel alongside Rome), the elders of Athens (Bekhorot 8b), and the land of Greece (cited in Ch. 16 for the asper coin).",
+    "patterns": [
+      "Constantinople",
+      "Athens",
+      "Greece"
+    ]
+  },
+  {
+    "id": "alexandria",
+    "region": "islands-abroad",
+    "name": "Alexandria",
+    "he": "אסכנדריא",
+    "note": "Egyptian port city at latitude 31°, cited for annual festival pilgrimage, the Temple of Ḥonyo (Menaḥot 109a), and R. Joshua ben Peraḥyah's sojourn.",
+    "patterns": [
+      "Alexandria"
+    ]
+  },
+  {
+    "id": "egypt",
+    "region": "islands-abroad",
+    "name": "Egypt (Miṣrayim / Nile)",
+    "he": "מצרים / נילוס",
+    "note": "Southwest of the Land of Israel, extending across the Nile delta and Goshen; frequently cited for halakhic comparisons (Yadayim 4:3) and Egyptian dirham/ounce weights in Ch. 16.",
+    "patterns": [
+      "(?<!Wadi of )(?<!Brook of )(?<!River of )(?<!Shihor of )(?<!Antioch of )(?<!came up from )(?<!departure from )Egypt",
+      "Egyptian",
+      "Nile",
+      "Qibṭ Miṣr"
+    ]
+  },
+  {
+    "id": "mount-sinai",
+    "region": "islands-abroad",
+    "name": "Mount Sinai & Horeb",
+    "he": "הר סיני / חורב",
+    "note": "Mountain of the Giving of the Torah (Ch. 6), with its midrashic names Sinai, Horeb, Kedemot (Shabbat 89a).",
+    "patterns": [
+      "Mount Sinai",
+      "wilderness of Sinai",
+      "at Sinai",
+      "from Sinai",
+      "called Sinai",
+      "Horeb",
+      "Kedemot"
+    ]
+  },
+  {
+    "id": "paran",
+    "region": "islands-abroad",
+    "name": "Mount / Wilderness of Paran",
+    "he": "הר פארן / מדבר פארן",
+    "note": "Wilderness region associated with Ishmael (Gen. 21:21; Deut. 33:2), discussed in Ch. 6 alongside Sinai, Seir, and Teman.",
+    "patterns": [
+      "Paran",
+      "Teman"
+    ]
+  },
+  {
+    "id": "midian",
+    "region": "islands-abroad",
+    "name": "Midian",
+    "he": "מדין",
+    "note": "Territory of the Midianites/Ishmaelites (Part 50); Estori also notes Muslims mistakenly identify Kefar Mando near Sepphoris as Midian (Part 43).",
+    "patterns": [
+      "Midian"
+    ]
+  },
+  {
+    "id": "sheba-india",
+    "region": "islands-abroad",
+    "name": "Sheba (al-Yaman) & India",
+    "he": "שבא / אלימאן / הודו",
+    "note": "Located east and far south of the Land of Israel (Ibn Ezra on Daniel), with Sheba identified as Arabic al-Yaman.",
+    "patterns": [
+      "Sheba",
+      "al-Yaman",
+      "India"
+    ]
+  },
+  {
+    "id": "babylonia",
+    "region": "islands-abroad",
+    "name": "Babylonia (Bavel / Nehardea / Mata Meḥasya)",
+    "he": "בבל / נהרדעא / מתא מחסיא",
+    "note": "Mesopotamian diaspora center north/southeast of the Land of Israel, including its academies and towns (Nehardea, Mata Meḥasya, Humanya, Pum Nahara, Huzal) and Babylonian dirham/ounce weights in Ch. 16.",
+    "patterns": [
+      "(?<!came up from )(?<!return from )(?<!returned from )(?<!exile in )Babylonia",
+      "Babylon",
+      "Babylonian",
+      "Nehardea",
+      "Mata Meḥasya",
+      "Humanya",
+      "Pum Nahara",
+      "Huzal"
+    ]
+  },
+  {
+    "id": "persia-media",
+    "region": "islands-abroad",
+    "name": "Persia & Media",
+    "he": "פרס / מדי",
+    "note": "Eastern kingdoms southeast of the Land of Israel (Ibn Ezra on Daniel; Yoma 10a; Ezra), with Media cited in Part 63 (Bava Kamma 103a) as a distant land.",
+    "patterns": [
+      "Persia",
+      "Media"
+    ]
+  },
+  {
+    "id": "cilicia",
+    "region": "islands-abroad",
+    "name": "Cilicia",
+    "he": "קיליקיא",
+    "note": "Southeastern Anatolian region outside the Land of Israel from which terumah wine was brought by ship to Acre (Tosefta Shevi'it ch. 5, Part 35).",
+    "patterns": [
+      "Cilicia"
+    ]
+  },
+  {
+    "id": "haran",
+    "region": "islands-abroad",
+    "name": "Haran",
+    "he": "חרן",
+    "note": "Upper Mesopotamian region identified by some as 'the land of the people of the East' (Gen. 29:1), cited in Part 50.",
+    "patterns": [
+      "Haran"
+    ]
+  }
+]

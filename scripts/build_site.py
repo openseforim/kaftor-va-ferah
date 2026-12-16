@@ -63,7 +63,7 @@ def toc_html():
     note = status.rstrip(".") + "."
     if pending:
         note += " The translation will also cover " + " and ".join(pending) + "."
-    return oslib.toc_parts(PARTS, None) + f'<p class="toc-note">{e(note)}</p>'
+    return '<p class="about-link"><a href="places.html">Place index (sites, borders, and Arabic identifications) →</a></p>\n' + oslib.toc_parts(PARTS, None) + f'<p class="toc-note">{e(note)}</p>'
 
 
 def index_page(counts):
@@ -74,6 +74,38 @@ def background_page():
     oslib.background_page(ROOT, DOCS, C)
 
 
+def places_page():
+    """docs/places.html: index of places and site identifications across all translated parts."""
+    import places_index as pi
+    if not pi.PLACES.exists():
+        return
+    parts = {k: read_blocks(ROOT / "data" / "en" / f"part-{k:02d}.en.txt") for k in sorted(PARTS)}
+    ents = pi.load()
+    hits = pi.find(ents, parts)
+    body = pi.page(ents, hits, lambda p, r: (f"part-{p:02d}.html#u{r}", str(r)))
+    n = sum(1 for x in ents if hits[x["id"]])
+    n_refs = sum(len(hits[x["id"]]) for x in ents)
+    page = HEAD.format(title=f"Place index — {C.SHORT}") + f"""<header class="chapter">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Place index</span></nav>
+<p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
+<h1>Place index</h1>
+<p class="sub">Biblical, rabbinic, and medieval Arabic place names across Chapters 6–9, 11, 16, and 47 (Transjordan)</p>
+<details class="about"><summary>About this index</summary>
+<p class="meta">{n} places and {n_refs} row links matched across Parts 1–{max(PARTS)}. Identifications and Arabic names summarize what Estori and Luncz state in the text; numbers link to the row in each part (footnotes are not searched).</p>
+</details>
+{pi.STYLE}
+</header>
+<article class="names">
+{body}
+</article>
+<footer><nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav></footer>
+</body>
+</html>
+"""
+    (DOCS / "places.html").write_text(page, encoding="utf-8")
+    print(f"wrote docs/places.html: {n} places, {n_refs} references")
+
+
 def work_json():
     oslib.work_json(DOCS, C.WORK)
 
@@ -82,7 +114,7 @@ def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, seq_str, text)) of a run of checked pages."""
     units, notes, para = [], [], []
     # Luncz prints footnote calls as 1), 2) inside the line (never preceded by '(' like folio notes)
-    call = re.compile(r"(?:^|(?<=[א-ת׳״'\"“”„),.:;?!\]]))\s?(\d{1,2})\)")
+    call = re.compile(r"(?:^|(?<=[א-ת\u0591-\u05C7׳״'\"“”„),.:;?!\]]))\s?(\d{1,2})\)")
     seq = 0
     pending = {}  # orig_num -> seq, for a call near the bottom whose footnote lands on the next page
     cur = None
@@ -273,6 +305,7 @@ def main():
     counts = {k: part_page(k) for k in sorted(PARTS)}
     index_page(counts)
     background_page()
+    places_page()
     work_json()
 
 
