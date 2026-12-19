@@ -309,5 +309,6 @@ WORK = {
     "cite": "Estori ha-Parḥi, *Kaftor va-Feraḥ*, Hebrew text (ed. Luncz 1897–99) with English translation, ed. Ezra Brand. Open Seforim",
     "url": "https://openseforim.org/kaftor-va-ferah/",
     "repo": "https://github.com/openseforim/kaftor-va-ferah",
+    "doi": "10.5281/zenodo.25419408",
     "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
 }
